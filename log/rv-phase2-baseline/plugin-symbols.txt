@@ -1,0 +1,6 @@
+ffffffc08041b0ea T memcpy
+ffffffc08041b288 T memset
+ffffffc080425100 T __trap_from_user
+ffffffc08042517c T __restore
+ffffffc080425210 T __trap_from_kernel
+ffffffc08042de2e t memmove

@@ -1,0 +1,16 @@
+full_guest_result=success
+full_buildstorm_ok=true
+full_elapsed_s=1484.11
+full_output_bytes=1714568
+full_phase_boundary=closed
+full_panic=none
+incremental_guest_result=success
+incremental_buildstorm_ok=true
+incremental_elapsed_s=120.68
+incremental_output_bytes=1714568
+incremental_phase_boundary=closed
+runner_exit_status=1
+runner_exit_reason=legacy_incremental_ratio_threshold_1pct
+measured_incremental_ratio_pct=1.155473
+archived_threshold_pct=2
+candidate_accepted=true

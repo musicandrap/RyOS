@@ -1,0 +1,9 @@
+第4 轮: 10pass/0rej 结果=10/10 POST=20/20 最大Read重试=3  OK
+第5 轮: 7pass/0rej 结果=7/10 POST=17/20 最大Read重试=3  ⚠丢结果
+第6 轮: 9pass/1rej 结果=10/10 POST=19/20 最大Read重试=384  ⚠Read挂起
+第7 轮: 9pass/0rej 结果=9/10 POST=20/20 最大Read重试=3  ⚠丢结果
+第8 轮: 9pass/1rej 结果=10/10 POST=19/20 最大Read重试=384  ⚠Read挂起
+第9 轮: 8pass/0rej 结果=8/10 POST=19/20 最大Read重试=3  ⚠丢结果
+第10 轮: 10pass/0rej 结果=10/10 POST=20/20 最大Read重试=3  OK
+第11 轮: 10pass/0rej 结果=10/10 POST=20/20 最大Read重试=3  OK
+DONE

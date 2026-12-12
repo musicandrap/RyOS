@@ -1,0 +1,4 @@
+result=pass
+master=/Users/chen/Desktop/工作空间/测试日志/la-phase1-warm/la-phase1-quiet-warm-ca50b4b-20260730-0931/sdcard-la-PHASE1-WARM.img
+master_sha256=989f322fb66910fef208ef8b5394596bff3a63c316b5c9eb45a990f6c7d55def
+recovered_from_host_assertion=1

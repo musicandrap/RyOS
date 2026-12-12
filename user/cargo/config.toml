@@ -1,0 +1,22 @@
+[build]
+target = "riscv64gc-unknown-none-elf"
+
+# 用户态测试程序含大量 WIP/演示代码;每个 bin 是独立 crate(lib.rs 的 #![allow] 覆盖不到),
+#   故在构建 flag 层统一 -A 各 lint,让 user apps 构建零告警。
+[target.riscv64gc-unknown-none-elf]
+rustflags = [
+    "-Clink-args=-Tuser/src/linker.ld", "-Cforce-frame-pointers=yes",
+    "-Adead_code", "-Aunused_imports", "-Aunused_variables", "-Aunused_unsafe",
+    "-Aunused_mut", "-Aunused_parens", "-Aunreachable_patterns",
+    "-Anon_camel_case_types", "-Anon_upper_case_globals",
+    "-Adropping_references", "-Astatic_mut_refs",
+]
+
+[target.loongarch64-unknown-none-softfloat]
+rustflags = [
+    "-Clink-args=-Tuser/src/linker.ld", "-Cforce-frame-pointers=yes",
+    "-Adead_code", "-Aunused_imports", "-Aunused_variables", "-Aunused_unsafe",
+    "-Aunused_mut", "-Aunused_parens", "-Aunreachable_patterns",
+    "-Anon_camel_case_types", "-Anon_upper_case_globals",
+    "-Adropping_references", "-Astatic_mut_refs",
+]

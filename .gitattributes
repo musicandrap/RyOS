@@ -1,0 +1,4 @@
+# Preserve byte-exact official and serial evidence. These files contain CRLF,
+# ANSI terminal sequences, and meaningful padding from the original consoles.
+log/official/*.log -text -diff
+log/core-scaling-20260802/runs/*/serial.log -text -diff

@@ -1,0 +1,55 @@
+# Makefile for RyOS
+
+include mk/config.mk
+include mk/kernel.mk
+include mk/qemu.mk
+include mk/user.mk
+include mk/tests.mk
+include mk/utils.mk
+
+env:
+	(rustup target list | grep "$(TARGET) (installed)") || rustup target add $(TARGET)
+	cargo install cargo-binutils
+	rustup component add rust-src
+	rustup component add llvm-tools-preview
+
+ifeq ($(ARCH), riscv64)
+KERNEL_RUN_IMAGE := $(KERNEL_BIN)
+else ifeq ($(ARCH), loongarch64)
+KERNEL_RUN_IMAGE := $(KERNEL_ELF)
+endif
+
+# 宿主机控制台默认留档；仍在当前终端交互，同时用 tee 保存 stdout/stderr。
+# 只有显式传入 MAC_LOG=0 才关闭，避免一次不可复现的故障因忘记留档而丢失。
+MAC_LOG ?= 1
+MAC_LOG_DIR ?= 运行记录
+MAC_LOG_STAMP := $(shell date +%Y%m%d-%H%M%S)
+MAC_LOG_FILE ?= $(MAC_LOG_DIR)/$(ARCH)-$(MAC_LOG_STAMP).log
+
+ifneq ($(filter-out 0 1,$(MAC_LOG)),)
+$(error MAC_LOG must be 0 or 1, got '$(MAC_LOG)')
+endif
+
+run:
+	@test -f "$(KERNEL_RUN_IMAGE)" || { echo "missing kernel image: $(KERNEL_RUN_IMAGE)" >&2; exit 1; }
+	@test -f "$(ROOTFS_IMG)" || { echo "missing rootfs image: $(ROOTFS_IMG)" >&2; exit 1; }
+ifeq ($(MAC_LOG),1)
+	@log_file='$(MAC_LOG_FILE)'; \
+	log_dir="$$(dirname "$$log_file")"; \
+	mkdir -p "$$log_dir"; \
+	log_dir="$$(cd "$$log_dir" && pwd)"; \
+	log_path="$$log_dir/$$(basename "$$log_file")"; \
+	echo "[MAC_LOG] $$log_path"; \
+	MAC_LOG_PATH="$$log_path" bash -o pipefail -c '\
+		"$$@" 2>&1 | tee "$$MAC_LOG_PATH"\
+	' -- $(QEMU) $(QEMU_ARGS) $(QEMU_RUN_ARGS)
+else
+	$(QEMU) $(QEMU_ARGS) $(QEMU_RUN_ARGS)
+endif
+
+clean:
+	@cd os && CARGO_TARGET_DIR=target cargo clean
+	@cd user && CARGO_TARGET_DIR=target cargo clean
+	@cargo clean
+
+.PHONY: build env run-inner run clean $(KERNEL_BIN)

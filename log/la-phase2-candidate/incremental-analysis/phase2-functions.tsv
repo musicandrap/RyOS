@@ -1,0 +1,429 @@
+rank	budget	kernel_share_pct	blocks	address	function
+1	296447263	14.907125	32	0x90000000802bfb20	memcpy
+2	97802991	4.918114	17	0x90000000802bfda0	memset
+3	72661620	3.653857	113	0x90000000801e11e0	_$LT$os..fs..ext4_native..dentry..Ext4Dentry$u20$as$u20$os..fs..vfs..dentry..Dentry$GT$::get_child::h8cd6fdead0562939 (.llvm.17093518203036937599)
+4	64955873	3.266366	6	0x90000000802e5100	memcmp
+5	59344285	2.984182	15	0x90000000801319e0	alloc::collections::btree::map::BTreeMap$LT$K$C$V$C$A$GT$::insert::he49c00259101655f
+6	59104385	2.972119	77	0x9000000080254fe0	_$LT$os..mm..allocator..heap_allocator..HeapAllocator$u20$as$u20$core..alloc..global..GlobalAlloc$GT$::alloc::h74d9faef81e639d7 (.llvm.14630851696635700276)
+7	52242245	2.627050	73	0x9000000080257080	_$LT$os..mm..allocator..heap_allocator..HeapAllocator$u20$as$u20$core..alloc..global..GlobalAlloc$GT$::dealloc::hbca66ad7fd86f9cd (.llvm.14630851696635700276)
+8	51626857	2.596104	19	0x90000000802e1700	core::slice::memchr::memchr_aligned::h2f01858bf9b78f28
+9	50387580	2.533786	107	0x90000000800725a0	_$LT$os..task..schedule..UserTaskFut$LT$F$GT$$u20$as$u20$core..future..future..Future$GT$::poll::hfc858323ad89f2cc
+10	31989052	1.608599	93	0x90000000801df0a0	_$LT$os..fs..ext4_native..dentry..Ext4Dentry$u20$as$u20$os..fs..vfs..dentry..Dentry$GT$::inode::h86af97214722bb4e (.llvm.17093518203036937599)
+11	31083008	1.563038	65	0x90000000801f7e20	os::mm::vm::uvm::_$LT$impl$u20$os..mm..vm..VmRegion$GT$::fault_around_cached_file::h218c9a7693c672e2
+12	28627884	1.439580	29	0x900000008021ee60	core::iter::traits::iterator::Iterator::try_fold::h65b5a8e849989359
+13	28597275	1.438040	38	0x900000008021f880	_$LT$dyn$u20$os..fs..vfs..dentry..Dentry$GT$::walk_with_depth::h8073ae2b4fc203a0 (.llvm.1642197909004363125)
+14	27968569	1.406425	11	0x900000008002e6a0	alloc::collections::btree::navigate::_$LT$impl$u20$alloc..collections..btree..node..NodeRef$LT$BorrowType$C$K$C$V$C$alloc..collections..btree..node..marker..LeafOrInternal$GT$$GT$::upper_bound::h3be6e05c0c74cdaf
+15	27110881	1.363296	33	0x9000000080083760	os::task::task::TaskBlock::with_mut_vm_space_tag::hffafe7021972c495
+16	26708451	1.343059	71	0x90000000800f31a0	os::mm::vm::uvm::UserAddrSpace::access_metadata_ready::h0f40f28d0d618547
+17	26675250	1.341390	47	0x900000008008b5a0	os::task::task::TaskBlock::mm_release::h2312abc241970699
+18	24759069	1.245033	24	0x90000000800f43c0	os::mm::vm::uvm::UserAddrSpace::ensure_access_in_lock::h949a075556279eb1
+19	23814735	1.197546	25	0x9000000080295a60	_$LT$core..str..iter..Split$LT$P$GT$$u20$as$u20$core..iter..traits..iterator..Iterator$GT$::next::h2c1873cd135bf9b1
+20	23514277	1.182437	25	0x9000000080031220	core::str::iter::SplitInternal$LT$P$GT$::next::h6db35bc8f82287d1
+21	20236149	1.017593	7	0x90000000802be1e0	os::smp::ipi::drain_tlb_mailbox::ha4809cf5a4868d46
+22	19362522	0.973662	17	0x90000000802c66a0	buddy_system_allocator::Heap::alloc::h4aa115319cdae85b
+23	18391388	0.924828	89	0x900000008005ffa0	os::syscall::syscall::_$u7b$$u7b$closure$u7d$$u7d$::h77a38297141f9f8b
+24	17224832	0.866167	26	0x90000000800f4fc0	os::mm::vm::uvm::UserAddrSpace::with_readable_user_range::h2d9d14acc37d607e
+25	17057556	0.857755	15	0x9000000080094fa0	os::task::signal::_$LT$impl$u20$os..task..task..TaskBlock$GT$::check_and_handle::ha069f813dfca4b15
+26	15662767	0.787617	24	0x90000000802e49c0	compiler_builtins::mem::memmove::h901c901ef1a20d78
+27	15262990	0.767514	5	0x90000000802c23a0	os::timer::get_current_time_duration::h041458f348e03da4
+28	15019734	0.755281	22	0x90000000802c6880	buddy_system_allocator::Heap::dealloc::h61ebc05749e89743
+29	14200024	0.714061	25	0x9000000080245d20	os::fs::page::cache::FilePageCache::get_page::h2a192b890d55efcc
+30	14180201	0.713065	10	0x900000008025d560	os::fs::vfs::inode::InodeInner::mode::hd616c38fa73bee1f
+31	13985835	0.703291	87	0x90000000800f2860	os::mm::vm::uvm::UserAddrSpace::handle_page_fault_or_defer::ha1ecfae7f806c515
+32	13893349	0.698640	15	0x90000000800980c0	os::task::task::TaskBlock::with_mut_time_recorder::h93b7ba9a3757bb11
+33	13694875	0.688659	15	0x9000000080098980	os::task::task::TaskBlock::with_mut_time_recorder::hb5f0a1ed50e2a74d
+34	13333848	0.670505	29	0x900000008022c700	_$LT$os..mm..allocator..frame_allocator..FrameAllocator$u20$as$u20$hal..interface..allocator..FrameAllocatorHal$GT$::dealloc::hf145220bc7880166
+35	13247527	0.666164	20	0x90000000801e5f20	os::syscall::futex::with_readable_futex_word::h4a11440e380286af
+36	13190572	0.663300	11	0x900000008002e800	alloc::collections::btree::navigate::_$LT$impl$u20$alloc..collections..btree..node..NodeRef$LT$BorrowType$C$K$C$V$C$alloc..collections..btree..node..marker..LeafOrInternal$GT$$GT$::upper_bound::h9c249083433d4022
+37	13162093	0.661868	12	0x90000000802d5940	hal::component::trap::loongarch64::get_trap_type::hd1d9816d4d90858d
+38	13038452	0.655651	42	0x9000000080004d40	alloc::collections::btree::node::Handle$LT$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Mut$C$K$C$V$C$alloc..collections..btree..node..marker..Leaf$GT$$C$alloc..collections..btree..node..marker..Edge$GT$::insert_recursing::h3447abbc11de11ea
+39	11894896	0.598146	55	0x90000000802bc9c0	os::executor::run_until_shutdown::h480f24ea8474df64
+40	11710261	0.588861	2	0x90000000802cf030	__trap_from_user
+41	11461479	0.576351	32	0x900000008007faa0	os::task::task::TaskBlock::switch_page_table::h8153af3f776a8acf
+42	11127785	0.559571	82	0x90000000801774a0	os::drivers::block::multiflight::Engine$LT$T$GT$::progress::h9946f0d3bb02b51b
+43	10923917	0.549319	5	0x900000008007c240	os::processor::processor::check_preempt::_$u7b$$u7b$closure$u7d$$u7d$::h291a25bc2503f71b
+44	10806435	0.543412	13	0x900000008026d7c0	_$LT$bitmap_allocator..BitAllocCascade16$LT$T$GT$$u20$as$u20$bitmap_allocator..BitAlloc$GT$::alloc::hc96db36c92f9543f
+45	10354797	0.520701	50	0x900000008003bca0	os::syscall::fs::sys_statx::hbc581cee3b287b70
+46	10349051	0.520412	21	0x90000000802abf80	hal::component::pagetable::loongarch64::PageTable$LT$A$GT$::find_pte_create::h93ffe7bab84459de (.llvm.445023190801712307)
+47	9752682	0.490423	23	0x900000008022a9e0	_$LT$os..mm..allocator..frame_allocator..FrameAllocator$u20$as$u20$hal..interface..allocator..FrameAllocatorHal$GT$::alloc_with_align::he11fac6a5d3bee3f (.llvm.11601861719189119182)
+48	9747226	0.490148	31	0x9000000080295e60	os::utils::path::user_path_to_string_with_lock::h64ff53e069343411
+49	9276375	0.466471	22	0x90000000800f7aa0	os::mm::vm::uvm::PageMapper::map_anon_zero_page::hcadf2c802fab5836 (.llvm.4850322907865715176)
+50	9244240	0.464855	14	0x90000000802dd780	loongArch64::register::base::estat::Estat::cause::hf5c1a76d7ec497e0
+51	9141191	0.459673	90	0x90000000801047c0	_$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$::read_page_at_async::_$u7b$$u7b$closure$u7d$$u7d$::h3a0e4173547a1140
+52	9103227	0.457764	2	0x90000000802d6c00	_$LT$hal..component..pagetable..loongarch64..PageTableEntry$u20$as$u20$hal..component..pagetable..PageTableEntryHal$GT$::flags::h99267ec0e14d4a07
+53	9018128	0.453485	47	0x90000000801e5360	os::fs::vfs::dentry::Dentry::path::h49aa377fa044b6e4 (.llvm.17093518203036937599)
+54	8928154	0.448960	11	0x90000000800822a0	os::task::task::TaskBlock::with_mut_vm_space_tag::h8353e0ff4e333124
+55	8372109	0.420999	1	0x90000000802d7580	hal::component::addr::loongarch64::_$LT$impl$u20$hal..component..addr..common..VirtPageNumHal$u20$for$u20$hal..component..addr..common..VirtPageNum$GT$::indexes::h1bf4c29e1354c36a
+56	8238103	0.414261	4	0x90000000802d8000	_tlb_fill
+57	7732689	0.388845	21	0x90000000800549a0	os::syscall::fs::resolve_at_path::hd170e8f9af45883e (.llvm.9077057444829693586)
+58	7549100	0.379613	19	0x90000000802879c0	os::smp::tlb::tlb_sync_mask::h8abb862d890f38e2
+59	7269856	0.365571	11	0x9000000080030b40	alloc::collections::btree::navigate::_$LT$impl$u20$alloc..collections..btree..node..Handle$LT$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Dying$C$K$C$V$C$alloc..collections..btree..node..marker..Leaf$GT$$C$alloc..collections..btree..node..marker..Edge$GT$$GT$::deallocating_next_unchecked::h0e148eb64a9a4975
+60	7231341	0.363635	11	0x9000000080238980	os::processor::processor::HartCpu::unwrap_with_task_queue::h2b7a4d3e8d86d024
+61	7117213	0.357896	43	0x90000000801d0300	os::syscall::time::sys_clock_gettime::h99efdd4fbd69e9de
+62	6946765	0.349325	1	0x90000000802cf178	__restore_context_ready
+63	6741271	0.338991	17	0x90000000802e1b00	core::str::converts::from_utf8::hfcb7f0d62e79c579
+64	6726064	0.338226	34	0x900000008002eda0	alloc::collections::btree::navigate::_$LT$impl$u20$alloc..collections..btree..node..NodeRef$LT$BorrowType$C$K$C$V$C$alloc..collections..btree..node..marker..LeafOrInternal$GT$$GT$::find_leaf_edges_spanning_range::h1134d5e583849217
+65	6629449	0.333368	44	0x9000000080103080	os::fs::ext4_native::native::inode::Ext4NativeInode::cache_read_at_if_ready::hade2cb4d1118e456
+66	6510796	0.327401	39	0x9000000080245fe0	os::fs::page::cache::FilePageCache::get_ready_pages_into::hd325bff0c0c98e4c
+67	6473140	0.325508	21	0x9000000080239320	os::processor::processor::HartCpu::unwrap_with_mut_task_queue::h32625dafce195b06
+68	6065123	0.304990	29	0x90000000800542c0	os::syscall::fs::prepare_at_walk::hb29287b0d930d41c
+69	6018540	0.302648	1	0x90000000801e5320	os::fs::vfs::dentry::Dentry::is_negative::hc7bf16c6fa39e4ef (.llvm.17093518203036937599)
+70	5835316	0.293434	22	0x90000000802ad300	kernel_trap_handler
+71	5807186	0.292020	18	0x90000000802132e0	os::timer::timer::TimerWheelMgr::check::h7681f53745246aa7
+72	5755891	0.289440	2	0x90000000802cf150	__restore
+73	5740147	0.288649	21	0x9000000080080e20	os::task::task::TaskBlock::with_mut_vm_space_tag::h15bca0dbae2e3004
+74	5700231	0.286641	9	0x900000008029b620	os::task::manager::TaskTable::remove_task::h1fc7857d553760da
+75	5664678	0.284854	19	0x9000000080220140	_$LT$dyn$u20$os..fs..vfs..dentry..Dentry$GT$::follow::h235374a176b103b7
+76	5605010	0.281853	35	0x90000000800a2620	os::task::task::TaskBlock::with_thread_group::ha1b8eb67715a7be9
+77	5451307	0.274124	19	0x90000000800f49c0	os::mm::vm::uvm::UserAddrSpace::with_readable_user_range::h28e5e21903230480
+78	5437664	0.273438	1	0x90000000802d6b80	_$LT$hal..component..pagetable..loongarch64..PageTableEntry$u20$as$u20$hal..component..pagetable..PageTableEntryHal$GT$::new::h51d4a1249854698e
+79	5245554	0.263778	10	0x90000000802abe60	_$LT$hal..component..pagetable..loongarch64..PageTable$LT$A$GT$$u20$as$u20$hal..component..pagetable..PageTableHal$LT$hal..component..pagetable..loongarch64..PageTableEntry$C$A$GT$$GT$::find_pte::hfdb0079e9abf9ba1
+80	5057422	0.254317	28	0x90000000801f7660	os::mm::vm::uvm::_$LT$impl$u20$os..mm..vm..VmRegion$GT$::handle_page_fault::h07f38ff4763361d6
+81	5039680	0.253425	26	0x90000000801601a0	os::fs::ext4_native::native::block_cache::BlockCache::read_block_shared::h454cafd1ae40f060
+82	4973392	0.250092	14	0x9000000080109840	_$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$::getxattr::h0d17c38d765514e0
+83	4903395	0.246572	2	0x90000000802d8f60	hal::component::trap::loongarch64::_$LT$impl$u20$hal..component..trap..TrapTypeHal$u20$for$u20$hal..component..trap..TrapType$GT$::get_debug::h26d91f91b5c42789
+84	4627597	0.232703	2	0x9000000080111260	os::fs::vfs::inode::Inode::inode_type::h73f326e74d03177e
+85	4621038	0.232373	52	0x90000000800fac40	os::fs::ext4_native::native::block_cache::BlockCache::read_file_block_into_async::_$u7b$$u7b$closure$u7d$$u7d$::h8d22fed78e32944d
+86	4610294	0.231833	11	0x9000000080260680	alloc::raw_vec::finish_grow::h1e383a424ffb5c5f (.llvm.12299941810184993579)
+87	4432704	0.222903	2	0x90000000802384e0	os::processor::processor::current_task::hdc5bf77abcbef33c
+88	4228248	0.212621	56	0x9000000080036020	os::syscall::fs::sys_openat::hfe9929679727ce1d
+89	4165904	0.209486	4	0x90000000802d4e60	_$LT$hal..component..trap..loongarch64..TrapContext$u20$as$u20$hal..component..trap..TrapContextHal$GT$::mark_fx_save::h48d839e079021430
+90	4113170	0.206835	36	0x9000000080246aa0	os::fs::page::cache::FilePageCache::get_or_insert_placeholder::h654f22bdf4959641
+91	4069702	0.204649	14	0x90000000800f5ba0	_$LT$os..mm..vm..uvm..UserAddrSpace$u20$as$u20$core..ops..drop..Drop$GT$::drop::h25c634b34c9b83b6
+92	3958064	0.199035	5	0x90000000802cf260	__trap_from_kernel
+93	3922516	0.197247	51	0x90000000802bbbc0	os::fs::ext4_native::native::inode_table::Ext4InodeDisk::from_bytes::h47956d8e67310a94
+94	3582875	0.180168	2	0x90000000802d6d60	_$LT$hal..component..pagetable..loongarch64..PageTableEntry$u20$as$u20$hal..component..pagetable..PageTableEntryHal$GT$::is_valid::h2e86d457d97cb481
+95	3550134	0.178522	7	0x90000000802de8c0	_$LT$alloc..string..String$u20$as$u20$core..clone..Clone$GT$::clone::hd3cc546ba5bd3f3a
+96	3372702	0.169599	5	0x900000008008dba0	os::task::task::TaskBlock::do_exit::hb47a0f726543644d
+97	3361080	0.169015	2	0x90000000802d4ba0	_$LT$hal..component..trap..loongarch64..TrapContext$u20$as$u20$hal..component..trap..TrapContextHal$GT$::syscall_arg_nth::hf5d563e7b6b7d29a
+98	3186443	0.160233	14	0x900000008012e440	alloc::collections::btree::map::BTreeMap$LT$K$C$V$C$A$GT$::insert::h19a144db3a5f5eb3
+99	3173354	0.159575	3	0x9000000080298080	os::signal::manager::SignalState::dequeue_one::hae0d7620f99e38c7
+100	3169530	0.159383	15	0x9000000080254100	os::mm::allocator::heap_allocator::magazine_refill::hbc05341cb3f88cc5
+101	3134007	0.157596	29	0x90000000800f8420	os::mm::vm::uvm::PageMapper::map_private_file_page::h5473debeaaab7e4d
+102	3118246	0.156804	8	0x9000000080261820	alloc::raw_vec::RawVecInner$LT$A$GT$::reserve::do_reserve_and_handle::hfb19e981c36441b2
+103	3087048	0.155235	8	0x9000000080054d00	os::syscall::fs::copy_at_path::h2849d3f286086099 (.llvm.9077057444829693586)
+104	2888660	0.145259	1	0x90000000802dd740	loongArch64::register::base::estat::Estat::ecode::h716cd242d2c0bd96
+105	2835806	0.142601	58	0x900000008003c240	os::syscall::fs::sys_getdents64::h74449791c921cd80
+106	2813532	0.141481	36	0x9000000080236c20	os::fs::ext4_native::native::Ext4FileSystem::get_inode::hd1c18437e1f7b6d0
+107	2692536	0.135397	8	0x9000000080220940	os::fs::vfs::dentry::global_find_dentry::h7e6a37cd05034b6a
+108	2490618	0.125243	25	0x900000008026ec80	virtio_drivers::queue::VirtQueue$LT$H$C$_$GT$::add::h55f8eb07f9150ab0
+109	2481288	0.124774	42	0x900000008020f000	os::fs::ext4_native::native::block_cache::BlockCache::read_file_block_into_async::_$u7b$$u7b$closure$u7d$$u7d$::h8d22fed78e32944d
+110	2471558	0.124285	40	0x900000008005b020	os::syscall::fs::read_file_to_user::_$u7b$$u7b$closure$u7d$$u7d$::h44f689ab43b19342
+111	2468455	0.124129	1	0x90000000802d75e0	_$LT$hal..component..addr..common..PhysAddr$u20$as$u20$core..iter..range..Step$GT$::forward_checked::heed8d3a662d7c8cc
+112	2428812	0.122135	1	0x90000000802cf30c	__trap_from_kernel_frame_ready
+113	2238103	0.112545	21	0x9000000080113080	os::fs::ext4_native::native::extent::find_in_leaf_stable::h7b879942b8fd28f9
+114	2127568	0.106987	4	0x90000000802cf000	__trap_common
+115	2113792	0.106294	5	0x9000000080055500	os::task::task::TaskBlock::get_vm_space::hdd12d584ccb2265f
+116	2101338	0.105668	5	0x90000000802c51a0	os::smp::tlb::sync_free::free_frames_after_shootdown::h1a39a63ff2e92274
+117	2098845	0.105542	1	0x90000000802e4980	memmove
+118	2057698	0.103473	7	0x9000000080277fa0	os::syscall::SyscallNum::from_repr::heaaca0a325f3e8d9
+119	2055993	0.103388	13	0x90000000800998c0	os::task::task::TaskBlock::with_fd_table::h10271e1a5cca2534
+120	2044433	0.102806	39	0x90000000800ff280	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::_$u7b$$u7b$closure$u7d$$u7d$::h84fcb2d5cdd29693
+121	2034094	0.102286	28	0x90000000802b1160	_$LT$async_task..runnable..WithInfo$LT$F$GT$$u20$as$u20$async_task..runnable..Schedule$LT$M$GT$$GT$::schedule::h1ef54030e814553f
+122	2033910	0.102277	16	0x90000000801e7ce0	os::syscall::futex::futex_wake_key::h5ec0dd4f2be164ca
+123	2020341	0.101595	7	0x90000000802d53c0	_$LT$hal..component..trap..loongarch64..TrapContext$u20$as$u20$hal..component..trap..TrapContextHal$GT$::fx_restore::h1c7d046a9c1d0a2f
+124	1907230	0.095907	25	0x9000000080270560	virtio_drivers::queue::VirtQueue$LT$H$C$_$GT$::pop_used::hd63263a58cb78d2e
+125	1884792	0.094779	8	0x90000000802ba7a0	os::drivers::dma::loongarch64::_$LT$impl$u20$virtio_drivers..hal..Hal$u20$for$u20$os..drivers..dma..VirtioHal$GT$::share::h932392f7816dcd07
+126	1877760	0.094425	3	0x90000000802c6c60	_$LT$bitmap_allocator..BitAlloc16$u20$as$u20$bitmap_allocator..BitAlloc$GT$::alloc::h58573981a66de49a
+127	1786311	0.089826	1	0x90000000802d5ce0	hal::component::trap::loongarch64::restore::h0d83113095c1a350
+128	1661888	0.083570	14	0x90000000800c94c0	async_task::raw::RawTask$LT$F$C$T$C$S$C$M$GT$::wake::hb4c9bc48e8cb371e
+129	1657096	0.083329	20	0x90000000801752e0	_$LT$os..drivers..block..multiflight..RequestWait$u20$as$u20$core..future..future..Future$GT$::poll::h0ebf598f162c0e13
+130	1639440	0.082441	23	0x900000008017b660	os::drivers::block::multiflight::SmpVirtIOBlock$LT$T$GT$::read_blocks_async::_$u7b$$u7b$closure$u7d$$u7d$::h689beb42a717279b (.llvm.9788172643438099619)
+131	1607798	0.080850	3	0x9000000080220500	os::fs::vfs::dentry::cached_root_dentry::h052990a4ef4049de (.llvm.1642197909004363125)
+132	1587832	0.079846	3	0x90000000802cf04c	__trap_from_user_context_ready
+133	1573377	0.079119	3	0x90000000801043c0	_$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$::cache::h5df67015f2ab6882
+134	1547503	0.077818	19	0x90000000801e42a0	_$LT$os..fs..ext4_native..dentry..Ext4Dentry$u20$as$u20$os..fs..vfs..dentry..Dentry$GT$::new_neg_dentry::hd0800d96c13fc80b (.llvm.17093518203036937599)
+135	1537902	0.077335	4	0x9000000080053dc0	os::syscall::fs::rewrite_proc_pid_abs::hf9eca523679916c9
+136	1530229	0.076949	24	0x90000000800f39a0	os::mm::vm::uvm::UserAddrSpace::ensure_access_inner::h8cc2ca1a6e3e6432 (.llvm.4850322907865715176)
+137	1498320	0.075344	2	0x900000008028b280	_$LT$os..fs..ext4_native..file..Ext4File$u20$as$u20$os..fs..vfs..file..File$GT$::inode::hb46fcf6e11bad1e5
+138	1483230	0.074586	8	0x9000000080174c00	os::drivers::block::multiflight::IoRequest::take_sync_result::h7a1dfeb2b5780aa5
+139	1465033	0.073671	17	0x900000008028bb20	_$LT$os..fs..ext4_native..file..Ext4File$u20$as$u20$os..fs..vfs..file..File$GT$::read::_$u7b$$u7b$closure$u7d$$u7d$::h86c364f6f6403559
+140	1452639	0.073047	14	0x9000000080109280	_$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$::getattr::h78728dcadf030797
+141	1449560	0.072892	8	0x900000008025cc20	os::fs::vfs::inode::InodeInner::ctime::h901082261cd96562
+142	1449560	0.072892	8	0x900000008025c380	os::fs::vfs::inode::InodeInner::mtime::h4d61ed1c8f0959ee
+143	1449560	0.072892	8	0x900000008025bae0	os::fs::vfs::inode::InodeInner::atime::h44b1654b5e8dfd5c
+144	1415316	0.071170	21	0x90000000800c7a00	async_task::raw::RawTask$LT$F$C$T$C$S$C$M$GT$::run::h72a04ef85e67f6bb (.llvm.9220726788837739148)
+145	1402653	0.070534	2	0x90000000802d6b20	_$LT$hal..component..pagetable..loongarch64..PageLevel$u20$as$u20$core..convert..From$LT$usize$GT$$GT$::from::hf02290d8e26b9917
+146	1340829	0.067425	22	0x90000000800348a0	os::syscall::fs::try_io_bounce::h244dd2ba1641a125
+147	1299847	0.065364	14	0x9000000080132240	alloc::collections::btree::map::BTreeMap$LT$K$C$V$C$A$GT$::insert::hf7f561daf6969b92
+148	1232926	0.061999	19	0x90000000800984e0	os::task::task::TaskBlock::with_mut_time_recorder::h98597a3f09330529
+149	1215114	0.061103	31	0x900000008020e900	_$LT$core..future..poll_fn..PollFn$LT$F$GT$$u20$as$u20$core..future..future..Future$GT$::poll::h9cc43117e59d4757
+150	1198032	0.060244	13	0x900000008012f5c0	alloc::collections::btree::map::BTreeMap$LT$K$C$V$C$A$GT$::insert::h40adb23982405b93
+151	1193218	0.060002	21	0x90000000800fba60	os::fs::ext4_native::native::inode::Ext4NativeInode::new::hc831092a1af48339
+152	1164838	0.058575	6	0x900000008015e980	os::fs::ext4_native::native::bitmap::try_alloc_in_group::_$u7b$$u7b$closure$u7d$$u7d$::h957db34d523eb03a
+153	1147879	0.057722	18	0x9000000080294fa0	os::fs::page::page::Page::try_new::h140814ca27804002
+154	1133522	0.057000	30	0x900000008020fe60	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::_$u7b$$u7b$closure$u7d$$u7d$::h84fcb2d5cdd29693
+155	1129060	0.056776	18	0x9000000080112d40	os::fs::ext4_native::native::extent::map_block_stable::hc24fada86e2f2207
+156	1127695	0.056707	16	0x90000000802381c0	os::processor::processor::HartCpu::try_unwrap_with_mut_task_queue::h864fdbdfbf8ba069
+157	1125576	0.056601	18	0x90000000800fbec0	os::fs::ext4_native::native::inode::Ext4NativeInode::extent_snapshot::hf1d756744c0263cd
+158	1077024	0.054159	8	0x90000000802baa00	os::drivers::dma::loongarch64::_$LT$impl$u20$virtio_drivers..hal..Hal$u20$for$u20$os..drivers..dma..VirtioHal$GT$::unshare::hd7b2d2ace43713d3
+159	1058163	0.053211	9	0x9000000080082d40	os::task::task::TaskBlock::with_mut_vm_space_tag::he864494c5f63474f
+160	1056960	0.053150	11	0x9000000080238540	os::processor::processor::switch_out_current_task::hd4042f275106b101
+161	1038816	0.052238	1	0x90000000802587c0	__rust_alloc
+162	1011541	0.050866	12	0x9000000080086e60	os::task::task::TaskBlock::waker::hc4ad93cff5db70a6
+163	1007443	0.050660	20	0x900000008023a240	os::processor::processor::HartCpu::unwrap_with_mut_task_queue::hdf9b04d0396d7a65
+164	993555	0.049962	2	0x90000000801aa9a0	os::syscall::misc::sys_getrandom::h8f196cba5a94a247
+165	992395	0.049904	2	0x90000000802d4ca0	_$LT$hal..component..trap..loongarch64..TrapContext$u20$as$u20$hal..component..trap..TrapContextHal$GT$::ret_nth::h4cece7abc84f3309
+166	982631	0.049413	18	0x90000000800342c0	_$LT$os..syscall..fs..IoBounce$u20$as$u20$core..ops..drop..Drop$GT$::drop::h9007305016a36bb0
+167	981350	0.049348	12	0x90000000800302c0	alloc::collections::btree::navigate::_$LT$impl$u20$alloc..collections..btree..node..NodeRef$LT$BorrowType$C$K$C$V$C$alloc..collections..btree..node..marker..LeafOrInternal$GT$$GT$::find_leaf_edges_spanning_range::hdcdf28e8451a4b5f
+168	977094	0.049134	4	0x90000000802e3580	core::fmt::num::_$LT$impl$u20$core..fmt..LowerHex$u20$for$u20$i64$GT$::fmt::h1251cb6662ebc9fe
+169	941128	0.047325	14	0x9000000080035500	os::syscall::fs::handle_blocks_on_peer::hafa78bb29732dbe6
+170	935869	0.047061	6	0x900000008015a020	alloc::sync::Arc$LT$T$C$A$GT$::drop_slow::h0f1d0dca0fccf659
+171	913286	0.045925	2	0x90000000802c6cc0	_$LT$bitmap_allocator..BitAlloc16$u20$as$u20$bitmap_allocator..BitAlloc$GT$::dealloc::hd82d540752c03f1f
+172	897640	0.045139	15	0x900000008002e960	alloc::collections::btree::navigate::_$LT$impl$u20$alloc..collections..btree..node..NodeRef$LT$BorrowType$C$K$C$V$C$alloc..collections..btree..node..marker..LeafOrInternal$GT$$GT$::find_leaf_edges_spanning_range::h011c32956e40868b
+173	895305	0.045021	15	0x9000000080113b60	os::fs::ext4_native::native::extent::read_extent_node_checked_shared::h004c158d6753a369
+174	888755	0.044692	10	0x900000008012d640	alloc::collections::btree::map::BTreeMap$LT$K$C$V$C$A$GT$::try_insert::h4ea09a7ce9f36473
+175	815875	0.041027	5	0x90000000800e67e0	alloc::collections::vec_deque::VecDeque$LT$T$C$A$GT$::insert::h9ab1df303b6b562b
+176	809819	0.040722	13	0x9000000080288920	os::smp::tlb::tlb_shootdown_scope_addr_cause::h3ecdeb44521a446d (.llvm.1467915116774017886)
+177	804170	0.040438	18	0x9000000080106800	_$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$::cache_read_at_async::_$u7b$$u7b$closure$u7d$$u7d$::h797579138c509a49
+178	802980	0.040379	16	0x900000008020e240	_$LT$core..future..poll_fn..PollFn$LT$F$GT$$u20$as$u20$core..future..future..Future$GT$::poll::h7a6f8b4651a16bdb
+179	802692	0.040364	20	0x90000000800bd4c0	os::task::task::TaskBlock::exec::_$u7b$$u7b$closure$u7d$$u7d$::h3334023ccc9f3fa3
+180	801400	0.040299	15	0x9000000080176040	os::drivers::block::multiflight::kick_engines_if_work::h6d7a6ecbcbb26c52
+181	799503	0.040204	12	0x900000008009ebe0	os::task::task::TaskBlock::with_mut_fd_table::h935ade12a3ad7975
+182	795093	0.039982	12	0x900000008012c240	_$LT$alloc..collections..btree..map..Keys$LT$K$C$V$GT$$u20$as$u20$core..iter..traits..iterator..Iterator$GT$::next::h925451fe01954231
+183	772272	0.038834	16	0x90000000801f6d80	os::mm::vm::uvm::_$LT$impl$u20$os..mm..vm..VmRegion$GT$::protect_into::ha5767ca2d3438b22
+184	768171	0.038628	15	0x9000000080054080	os::syscall::fs::at_lookup_base_dentry::h7d4f1c82b8df54b3
+185	753648	0.037898	8	0x900000008026b580	os::task::fs::FdTable::alloc_and_install::hf487cd3e86763eb5
+186	753492	0.037890	19	0x9000000080171ae0	os::fs::ext4_native::native::block_cache::BlockCache::insert::h3faaf4006ba48280 (.llvm.16761886789526483921)
+187	750935	0.037761	18	0x9000000080074880	_$LT$os..task..schedule..KernTaskFut$LT$F$GT$$u20$as$u20$core..future..future..Future$GT$::poll::h66f78ae3f9732cc7
+188	736065	0.037014	13	0x90000000800c85c0	async_task::raw::RawTask$LT$F$C$T$C$S$C$M$GT$::run::h96d39ce2fc1a4d6c (.llvm.9220726788837739148)
+189	731748	0.036797	12	0x90000000801134e0	os::fs::ext4_native::native::extent::search_node_stable::heaf9de14a5cf6c9c
+190	706797	0.035542	8	0x9000000080174380	os::drivers::block::multiflight::IoRequest::read::h0bb271f27fad2d41
+191	684024	0.034397	2	0x90000000801e76c0	os::syscall::futex::remove_waiter_everywhere::h04daa615d8787a3a (.llvm.5546178835097135721)
+192	673842	0.033885	15	0x90000000802dffa0	core::fmt::write::h25cc331b6d6a2f70
+193	673140	0.033849	8	0x9000000080291ec0	virtio_drivers::device::blk::VirtIOBlk$LT$H$C$T$GT$::read_blocks_nb::h768919a7e2fdcb19
+194	672135	0.033799	10	0x9000000080288c20	os::smp::tlb::TlbBatch::add::h97c608628f67bd3e
+195	659474	0.033162	9	0x9000000080035680	os::syscall::fs::sys_close::h847e6f18027d9e3e
+196	652662	0.032820	1	0x90000000801035e0	_$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$::inode_inner::h3febb9719e44c857 (.llvm.5221358864940768369)
+197	646635	0.032517	2	0x90000000802c61a0	_$LT$os..processor..context..SumGuard$u20$as$u20$core..ops..drop..Drop$GT$::drop::hdda39a157c36fb77
+198	619105	0.031132	14	0x9000000080174ee0	os::drivers::block::multiflight::IoRequest::finish::h14b185d59c202d4e
+199	611850	0.030767	1	0x90000000800fe9c0	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_once::_$u7b$$u7b$closure$u7d$$u7d$::h8d7a8d7f43284cef
+200	606450	0.030496	2	0x90000000801ade00	os::syscall::misc::sys_prctl::hbe78b168204a0703
+201	603954	0.030370	5	0x90000000802de9a0	_$LT$alloc..string..String$u20$as$u20$core..fmt..Write$GT$::write_str::he576887273d2884b
+202	601880	0.030266	9	0x9000000080097dc0	os::task::task::TaskBlock::with_mut_time_recorder::h7802d21d32b04e43
+203	588957	0.029616	6	0x90000000802d5100	_$LT$hal..component..trap..loongarch64..TrapContext$u20$as$u20$hal..component..trap..TrapContextHal$GT$::fx_yield_task::h374721dfc1d133fb
+204	582972	0.029315	1	0x90000000802d6c80	_$LT$hal..component..pagetable..loongarch64..PageTableEntry$u20$as$u20$hal..component..pagetable..PageTableEntryHal$GT$::set_flags::h2da8386627a473c1
+205	582460	0.029290	11	0x90000000802b70e0	_$LT$core..iter..adapters..cloned..Cloned$LT$I$GT$$u20$as$u20$core..iter..traits..iterator..Iterator$GT$::next::hedc99182766925e9
+206	578837	0.029107	13	0x90000000801deea0	core::ptr::drop_in_place$LT$os..fs..ext4_native..dentry..Ext4Dentry$GT$::hf627068f28dec16f (.llvm.17093518203036937599)
+207	566992	0.028512	12	0x90000000802951e0	os::fs::page::page::Page::publish_ready::h4dfcc787b28dee47 (.llvm.15784625645654250858)
+208	561360	0.028229	2	0x90000000802d4d00	_$LT$hal..component..trap..loongarch64..TrapContext$u20$as$u20$hal..component..trap..TrapContextHal$GT$::set_ret_nth::h0ab4a07d64538459
+209	552324	0.027774	20	0x90000000802649e0	os::fs::ext4_native::native::directory::read_dir::hf96a7d4907b0b7a2
+210	550622	0.027689	4	0x90000000800fa660	core::ptr::drop_in_place$LT$$u5b$core..option..Option$LT$os..fs..page..cache..FilePageCache..get_or_fill_async$LT$os..fs..page..cache..FilePageCache..get_or_fill_ra_async$LT$$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$..read_page_at_async..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$$C$$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$..read_page_at_async..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$$GT$..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$$C$$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$..read_page_at_async..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$$GT$..$u7b$$u7b$closure$u7d$$u7d$$GT$$u3b$$u20$8$u5d$$GT$::hd013ffe08e1aa203
+211	550476	0.027681	10	0x90000000800300a0	alloc::collections::btree::navigate::_$LT$impl$u20$alloc..collections..btree..node..NodeRef$LT$BorrowType$C$K$C$V$C$alloc..collections..btree..node..marker..LeafOrInternal$GT$$GT$::find_leaf_edges_spanning_range::hc500409956e6b482
+212	534045	0.026855	2	0x90000000801e5280	os::fs::vfs::dentry::Dentry::state::h5c4e9e219181f1df (.llvm.17093518203036937599)
+213	531328	0.026718	12	0x9000000080178b40	os::drivers::block::multiflight::Engine$LT$T$GT$::wait_sync::h83f51bcd2fba547f
+214	520450	0.026171	10	0x90000000800c8ce0	async_task::raw::RawTask$LT$F$C$T$C$S$C$M$GT$::wake::h1e3b35b295586329
+215	507695	0.025530	7	0x90000000801e3560	_$LT$os..fs..ext4_native..dentry..Ext4Dentry$u20$as$u20$os..fs..vfs..dentry..Dentry$GT$::open::h12658e0dd9a6f5af (.llvm.17093518203036937599)
+216	489023	0.024591	13	0x9000000080138760	_$LT$alloc..collections..btree..map..IntoIter$LT$K$C$V$C$A$GT$$u20$as$u20$core..ops..drop..Drop$GT$::drop::hcf85f19090037cf8
+217	476735	0.023973	10	0x900000008028c480	os::fs::vfs::file::File::flags::ha94e5b7cf8a8c392
+218	463860	0.023326	9	0x900000008009d340	os::task::task::TaskBlock::with_mut_fd_table::h24c5489780d38dff
+219	447462	0.022501	13	0x90000000802e0200	core::fmt::Formatter::pad_integral::hf466e821cc6c2ea0
+220	442265	0.022240	2	0x90000000802d6d20	_$LT$hal..component..pagetable..loongarch64..PageTableEntry$u20$as$u20$hal..component..pagetable..PageTableEntryHal$GT$::is_dirty::hf70a05e37f1a000c
+221	442258	0.022239	3	0x9000000080138140	_$LT$alloc..collections..btree..map..IntoIter$LT$K$C$V$C$A$GT$$u20$as$u20$core..ops..drop..Drop$GT$::drop::h47483031f18f11df
+222	432354	0.021741	9	0x90000000802bc580	os::fs::ext4_native::native::inode_table::Ext4InodeDisk::read::h8be5f384d044cc81
+223	414512	0.020844	11	0x90000000800136c0	alloc::collections::btree::node::Handle$LT$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Mut$C$K$C$V$C$alloc..collections..btree..node..marker..Internal$GT$$C$alloc..collections..btree..node..marker..KV$GT$::split::h21f83bc1814617d8
+224	410012	0.020618	14	0x90000000801e4520	os::fs::vfs::dentry::Dentry::parent::hbb29f9997888aae2 (.llvm.17093518203036937599)
+225	399260	0.020077	9	0x90000000802b0d00	range_map::RangeMap$LT$U$C$V$C$A$GT$::force_remove_one::h2fb9717d787a39e3
+226	398857	0.020057	8	0x90000000801f6560	os::mm::vm::uvm::_$LT$impl$u20$os..mm..vm..VmRegion$GT$::map::hf7587c5b3587eb72
+227	397808	0.020004	4	0x90000000802dea40	_$LT$alloc..string..String$u20$as$u20$core..fmt..Write$GT$::write_char::hc7f8bbc5400c6099
+228	395552	0.019891	1	0x900000008028b0e0	_$LT$T$u20$as$u20$core..any..Any$GT$::type_id::h184938343f588c20
+229	392834	0.019754	3	0x90000000800e77a0	alloc::collections::vec_deque::VecDeque$LT$T$C$A$GT$::wrap_copy::h8c7ffc764ea381e3 (.llvm.10469229873502092240)
+230	390555	0.019639	11	0x9000000080124a20	alloc::vec::in_place_collect::_$LT$impl$u20$alloc..vec..spec_from_iter..SpecFromIter$LT$T$C$I$GT$$u20$for$u20$alloc..vec..Vec$LT$T$GT$$GT$::from_iter::hbead25bc5bd62346
+231	387592	0.019490	2	0x9000000080191f40	os::syscall::process::clone_finalize::_$u7b$$u7b$closure$u7d$$u7d$::hdd72e023e05b36ce (.llvm.5063581031474157601)
+232	387448	0.019483	4	0x90000000802b2760	_$LT$os..drivers..block..pci_blk..VirtIOPCIBlock$u20$as$u20$os..devices..BlockDevice$GT$::read_block_async::he3cd2c2eae5d219b
+233	386496	0.019435	7	0x9000000080235a80	os::fs::ext4_native::native::Ext4FileSystem::snapshot_group::ha99a053fa5b553fd
+234	382540	0.019236	3	0x900000008028ba80	_$LT$os..fs..ext4_native..file..Ext4File$u20$as$u20$os..fs..vfs..file..File$GT$::read::h6e1b78a2c869d8ed
+235	380850	0.019151	6	0x90000000801335a0	alloc::collections::btree::map::BTreeMap$LT$K$C$V$C$A$GT$::get_mut::h7d6e424a36568183
+236	368539	0.018532	4	0x90000000800e8740	core::option::Option$LT$T$GT$::filter::hb450c5d5ec97e10d
+237	364312	0.018320	9	0x90000000802396e0	os::processor::processor::HartCpu::unwrap_with_mut_task_queue::h57ab71f70d88d024
+238	348910	0.017545	17	0x90000000800ec5a0	os::mm::vm::uvm::UserAddrSpace::detach_region::h23ec917b1a6d6ed0
+239	347789	0.017489	6	0x900000008015b5e0	alloc::sync::Arc$LT$T$C$A$GT$::drop_slow::h5d7ff1640112f011
+240	347170	0.017458	6	0x90000000801f6300	os::mm::vm::uvm::_$LT$impl$u20$os..mm..vm..VmRegion$GT$::split_off::h042b6ee3503059c6
+241	346576	0.017428	6	0x90000000802de240	alloc::raw_vec::RawVecInner$LT$A$GT$::reserve::do_reserve_and_handle::hd0116ed0a8f6daa7
+242	338118	0.017003	13	0x90000000800496c0	os::syscall::fs::sys_fnctl::h584f7042ec88e8a3
+243	335896	0.016891	10	0x90000000802b02a0	range_map::RangeMap$LT$U$C$V$C$A$GT$::extend_back::h34b0a3be9f1d86cf
+244	333633	0.016777	12	0x90000000801e21e0	_$LT$os..fs..ext4_native..dentry..Ext4Dentry$u20$as$u20$os..fs..vfs..dentry..Dentry$GT$::ordered_children_window::h17c93df668020b71 (.llvm.17093518203036937599)
+245	328859	0.016537	5	0x9000000080237da0	os::processor::processor::SmpRunQueue::push_front::he9530d85efb33155
+246	327300	0.016459	12	0x900000008025c660	os::fs::vfs::inode::InodeInner::set_ctime::hea06fbf867a83227
+247	326310	0.016409	12	0x900000008025bdc0	os::fs::vfs::inode::InodeInner::set_mtime::h21770bb41a32fa98
+248	325351	0.016361	8	0x9000000080174920	os::drivers::block::multiflight::IoRequest::is_cancelled::h91bf4d420f6530dd
+249	323081	0.016246	8	0x9000000080003900	alloc::collections::btree::node::Handle$LT$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Mut$C$K$C$V$C$alloc..collections..btree..node..marker..Leaf$GT$$C$alloc..collections..btree..node..marker..Edge$GT$::insert_recursing::h32f835e9dcf20e2f
+250	321299	0.016157	7	0x9000000080125f60	_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$alloc..vec..spec_extend..SpecExtend$LT$T$C$I$GT$$GT$::spec_extend::h39bf39251db41e7d
+251	317916	0.015987	8	0x90000000800069e0	alloc::collections::btree::node::Handle$LT$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Mut$C$K$C$V$C$alloc..collections..btree..node..marker..Leaf$GT$$C$alloc..collections..btree..node..marker..Edge$GT$::insert_recursing::h574e0727d509ee92
+252	314068	0.015793	7	0x90000000800f2100	os::mm::vm::uvm::UserAddrSpace::maps_string::h6f5c3aec9dbf031c
+253	312775	0.015728	8	0x90000000801e5a00	hashbrown::raw::RawTable$LT$T$C$A$GT$::find::he8c605e093c493ba
+254	307050	0.015440	2	0x9000000080244e80	_$LT$os..fs..page..cache..AsyncFillGuard$u20$as$u20$core..ops..drop..Drop$GT$::drop::hd8ba216e0ee8b1d0
+255	299456	0.015058	1	0x90000000800f9e40	_$LT$T$u20$as$u20$core..any..Any$GT$::type_id::h7f380174a30632a9
+256	295325	0.014851	2	0x9000000080137720	_$LT$alloc..collections..btree..map..BTreeMap$LT$K$C$V$C$A$GT$$u20$as$u20$core..ops..drop..Drop$GT$::drop::hd95036630098823b
+257	291327	0.014650	9	0x90000000801296e0	_$LT$alloc..vec..Vec$LT$T$GT$$u20$as$u20$alloc..vec..spec_from_iter..SpecFromIter$LT$T$C$I$GT$$GT$::from_iter::h8bc15f0df9dc50b9
+258	288133	0.014489	11	0x9000000080192c40	os::syscall::process::collect_exec_args::he3ccdbe3db819b4e
+259	288104	0.014488	2	0x90000000800c5340	async_task::raw::RawTask$LT$F$C$T$C$S$C$M$GT$::clone_waker::h20f271826a456bd3 (.llvm.9220726788837739148)
+260	281380	0.014149	4	0x9000000080059d00	core::ptr::drop_in_place$LT$os..syscall..fs..read_file_to_user..$u7b$$u7b$closure$u7d$$u7d$$GT$::he57fc36b3152402c
+261	280981	0.014129	11	0x900000008026b940	os::task::fs::FdTable::dup_with_bound::h757d8b5fd9d2e5ec
+262	280830	0.014122	8	0x900000008028c760	os::fs::vfs::file::File::set_flags::h8821682d7762dce4
+263	279816	0.014071	3	0x90000000802a4040	_$LT$salsa20..SalsaCore$LT$R$GT$$u20$as$u20$cipher..stream_core..StreamCipherCore$GT$::process_with_backend::h9ed90e60a195ce73
+264	278874	0.014023	9	0x900000008000cae0	alloc::collections::btree::node::Handle$LT$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Mut$C$K$C$V$C$alloc..collections..btree..node..marker..Leaf$GT$$C$alloc..collections..btree..node..marker..Edge$GT$::insert_recursing::hb3876db617ff1a48
+265	277992	0.013979	5	0x90000000802de340	alloc::raw_vec::finish_grow::h0e0693f7ced2ba84
+266	277926	0.013976	5	0x90000000801f9e60	alloc::collections::btree::map::entry::VacantEntry$LT$K$C$V$C$A$GT$::insert::h35c8efb4a8314a9e
+267	277088	0.013934	4	0x9000000080113420	os::fs::ext4_native::native::extent::index_predecessor::h70ab9fbb5528deea
+268	276213	0.013890	6	0x900000008000c0c0	alloc::collections::btree::node::Handle$LT$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Mut$C$K$C$V$C$alloc..collections..btree..node..marker..Leaf$GT$$C$alloc..collections..btree..node..marker..Edge$GT$::insert_recursing::hafe538f5357945f3
+269	271249	0.013640	8	0x90000000802c48a0	os::mm::page_table::translate_uva_checked::ha6b25c230793b867
+270	269256	0.013540	5	0x90000000802c7ac0	_$LT$virtio_drivers..transport..pci..PciTransport$u20$as$u20$virtio_drivers..transport..Transport$GT$::notify::h96332793646dcd52
+271	266910	0.013422	4	0x9000000080057220	core::ptr::drop_in_place$LT$os..syscall..fs..sys_read..$u7b$$u7b$closure$u7d$$u7d$$GT$::hd3e7323de224a66d
+272	261748	0.013162	4	0x90000000801e5dc0	os::syscall::futex::resolve_key::h3515d9db80c68f20
+273	258381	0.012993	8	0x90000000802aff20	range_map::RangeMap$LT$U$C$V$C$A$GT$::try_insert::h13e716a0a3117ff9
+274	256695	0.012908	1	0x900000008020fe20	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_once_async::_$u7b$$u7b$closure$u7d$$u7d$::_$u7b$$u7b$closure$u7d$$u7d$::h0fe36051fb6f701f
+275	253098	0.012727	3	0x90000000801046a0	_$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$::read_page_at_async::hb01f0f37d2d2d47c
+276	251863	0.012665	4	0x90000000800ca1a0	async_task::raw::RawTask$LT$F$C$T$C$S$C$M$GT$::schedule::h14fd59b74efc6035 (.llvm.9220726788837739148)
+277	247257	0.012434	9	0x9000000080175a80	_$LT$os..drivers..block..multiflight..Engine$LT$T$GT$$u20$as$u20$os..drivers..block..multiflight..EngineDriver$GT$::kick_if_work::h37bcc01a20faea89
+278	247220	0.012432	1	0x90000000801ded80	_$LT$T$u20$as$u20$downcast_rs..Downcast$GT$::as_any::he5631e9fd23ea0e0
+279	243466	0.012243	4	0x9000000080258840	__rust_realloc
+280	239886	0.012063	2	0x9000000080194140	os::syscall::process::find_waitable_child::_$u7b$$u7b$closure$u7d$$u7d$::h5206198a429e77b3
+281	239274	0.012032	5	0x90000000800b3be0	_$LT$core..pin..Pin$LT$P$GT$$u20$as$u20$core..future..future..Future$GT$::poll::h64c3de748e7ad289
+282	238432	0.011990	12	0x90000000800ed880	os::mm::vm::uvm::UserAddrSpace::unmap_range::h84dce1b4648d31ce
+283	238310	0.011984	6	0x9000000080175700	os::drivers::block::multiflight::PumpEvent::signal::h787d3a509ea590ae
+284	236370	0.011886	2	0x900000008028c1c0	os::fs::vfs::file::File::dentry::h4516479bd5002b86
+285	234508	0.011792	3	0x9000000080173ec0	core::ptr::drop_in_place$LT$os..drivers..block..multiflight..RequestWait$GT$::hbe79822f86c6de85
+286	225732	0.011351	2	0x90000000802ddd20	loongArch64::register::mmu::pgdl::set_base::hc89644f8945c56ca
+287	223560	0.011242	2	0x900000008028b120	core::ptr::drop_in_place$LT$$LT$os..fs..ext4_native..file..Ext4File$u20$as$u20$os..fs..vfs..file..File$GT$..read..$u7b$$u7b$closure$u7d$$u7d$$GT$::h6806a377657b10ea
+288	223550	0.011241	3	0x90000000800f9120	_$LT$os..mm..vm..uvm..MmapFiller$u20$as$u20$os..mm..vm..uvm..LazyRegionFiller$GT$::handle_lazy_page_fault::he826f1d038cdc2c2
+289	213095	0.010716	5	0x90000000801d78e0	os::task::task::TaskBlock::get_vm_space::hdd12d584ccb2265f
+290	210650	0.010593	1	0x90000000801df060	_$LT$os..fs..ext4_native..dentry..Ext4Dentry$u20$as$u20$os..fs..vfs..dentry..Dentry$GT$::children_snapshot_complete::h0aa60f2ec6ff419c (.llvm.17093518203036937599)
+291	206555	0.010387	9	0x90000000801f6ba0	os::mm::vm::uvm::_$LT$impl$u20$os..mm..vm..VmRegion$GT$::unmap_into::h15ea3636cfd71e0a
+292	206360	0.010377	7	0x9000000080285540	os::task::utils::StackWriter::push_bytes::h764aab167b6baa28
+293	195714	0.009842	4	0x90000000800e8c80	os::mm::vm::uvm::UserAddrSpace::activate_and_pgdl::hedbe24c54658adcf
+294	193724	0.009742	3	0x9000000080173a40	core::ptr::drop_in_place$LT$os..drivers..block..multiflight..SmpVirtIOBlock$LT$virtio_drivers..transport..pci..PciTransport$GT$..read_blocks_async..$u7b$$u7b$closure$u7d$$u7d$$GT$::h5c7dfb4c1abcbc43 (.llvm.9788172643438099619)
+295	192119	0.009661	5	0x9000000080072260	os::task::task::TaskBlock::get_vm_space::hdd12d584ccb2265f
+296	189310	0.009520	3	0x90000000801dee00	core::ptr::drop_in_place$LT$os..fs..ext4_native..file..Ext4File$GT$::h1b61ba92e9756f33
+297	187185	0.009413	3	0x900000008025cf00	_$LT$dyn$u20$os..fs..vfs..inode..Inode$GT$::access::h110e3987a89dc4b8
+298	187160	0.009412	1	0x90000000800f9f00	_$LT$T$u20$as$u20$downcast_rs..Downcast$GT$::as_any::h6ba97e6dae9a1d6d (.llvm.5221358864940768369)
+299	186219	0.009364	7	0x90000000801e4ac0	os::fs::vfs::dentry::Dentry::name::h5606049b5ff03886 (.llvm.17093518203036937599)
+300	180570	0.009080	6	0x90000000800f55e0	os::mm::vm::uvm::UserAddrSpace::with_readable_user_range::h5ddacf800a2d6a5b
+301	176184	0.008860	7	0x90000000801e36e0	_$LT$os..fs..ext4_native..dentry..Ext4Dentry$u20$as$u20$os..fs..vfs..dentry..Dentry$GT$::load_child_dentry::h23a3556aafc03071 (.llvm.17093518203036937599)
+302	172515	0.008675	6	0x900000008025b800	os::fs::vfs::inode::InodeInner::set_atime::hc369af72aa2f5284
+303	168863	0.008491	7	0x90000000802de440	alloc::fmt::format::format_inner::h6c33497c440d050e
+304	168285	0.008462	2	0x90000000802e2f40	core::alloc::layout::Layout::is_size_align_valid::hfc790e9e2088f91e
+305	164900	0.008292	7	0x90000000800ea4a0	os::mm::vm::uvm::UserAddrSpace::push_area::hf6d4e821c62d481e
+306	164041	0.008249	9	0x90000000802b7200	core::iter::traits::iterator::Iterator::nth::h93653a99452d91df (.llvm.18038306191959937092)
+307	156856	0.007888	7	0x90000000800ebc20	os::mm::vm::uvm::UserAddrSpace::alloc_anon_area::hf6d52a19f2396148
+308	154726	0.007781	3	0x90000000800fa520	core::ptr::drop_in_place$LT$os..fs..page..cache..FilePageCache..get_or_fill_async$LT$os..fs..page..cache..FilePageCache..get_or_fill_ra_async$LT$$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$..read_page_at_async..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$$C$$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$..read_page_at_async..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$$GT$..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$$C$$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$..read_page_at_async..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$..$u7b$$u7b$closure$u7d$$u7d$$GT$..$u7b$$u7b$closure$u7d$$u7d$$GT$::h17453d09db905763
+309	152009	0.007644	8	0x90000000801cada0	os::syscall::mm::sys_mmap::hb26baf3b92e49417
+310	150896	0.007588	6	0x9000000080028580	alloc::collections::btree::remove::_$LT$impl$u20$alloc..collections..btree..node..Handle$LT$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Mut$C$K$C$V$C$alloc..collections..btree..node..marker..Leaf$GT$$C$alloc..collections..btree..node..marker..KV$GT$$GT$::remove_leaf_kv::hc50c24d524f2b286
+311	148976	0.007491	6	0x9000000080133d20	_$LT$alloc..collections..btree..map..BTreeMap$LT$K$C$V$C$A$GT$$u20$as$u20$core..clone..Clone$GT$::clone::clone_subtree::h85cabf30a84a226e (.llvm.4574101801457019716)
+312	145548	0.007319	4	0x90000000800fe920	os::fs::ext4_native::native::inode::Ext4NativeInode::inode_from_dirent::hec8f57bc436e3923
+313	136206	0.006849	2	0x90000000802e05e0	core::fmt::Formatter::pad_integral::write_prefix::h93954446ffa7aea6
+314	133336	0.006705	4	0x900000008004b240	os::syscall::fs::check_inode_access_bits::h2c9bf1b21c661c1a (.llvm.9077057444829693586)
+315	131744	0.006625	4	0x90000000800a0d60	os::task::task::TaskBlock::with_mut_fd_table::hf79812220f8cfd3d
+316	131514	0.006613	2	0x900000008016cdc0	os::fs::ext4_native::native::block_cache::BlockCache::claim_block_free::h53778f06c46bc877
+317	129714	0.006523	5	0x9000000080031b00	_$LT$T$u20$as$u20$alloc..slice..hack..ConvertVec$GT$::to_vec::h3d05adf1086c184e
+318	126046	0.006338	3	0x90000000800fa000	core::ptr::drop_in_place$LT$os..fs..ext4_native..native..inode..Ext4NativeInode..read_data_once_async..$u7b$$u7b$closure$u7d$$u7d$$GT$::h76889b9d668a0251
+319	125976	0.006335	2	0x9000000080081ce0	os::task::task::TaskBlock::with_mut_vm_space_tag::h6c4bd02a4efbdfc1
+320	125013	0.006286	2	0x9000000080058900	core::ptr::drop_in_place$LT$os..syscall..futex..sys_futex..$u7b$$u7b$closure$u7d$$u7d$$GT$::he72bab7ac450bb72
+321	124792	0.006275	8	0x90000000800ea760	os::mm::vm::uvm::UserAddrSpace::reset_heap_break::h640b5515d4f637e3
+322	123885	0.006230	5	0x90000000802b07e0	range_map::RangeMap$LT$U$C$V$C$A$GT$::is_range_free::hee73b8c35ee5bcac
+323	123606	0.006216	3	0x90000000800fa160	core::ptr::drop_in_place$LT$$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$..read_page_at_async..$u7b$$u7b$closure$u7d$$u7d$$GT$::hfcd5a0f9eaec1274
+324	121870	0.006128	3	0x90000000802ddc60	loongArch64::register::mmu::asid::set_asid::hc6ea629f5b868271
+325	119692	0.006019	2	0x900000008016dc80	os::fs::ext4_native::native::block_cache::BlockCache::prepare_allocated_block::h8f01fe7187dfe099
+326	115926	0.005829	5	0x90000000800c5ac0	async_task::raw::RawTask$LT$F$C$T$C$S$C$M$GT$::wake_by_ref::h31d86247effea589
+327	112560	0.005660	7	0x90000000800809c0	os::task::task::TaskBlock::with_mut_vm_space_tag::h0e3f69e953c2cf8a
+328	105493	0.005305	4	0x90000000800a5320	os::task::task::TaskBlock::with_sig_manager::h61e9fdf8e20103f5
+329	103908	0.005225	1	0x9000000080112d00	os::fs::ext4_native::native::extent::Ext4ExtentIdx::parse::he478a58d56cf1a12
+330	103166	0.005188	5	0x90000000801f5ba0	os::mm::vm::uvm::_$LT$impl$u20$os..mm..vm..VmRegion$GT$::mark_detached_shared_file_frames_dirty::hd242b2a77d7e99b3
+331	102881	0.005173	4	0x900000008023e060	os::mm::user::UserMutPtr$LT$u8$GT$::cstr_slice::he88187a073f334c9
+332	102413	0.005150	5	0x9000000080092a60	os::task::signal::_$LT$impl$u20$os..task..task..TaskBlock$GT$::set_wake_up_sigs::h41019dd169a26a46
+333	100980	0.005078	6	0x900000008011b780	os::fs::ext4_native::native::extent::parse_leaf_entries_checked::hb70a39032c63b660
+334	92826	0.004668	2	0x90000000802d87e0	hal::component::instruction::loongarch64::_$LT$impl$u20$hal..component..instruction..InstructionHal$u20$for$u20$hal..component..instruction..Instruction$GT$::send_ipi::h56e443a853df5f0e
+335	91904	0.004621	5	0x9000000080285860	os::task::utils::user_stack_init::h7203d07d26fae51c
+336	88436	0.004447	3	0x9000000080087460	os::task::task::TaskBlock::fork::h3c2e1bdb1e396829
+337	82069	0.004127	3	0x9000000080286be0	alloc::collections::binary_heap::BinaryHeap$LT$T$C$A$GT$::pop::ha12de2503bc8423c
+338	81840	0.004115	5	0x900000008012c8a0	_$LT$alloc..collections..btree..map..IntoIter$LT$K$C$V$C$A$GT$$u20$as$u20$core..iter..traits..iterator..Iterator$GT$::next::h1e0218ed25c3cc32
+339	81514	0.004099	3	0x90000000801a9d60	_$LT$alloc..vec..into_iter..IntoIter$LT$T$C$A$GT$$u20$as$u20$core..ops..drop..Drop$GT$::drop::h52a89d01e9e655f8
+340	80172	0.004032	4	0x90000000802b38c0	os::mm::asid::la_context_for_cpu::hd7868363ec50af2a
+341	79474	0.003996	4	0x900000008020d4c0	_$LT$core..future..poll_fn..PollFn$LT$F$GT$$u20$as$u20$core..future..future..Future$GT$::poll::h43db3e11fcfee9d9
+342	78320	0.003938	2	0x90000000802e1600	_$LT$char$u20$as$u20$core..fmt..Display$GT$::fmt::h581aef42b2bfa172
+343	76521	0.003848	2	0x9000000080030d40	core::ptr::drop_in_place$LT$core..option..Option$LT$alloc..vec..Vec$LT$alloc..sync..Arc$LT$dyn$u20$os..fs..vfs..dentry..Dentry$GT$$GT$$GT$$GT$::h690b8597b24353b5
+344	76300	0.003837	5	0x90000000801fa0c0	alloc::collections::btree::map::entry::OccupiedEntry$LT$K$C$V$C$A$GT$::remove_kv::h0739761e10efbc30
+345	73840	0.003713	3	0x900000008002c860	alloc::collections::btree::remove::_$LT$impl$u20$alloc..collections..btree..node..Handle$LT$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Mut$C$K$C$V$C$alloc..collections..btree..node..marker..LeafOrInternal$GT$$C$alloc..collections..btree..node..marker..KV$GT$$GT$::remove_kv_tracking::h843024264906978d
+346	72998	0.003671	3	0x9000000080260ac0	alloc::raw_vec::RawVec$LT$T$C$A$GT$::grow_one::h12e683eb386ca3c5
+347	72558	0.003649	2	0x90000000802c3e20	hal::util::smart_point::StrongArc$LT$T$C$A$GT$::alloc_payload::ha8481022e48b22dd
+348	69495	0.003495	3	0x9000000080260de0	alloc::raw_vec::RawVec$LT$T$C$A$GT$::grow_one::h394e396bc1a29205
+349	69490	0.003494	2	0x900000008015e7c0	os::fs::ext4_native::native::bitmap::try_alloc_inode_in_group::_$u7b$$u7b$closure$u7d$$u7d$::h925df3d09d940480
+350	68898	0.003465	3	0x9000000080008dc0	alloc::collections::btree::node::Handle$LT$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Mut$C$K$C$V$C$alloc..collections..btree..node..marker..Leaf$GT$$C$alloc..collections..btree..node..marker..Edge$GT$::insert_recursing::h798dfe71eecb16f4
+351	68112	0.003425	2	0x90000000802e06a0	core::fmt::Formatter::pad::h0d8c3505a260c341
+352	68064	0.003423	2	0x90000000802ac380	hal::component::pagetable::PageTableEntryHal::set_writable::h66553091446864af
+353	66285	0.003333	2	0x90000000801f5d80	os::mm::vm::uvm::_$LT$impl$u20$os..mm..vm..VmRegion$GT$::harvest_shared_file_dirty::hf129f067982db127
+354	65708	0.003304	2	0x90000000800c4b20	async_task::raw::RawTask$LT$F$C$T$C$S$C$M$GT$::drop_waker::h2e2e23136a6fc8f4
+355	63824	0.003209	4	0x9000000080288e60	os::smp::tlb::TlbBatch::flush::hec20db637611f879
+356	63714	0.003204	5	0x90000000802b0f00	range_map::RangeMap$LT$U$C$V$C$A$GT$::get_mut::h2c4da77994e83f88
+357	63096	0.003173	2	0x9000000080167380	os::fs::ext4_native::native::block_cache::BlockCache::modify_two_resident::h3d5761fcef8ad912
+358	62550	0.003145	3	0x900000008022d7c0	os::mm::allocator::frame_allocator::frames_alloc::h912d7d5f1102bc88
+359	61217	0.003078	2	0x900000008020cfc0	core::ptr::drop_in_place$LT$os..fs..ext4_native..native..inode..Ext4NativeInode..read_data_once_async..$u7b$$u7b$closure$u7d$$u7d$$GT$::h76889b9d668a0251
+360	61083	0.003072	2	0x90000000800ecd80	os::mm::vm::uvm::UserAddrSpace::prune_empty_shm_attachments::h4a8e9f0514de1163
+361	59480	0.002991	2	0x90000000800c5400	async_task::raw::RawTask$LT$F$C$T$C$S$C$M$GT$::clone_waker::h916407ade492f824 (.llvm.9220726788837739148)
+362	58515	0.002942	3	0x9000000080237fc0	os::processor::processor::SmpRunQueue::push_back::h2d83fed85d78f448
+363	55738	0.002803	2	0x90000000800a4940	os::task::task::TaskBlock::with_sig_manager::h186131246b50e0df
+364	55440	0.002788	4	0x9000000080195440	os::syscall::process::sys_brk::h26dfa62f8516a61c
+365	55201	0.002776	4	0x9000000080212e80	os::timer::timer::TimerWheelMgr::add_timer::hb2883fc5fc746d91
+366	53700	0.002700	1	0x90000000802b0560	range_map::RangeMap$LT$U$C$V$C$A$GT$::reduce_back::h515aeb9b3a21d850
+367	51787	0.002604	4	0x9000000080113d00	os::fs::ext4_native::native::extent::validate_canonical_leaf::hdc77227b0f099e38
+368	50685	0.002549	3	0x9000000080238c80	os::processor::processor::HartCpu::unwrap_with_mut_task_queue::h11e883b8f9f04b12
+369	50382	0.002534	1	0x90000000801df020	_$LT$os..fs..ext4_native..dentry..Ext4Dentry$u20$as$u20$os..fs..vfs..dentry..Dentry$GT$::dentry_inner::h7590677a8ec78584 (.llvm.17093518203036937599)
+370	46018	0.002314	3	0x9000000080260ce0	alloc::raw_vec::RawVec$LT$T$C$A$GT$::grow_one::h24973f757200f268
+371	45012	0.002263	3	0x900000008017a600	os::drivers::block::multiflight::SmpVirtIOBlock$LT$T$GT$::read_blocks::hd5f97f1bb579c89f
+372	43470	0.002186	1	0x90000000800a7740	os::task::task::TaskBlock::with_mut_sig_manager::h71278d76d7c55d15
+373	41362	0.002080	3	0x9000000080297f00	os::signal::manager::SignalState::check_pending_flag::hd1236eb2d6a5d1ec
+374	41238	0.002074	2	0x90000000801e5be0	hashbrown::raw::RawTable$LT$T$C$A$GT$::insert::h0f2040f0ac8c3c6b
+375	40959	0.002060	3	0x90000000802b0e40	range_map::RangeMap$LT$U$C$V$C$A$GT$::get::h1172c9175a89b204
+376	40032	0.002013	2	0x90000000801f8e20	os::mm::vm::uvm::charge_fault_page::h2a5d24022f53697c
+377	40017	0.002012	2	0x90000000802c3ec0	_$LT$hal..util..smart_point..StrongArc$LT$T$C$A$GT$$u20$as$u20$core..ops..drop..Drop$GT$::drop::h0621446fff44d034
+378	37083	0.001865	3	0x90000000802e2660	_$LT$core..str..lossy..Utf8Chunks$u20$as$u20$core..iter..traits..iterator..Iterator$GT$::next::h33482518bdad9c7a
+379	35936	0.001807	2	0x900000008011a460	os::fs::ext4_native::native::extent::updated_leaf_entries::h428aac141743ff0b
+380	35271	0.001774	2	0x90000000801368e0	_$LT$alloc..collections..btree..map..BTreeMap$LT$K$C$V$C$A$GT$$u20$as$u20$core..ops..drop..Drop$GT$::drop::h9f237ef9409d6682
+381	34841	0.001752	3	0x9000000080021380	alloc::collections::btree::split::_$LT$impl$u20$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Owned$C$K$C$V$C$alloc..collections..btree..node..marker..LeafOrInternal$GT$$GT$::split_off::h405496796e131b9b
+382	34108	0.001715	2	0x900000008007bac0	os::task::signal::interruptible_await::_$u7b$$u7b$closure$u7d$$u7d$::hf7dce8d5c4e6cc20
+383	33318	0.001675	2	0x9000000080125860	_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$core..ops..drop..Drop$GT$::drop::h87dd55ed529a4b4a
+384	32312	0.001625	2	0x9000000080126260	_$LT$alloc..vec..Vec$LT$T$C$A$GT$$u20$as$u20$alloc..vec..spec_extend..SpecExtend$LT$T$C$I$GT$$GT$::spec_extend::h615a3782ce150a26
+385	30872	0.001552	2	0x90000000802de140	alloc::raw_vec::RawVec$LT$T$C$A$GT$::grow_one::h99832d244f6a0ad4
+386	30750	0.001546	1	0x90000000800e89c0	_$LT$alloc..string..String$u20$as$u20$core..fmt..Display$GT$::fmt::hd566c2e22d834439
+387	30194	0.001518	2	0x900000008009e660	os::task::task::TaskBlock::with_mut_fd_table::h82a59942db1c5cff
+388	29943	0.001506	1	0x900000008028ca80	os::fs::vfs::file::File::set_pos::h5adcec106bf50c7d
+389	29943	0.001506	1	0x900000008028ca40	os::fs::vfs::file::File::pos::h818f298c8c936428
+390	29182	0.001467	2	0x9000000080263600	os::fs::devfs::urandom::CsRng::fill_buf::h5243256ef25b5725
+391	29022	0.001459	2	0x90000000801066c0	_$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$::cache_read_at_async::ha04f1cb74278b960
+392	27105	0.001363	1	0x900000008011c6a0	os::fs::ext4_native::native::extent::rewrite_leaf_node::hef8fc770c4e54f86
+393	26832	0.001349	1	0x90000000802e14e0	_$LT$str$u20$as$u20$core..fmt..Display$GT$::fmt::h9c83de29af74aaab
+394	25974	0.001306	1	0x90000000800f0600	os::mm::vm::uvm::UserAddrSpace::discard_resident_pages::h7df657ff7af63db7
+395	25691	0.001292	2	0x9000000080114520	os::fs::ext4_native::native::extent::extent_tree_is_canonical::h8f51bfa6da9f8190
+396	25146	0.001264	2	0x90000000800a90e0	os::task::task::TaskBlock::with_cwd::h898c02e8d3407423
+397	23712	0.001192	1	0x900000008019e1c0	_$LT$T$u20$as$u20$core..any..Any$GT$::type_id::hcaf9586300cae7d9
+398	23595	0.001186	2	0x9000000080278040	os::fs::page::reclaim::PageReclaim::register::hb5eacc9fefc56ab4
+399	21700	0.001091	1	0x90000000801f59a0	os::mm::vm::uvm::_$LT$impl$u20$os..mm..vm..VmRegion$GT$::shared_file_page_for_frame::he42a8cff9f1f14c4
+400	21035	0.001058	1	0x90000000802d6240	hal::component::console::console_write_bytes::hb75415c255efa668
+401	20760	0.001044	2	0x90000000800e4fa0	alloc::collections::vec_deque::VecDeque$LT$T$C$A$GT$::retain_mut::h722830b14c27feec
+402	19908	0.001001	1	0x90000000802649a0	os::fs::ext4_native::native::directory::map_initialized_directory_block::_$u7b$$u7b$closure$u7d$$u7d$::hfa4c4f08d683be60
+403	19344	0.000973	2	0x90000000801cb2c0	os::syscall::mm::sys_mprotect::h408cc9896e9e8f77
+404	18720	0.000941	1	0x90000000800efd20	os::mm::vm::uvm::UserAddrSpace::protect_range::ha55805854e0344ea
+405	15892	0.000799	1	0x9000000080117060	os::fs::ext4_native::native::extent::ensure_block_mapped::h24d3a31f4e756a31
+406	14820	0.000745	1	0x900000008019e300	_$LT$T$u20$as$u20$downcast_rs..Downcast$GT$::as_any::h2086028dbd1cf498
+407	14607	0.000735	1	0x9000000080110280	_$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$::clean_cached_budget::h2170e9d0a414ba69
+408	13680	0.000688	1	0x900000008007c4c0	os::timer::timed_task::suspend_timeout::_$u7b$$u7b$closure$u7d$$u7d$::hcfc815d76f36d471
+409	13072	0.000657	1	0x900000008012b000	_$LT$alloc..vec..Vec$LT$T$GT$$u20$as$u20$alloc..vec..spec_from_iter..SpecFromIter$LT$T$C$I$GT$$GT$::from_iter::he2fcd9260affac5d
+410	12926	0.000650	1	0x90000000800ec020	os::mm::vm::uvm::UserAddrSpace::coalesce_range_boundaries::h5bde339c3995320c
+411	12516	0.000629	1	0x9000000080130d00	alloc::collections::btree::map::BTreeMap$LT$K$C$V$C$A$GT$::insert::h9ed1cbfd64145fd4
+412	12427	0.000625	1	0x90000000800eb980	os::mm::vm::uvm::UserAddrSpace::alloc_mmap_area::hc1a6635c04eb9d01
+413	12210	0.000614	1	0x900000008009c7e0	os::task::task::TaskBlock::with_mut_fd_table::h11e8ab5c51deb37a
+414	11696	0.000588	1	0x90000000801e4880	os::fs::vfs::dentry::Dentry::children::h051ba93aa13edbb1 (.llvm.17093518203036937599)
+415	11472	0.000577	1	0x90000000802b09a0	range_map::RangeMap$LT$U$C$V$C$A$GT$::find_free_range::ha4556113df428dd1
+416	11184	0.000562	1	0x90000000801241a0	alloc::vec::Vec$LT$T$C$A$GT$::resize::hd5e8a511f212065d
+417	11000	0.000553	1	0x900000008005b640	os::syscall::fs::write_user_to_file::_$u7b$$u7b$closure$u7d$$u7d$::h4694011e4d9253b6
+418	10950	0.000551	1	0x90000000801a7d20	_$LT$os..fs..pipefs..PipeFileObj$u20$as$u20$os..fs..vfs..file..File$GT$::write::_$u7b$$u7b$closure$u7d$$u7d$::hdb5c7ed5acd38f10
+419	10801	0.000543	1	0x9000000080206280	os::task::task::TaskBlock::get_vm_space::hdd12d584ccb2265f (.llvm.16365660073724976358)
+420	10752	0.000541	1	0x900000008015e560	alloc::sync::Arc$LT$T$C$A$GT$::make_mut::hf7dd1d0aaf181504
+421	10604	0.000533	1	0x900000008012e8a0	alloc::collections::btree::map::BTreeMap$LT$K$C$V$C$A$GT$::insert::h25c5af207361e990
+422	10472	0.000527	1	0x900000008010b020	_$LT$os..fs..ext4_native..native..inode..Ext4NativeInode$u20$as$u20$os..fs..vfs..inode..Inode$GT$::readlink::hb488e8685cbece28
+423	10240	0.000515	1	0x9000000080295540	os::fs::page::page::Page::wait_ready::hba395836bdf3db9d
+424	10230	0.000514	1	0x90000000802b26e0	_$LT$os..drivers..block..pci_blk..VirtIOPCIBlock$u20$as$u20$os..devices..BlockDevice$GT$::direct_read_block::h710c626bfbc56256
+425	10230	0.000514	1	0x9000000080174640	os::drivers::block::multiflight::IoRequest::set_sync_cpu::h2a0cbfa94ef40d79
+426	9504	0.000478	1	0x900000008029bb00	os::task::manager::TaskTable::get_task::hbb67c5a24d3e245c
+427	9450	0.000475	1	0x9000000080021ce0	alloc::collections::btree::remove::_$LT$impl$u20$alloc..collections..btree..node..Handle$LT$alloc..collections..btree..node..NodeRef$LT$alloc..collections..btree..node..marker..Mut$C$K$C$V$C$alloc..collections..btree..node..marker..Leaf$GT$$C$alloc..collections..btree..node..marker..KV$GT$$GT$::remove_leaf_kv::h0400e9fd7f506e47
+428	9297	0.000468	1	0x90000000801a6420	_$LT$os..fs..pipefs..PipeFileObj$u20$as$u20$os..fs..vfs..file..File$GT$::inode::h77f0b8bb784b7634

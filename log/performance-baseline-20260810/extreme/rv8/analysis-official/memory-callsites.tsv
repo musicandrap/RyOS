@@ -1,0 +1,684 @@
+primitive	plugin_rank	ra	bytes	primitive_share_pct	symbol	offset	function
+MEMCPY	1	0xffffffc08025fba8	2548479925	35.217000	0xffffffc08025f108	0xaa0	<os::task::schedule::UserTaskFut<F> as core::future::future::Future>::poll
+MEMCPY	2	0xffffffc0802c7d94	831639552	11.492000	0xffffffc0802c79f0	0x3a4	os::mm::vm::uvm::PageMapper::map_private_file_page
+MEMCPY	3	0xffffffc08024c2dc	394661475	5.454000	0xffffffc08024c0b4	0x228	os::syscall::fs::write_user_to_file::{{closure}}
+MEMCPY	4	0xffffffc0802d25f4	375576381	5.190000	0xffffffc0802d1c38	0x9bc	os::fs::ext4_native::native::inode::Ext4NativeInode::write_data_locked
+MEMCPY	5	0xffffffc0803d9126	367239168	5.075000	0xffffffc0803d8fa8	0x17e	os::fs::page::cache::FilePageCache::get_or_fill_with_status
+MEMCPY	6	0xffffffc0802e6a62	343220224	4.743000	0xffffffc0802e6964	0xfe	os::fs::ext4_native::native::extent::read_extent_node_checked
+MEMCPY	7	0xffffffc080399a7e	289456128	4.000000	0xffffffc080399866	0x218	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::handle_page_fault
+MEMCPY	8	0xffffffc0802645bc	243699712	3.368000	0xffffffc080261f7c	0x2640	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMCPY	9	0xffffffc0803343e4	161169408	2.227000	0xffffffc08033429a	0x14a	os::drivers::block::multiflight::SmpVirtIOBlock<T>::read_blocks_async::{{closure}}
+MEMCPY	10	0xffffffc0803ed936	131053302	1.811000	0xffffffc0803ed8f0	0x46	alloc::raw_vec::finish_grow
+MEMCPY	11	0xffffffc0802d50dc	129536000	1.790000	0xffffffc0802d45f2	0xaea	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async::{{closure}}
+MEMCPY	12	0xffffffc0802d4ef8	115280000	1.593000	0xffffffc0802d45f2	0x906	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async::{{closure}}
+MEMCPY	13	0xffffffc0802d4e92	115280000	1.593000	0xffffffc0802d45f2	0x8a0	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async::{{closure}}
+MEMCPY	14	0xffffffc08024bf4e	109859547	1.518000	0xffffffc08024bc14	0x33a	os::syscall::fs::read_file_to_user::{{closure}}
+MEMCPY	15	0xffffffc08039a196	91324760	1.262000	0xffffffc080399e20	0x376	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::fault_around_cached_file
+MEMCPY	16	0xffffffc0802d3708	82116315	1.135000	0xffffffc0802d336c	0x39c	os::fs::ext4_native::native::inode::Ext4NativeInode::cache_read_at_if_ready
+MEMCPY	17	0xffffffc080432f42	59857376	0.827000	0xffffffc080432d60	0x1e2	os::smp::tlb::sync_free::free_frames_after_shootdown
+MEMCPY	18	0xffffffc08039c11e	43337528	0.599000	0xffffffc08039c0e6	0x38	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+MEMCPY	19	0xffffffc08039c162	43337528	0.599000	0xffffffc08039c0e6	0x7c	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+MEMCPY	20	0xffffffc080204c8a	40134912	0.555000	0xffffffc080204b02	0x188	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	21	0xffffffc080223b8a	40003872	0.553000	0xffffffc080223728	0x462	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	22	0xffffffc0802237a0	40003872	0.553000	0xffffffc080223728	0x78	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	23	0xffffffc08042b936	38905064	0.538000	0xffffffc08042b886	0xb0	range_map::RangeMap<U,V,A>::try_insert
+MEMCPY	24	0xffffffc08042c1e4	33336560	0.461000	0xffffffc08042c140	0xa4	range_map::RangeMap<U,V,A>::force_remove_one
+MEMCPY	25	0xffffffc0802645f6	33271808	0.460000	0xffffffc080261f7c	0x267a	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMCPY	26	0xffffffc08033085e	27414528	0.379000	0xffffffc08032fe08	0xa56	os::drivers::block::multiflight::Engine<T>::progress
+MEMCPY	27	0xffffffc080201162	24730360	0.342000	0xffffffc080200f80	0x1e2	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	28	0xffffffc080201174	24730360	0.342000	0xffffffc080200f80	0x1f4	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	29	0xffffffc0802d6d2c	24196081	0.334000	0xffffffc0802d6004	0xd28	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache_read_at_async::{{closure}}
+MEMCPY	30	0xffffffc0802d6b9c	23292928	0.322000	0xffffffc0802d6004	0xb98	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache_read_at_async::{{closure}}
+MEMCPY	31	0xffffffc0802d69b4	20729440	0.286000	0xffffffc0802d6004	0x9b0	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache_read_at_async::{{closure}}
+MEMCPY	32	0xffffffc0802d6958	20729440	0.286000	0xffffffc0802d6004	0x954	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache_read_at_async::{{closure}}
+MEMCPY	33	0xffffffc080263a1c	19537920	0.270000	0xffffffc080261f7c	0x1aa0	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMCPY	34	0xffffffc0803f1530	19091456	0.264000	0xffffffc0803f13e4	0x14c	os::fs::ext4_native::native::directory::remove_entry_impl
+MEMCPY	35	0xffffffc0803335fc	17137664	0.237000	0xffffffc080333510	0xec	os::drivers::block::multiflight::SmpVirtIOBlock<T>::read_blocks
+MEMCPY	36	0xffffffc08031eb56	16392192	0.227000	0xffffffc08031e84c	0x30a	os::fs::ext4_native::native::block_cache::BlockCache::read_file_block_into
+MEMCPY	37	0xffffffc0803f0f10	10907648	0.151000	0xffffffc0803f0e18	0xf8	os::fs::ext4_native::native::directory::try_add_entry_existing::{{closure}}
+MEMCPY	38	0xffffffc080232e48	10444392	0.144000	0xffffffc080232adc	0x36c	os::syscall::fs::sys_statx
+MEMCPY	39	0xffffffc080246ec2	9757723	0.135000	0xffffffc080246e3c	0x86	os::syscall::fs::prepare_at_walk
+MEMCPY	40	0xffffffc080247124	9598069	0.133000	0xffffffc080246e3c	0x2e8	os::syscall::fs::prepare_at_walk
+MEMCPY	41	0xffffffc0802051d4	8985216	0.124000	0xffffffc080204b02	0x6d2	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	42	0xffffffc08031dbfe	8578368	0.119000	0xffffffc08031d598	0x666	<os::fs::ext4_native::native::block_cache::BatchContinuation as core::future::future::Future>::poll
+MEMCPY	43	0xffffffc080264a8c	8547840	0.118000	0xffffffc080261f7c	0x2b10	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMCPY	44	0xffffffc0802cfc32	8380130	0.116000	0xffffffc0802cf8ce	0x364	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data
+MEMCPY	45	0xffffffc08021d26a	7957536	0.110000	0xffffffc08021d140	0x12a	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	46	0xffffffc0803aa20e	7566832	0.105000	0xffffffc0803a9cfc	0x512	<core::future::poll_fn::PollFn<F> as core::future::future::Future>::poll
+MEMCPY	47	0xffffffc0802c62a2	7396280	0.102000	0xffffffc0802c5e02	0x4a0	os::mm::vm::uvm::UserAddrSpace::with_readable_user_range
+MEMCPY	48	0xffffffc08039bf1e	6962976	0.096000	0xffffffc08039bee6	0x38	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+MEMCPY	49	0xffffffc08039bf62	6962976	0.096000	0xffffffc08039bee6	0x7c	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+MEMCPY	50	0xffffffc08044c732	4876157	0.067000	0xffffffc08044c6e6	0x4c	<alloc::string::String as core::clone::Clone>::clone
+MEMCPY	51	0xffffffc08026f30a	4820400	0.067000	0xffffffc08026f078	0x292	os::task::task::TaskBlock::fork
+MEMCPY	52	0xffffffc08026f36a	4820400	0.067000	0xffffffc08026f078	0x2f2	os::task::task::TaskBlock::fork
+MEMCPY	53	0xffffffc0802114b8	4576392	0.063000	0xffffffc0802113cc	0xec	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	54	0xffffffc080211488	3761896	0.052000	0xffffffc0802113cc	0xbc	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	55	0xffffffc080211476	3761896	0.052000	0xffffffc0802113cc	0xaa	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	56	0xffffffc08031caac	3645440	0.050000	0xffffffc08031c9c8	0xe4	alloc::sync::Arc<T,A>::make_mut
+MEMCPY	57	0xffffffc08021bada	3470336	0.048000	0xffffffc08021b99c	0x13e	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	58	0xffffffc080415ff4	3414522	0.047000	0xffffffc080415ed4	0x120	os::utils::path::user_path_to_string
+MEMCPY	59	0xffffffc0802d8bb8	3396360	0.047000	0xffffffc0802d885a	0x35e	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::getxattr
+MEMCPY	60	0xffffffc0802cd9d8	3218280	0.044000	0xffffffc0802cd598	0x440	os::fs::ext4_native::native::inode::Ext4NativeInode::extent_snapshot
+MEMCPY	61	0xffffffc0802d5b46	3216402	0.044000	0xffffffc0802d5690	0x4b6	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache_write_at
+MEMCPY	62	0xffffffc080321452	3175442	0.044000	0xffffffc0803210d0	0x382	os::fs::ext4_native::native::block_cache::BlockCache::modify_block
+MEMCPY	63	0xffffffc0802071a8	2871296	0.040000	0xffffffc080206634	0xb74	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	64	0xffffffc0802d062e	2814834	0.039000	0xffffffc0802cfffe	0x630	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::{{closure}}
+MEMCPY	65	0xffffffc0802d01d4	2583300	0.036000	0xffffffc0802cfffe	0x1d6	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::{{closure}}
+MEMCPY	66	0xffffffc0802d01ec	2583300	0.036000	0xffffffc0802cfffe	0x1ee	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::{{closure}}
+MEMCPY	67	0xffffffc0803aa7fa	2571296	0.036000	0xffffffc0803aa2e8	0x512	<core::future::poll_fn::PollFn<F> as core::future::future::Future>::poll
+MEMCPY	68	0xffffffc0802eaeaa	2513820	0.035000	0xffffffc0802ea0aa	0xe00	os::fs::ext4_native::native::extent::ensure_with_block
+MEMCPY	69	0xffffffc080233834	2431716	0.034000	0xffffffc080232f44	0x8f0	os::syscall::fs::sys_getdents64
+MEMCPY	70	0xffffffc08032fe8e	2355936	0.033000	0xffffffc08032fe08	0x86	os::drivers::block::multiflight::Engine<T>::progress
+MEMCPY	71	0xffffffc08032fe66	2355936	0.033000	0xffffffc08032fe08	0x5e	os::drivers::block::multiflight::Engine<T>::progress
+MEMCPY	72	0xffffffc08032fef2	2355936	0.033000	0xffffffc08032fe08	0xea	os::drivers::block::multiflight::Engine<T>::progress
+MEMCPY	73	0xffffffc08032feca	2355936	0.033000	0xffffffc08032fe08	0xc2	os::drivers::block::multiflight::Engine<T>::progress
+MEMCPY	74	0xffffffc08032fea2	2355936	0.033000	0xffffffc08032fe08	0x9a	os::drivers::block::multiflight::Engine<T>::progress
+MEMCPY	75	0xffffffc08032fe7a	2355936	0.033000	0xffffffc08032fe08	0x72	os::drivers::block::multiflight::Engine<T>::progress
+MEMCPY	76	0xffffffc08032fede	2355936	0.033000	0xffffffc08032fe08	0xd6	os::drivers::block::multiflight::Engine<T>::progress
+MEMCPY	77	0xffffffc08032feb6	2355936	0.033000	0xffffffc08032fe08	0xae	os::drivers::block::multiflight::Engine<T>::progress
+MEMCPY	78	0xffffffc08020526c	2267712	0.031000	0xffffffc080204b02	0x76a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	79	0xffffffc080264830	2209456	0.031000	0xffffffc080261f7c	0x28b4	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMCPY	80	0xffffffc0802cd46e	2195856	0.030000	0xffffffc0802cd180	0x2ee	os::fs::ext4_native::native::inode::Ext4NativeInode::new
+MEMCPY	81	0xffffffc0802cd3ee	2195856	0.030000	0xffffffc0802cd180	0x26e	os::fs::ext4_native::native::inode::Ext4NativeInode::new
+MEMCPY	82	0xffffffc0802cd434	2195856	0.030000	0xffffffc0802cd180	0x2b4	os::fs::ext4_native::native::inode::Ext4NativeInode::new
+MEMCPY	83	0xffffffc0802ec842	2168877	0.030000	0xffffffc0802ec788	0xba	os::fs::ext4_native::native::extent::updated_leaf_entries
+MEMCPY	84	0xffffffc080264914	2079488	0.029000	0xffffffc080261f7c	0x2998	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMCPY	85	0xffffffc08031d742	2079488	0.029000	0xffffffc08031d598	0x1aa	<os::fs::ext4_native::native::block_cache::BatchContinuation as core::future::future::Future>::poll
+MEMCPY	86	0xffffffc080204de4	2078736	0.029000	0xffffffc080204b02	0x2e2	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	87	0xffffffc080205284	2078736	0.029000	0xffffffc080204b02	0x782	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	88	0xffffffc0802051ee	2059112	0.028000	0xffffffc080204b02	0x6ec	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	89	0xffffffc08020519c	2059112	0.028000	0xffffffc080204b02	0x69a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	90	0xffffffc08021d248	1984992	0.027000	0xffffffc08021d140	0x108	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	91	0xffffffc08021d212	1984992	0.027000	0xffffffc08021d140	0xd2	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	92	0xffffffc080434be8	1950830	0.027000	0xffffffc080434b2c	0xbc	os::utils::ring_buffer::RingBuffer::read
+MEMCPY	93	0xffffffc0803e766c	1856249	0.026000	0xffffffc0803e7632	0x3a	__rust_realloc
+MEMCPY	94	0xffffffc080205360	1766512	0.024000	0xffffffc080204b02	0x85e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	95	0xffffffc0802bf15e	1692064	0.023000	0xffffffc0802beb60	0x5fe	os::mm::vm::uvm::UserAddrSpace::detach_region
+MEMCPY	96	0xffffffc08038a602	1623476	0.022000	0xffffffc08038a2de	0x324	os::fs::vfs::dentry::Dentry::path
+MEMCPY	97	0xffffffc080434d5a	1520822	0.021000	0xffffffc080434c94	0xc6	os::utils::ring_buffer::RingBuffer::write
+MEMCPY	98	0xffffffc080434d24	1441929	0.020000	0xffffffc080434c94	0x90	os::utils::ring_buffer::RingBuffer::write
+MEMCPY	99	0xffffffc0802bfdce	1417248	0.020000	0xffffffc0802bf9bc	0x412	os::mm::vm::uvm::UserAddrSpace::unmap_range
+MEMCPY	100	0xffffffc0803ac398	1392600	0.019000	0xffffffc0803ac1c2	0x1d6	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::{{closure}}
+MEMCPY	101	0xffffffc0803ac3b0	1392600	0.019000	0xffffffc0803ac1c2	0x1ee	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::{{closure}}
+MEMCPY	102	0xffffffc08021a918	1328800	0.018000	0xffffffc08021a866	0xb2	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	103	0xffffffc08021a950	1328800	0.018000	0xffffffc08021a866	0xea	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	104	0xffffffc08044c796	1262911	0.017000	0xffffffc08044c766	0x30	<alloc::string::String as core::fmt::Write>::write_str
+MEMCPY	105	0xffffffc080270586	1245888	0.017000	0xffffffc08026f078	0x150e	os::task::task::TaskBlock::fork
+MEMCPY	106	0xffffffc080270c76	1245888	0.017000	0xffffffc08026f078	0x1bfe	os::task::task::TaskBlock::fork
+MEMCPY	107	0xffffffc080270c20	1245888	0.017000	0xffffffc08026f078	0x1ba8	os::task::task::TaskBlock::fork
+MEMCPY	108	0xffffffc0802cd488	1241136	0.017000	0xffffffc0802cd180	0x308	os::fs::ext4_native::native::inode::Ext4NativeInode::new
+MEMCPY	109	0xffffffc0802bfc48	1240008	0.017000	0xffffffc0802bf9bc	0x28c	os::mm::vm::uvm::UserAddrSpace::unmap_range
+MEMCPY	110	0xffffffc0802c7be8	1187596	0.016000	0xffffffc0802c79f0	0x1f8	os::mm::vm::uvm::PageMapper::map_private_file_page
+MEMCPY	111	0xffffffc0802c383a	1159026	0.016000	0xffffffc0802c33ea	0x450	os::mm::vm::uvm::UserAddrSpace::maps_string
+MEMCPY	112	0xffffffc0803ac7f2	1155398	0.016000	0xffffffc0803ac1c2	0x630	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::{{closure}}
+MEMCPY	113	0xffffffc0803309c2	1136410	0.016000	0xffffffc08032fe08	0xbba	os::drivers::block::multiflight::Engine<T>::progress
+MEMCPY	114	0xffffffc0802bdc00	1132384	0.016000	0xffffffc0802bdb5c	0xa4	os::mm::vm::uvm::UserAddrSpace::cow_snapshot
+MEMCPY	115	0xffffffc0802bfaa8	1113552	0.015000	0xffffffc0802bf9bc	0xec	os::mm::vm::uvm::UserAddrSpace::unmap_range
+MEMCPY	116	0xffffffc0802bfd72	1113552	0.015000	0xffffffc0802bf9bc	0x3b6	os::mm::vm::uvm::UserAddrSpace::unmap_range
+MEMCPY	117	0xffffffc0802bfc18	1070916	0.015000	0xffffffc0802bf9bc	0x25c	os::mm::vm::uvm::UserAddrSpace::unmap_range
+MEMCPY	118	0xffffffc0802bfbf2	1070916	0.015000	0xffffffc0802bf9bc	0x236	os::mm::vm::uvm::UserAddrSpace::unmap_range
+MEMCPY	119	0xffffffc0802bfbd6	1070916	0.015000	0xffffffc0802bf9bc	0x21a	os::mm::vm::uvm::UserAddrSpace::unmap_range
+MEMCPY	120	0xffffffc08032f5ee	1044362	0.014000	0xffffffc08032f3c8	0x226	<os::drivers::block::multiflight::RequestWait as core::future::future::Future>::poll
+MEMCPY	121	0xffffffc0802be054	1029440	0.014000	0xffffffc0802bddb6	0x29e	os::mm::vm::uvm::UserAddrSpace::build_child_from_cow
+MEMCPY	122	0xffffffc0802cd420	1013591	0.014000	0xffffffc0802cd180	0x2a0	os::fs::ext4_native::native::inode::Ext4NativeInode::new
+MEMCPY	123	0xffffffc080434bb8	1011721	0.014000	0xffffffc080434b2c	0x8c	os::utils::ring_buffer::RingBuffer::read
+MEMCPY	124	0xffffffc080435494	971880	0.013000	0xffffffc0804350b8	0x3dc	os::fs::ext4_native::native::inode_table::Ext4InodeDisk::from_bytes
+MEMCPY	125	0xffffffc0802e6a84	921734	0.013000	0xffffffc0802e6964	0x120	os::fs::ext4_native::native::extent::read_extent_node_checked
+MEMCPY	126	0xffffffc080231e8c	890760	0.012000	0xffffffc080231d76	0x116	os::syscall::fs::sys_fstat
+MEMCPY	127	0xffffffc08043706a	837632	0.012000	0xffffffc080436f8e	0xdc	os::mm::vm::kvm::riscv64::user_space_from_kernel_snapshot
+MEMCPY	128	0xffffffc0802010f6	793400	0.011000	0xffffffc080200f80	0x176	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	129	0xffffffc0802010e4	793400	0.011000	0xffffffc080200f80	0x164	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	130	0xffffffc0802051bc	748768	0.010000	0xffffffc080204b02	0x6ba	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	131	0xffffffc08021d9e6	728984	0.010000	0xffffffc08021d8ca	0x11c	alloc::collections::btree::split::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Owned,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::split_off
+MEMCPY	132	0xffffffc08021d9d0	728984	0.010000	0xffffffc08021d8ca	0x106	alloc::collections::btree::split::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Owned,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::split_off
+MEMCPY	133	0xffffffc08021d1f2	663128	0.009000	0xffffffc08021d140	0xb2	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	134	0xffffffc0802ea214	628455	0.009000	0xffffffc0802ea0aa	0x16a	os::fs::ext4_native::native::extent::ensure_with_block
+MEMCPY	135	0xffffffc080206920	602560	0.008000	0xffffffc080206634	0x2ec	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	136	0xffffffc0803a67f8	584440	0.008000	0xffffffc0803a6780	0x78	<os::fs::tmpfs::inode::TmpSysInode as os::fs::vfs::inode::Inode>::read_at
+MEMCPY	137	0xffffffc080224b6e	533568	0.007000	0xffffffc0802247d8	0x396	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	138	0xffffffc080212fc0	519488	0.007000	0xffffffc080212ee0	0xe0	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	139	0xffffffc08031dbb2	518976	0.007000	0xffffffc08031d598	0x61a	<os::fs::ext4_native::native::block_cache::BatchContinuation as core::future::future::Future>::poll
+MEMCPY	140	0xffffffc08040bf6e	491062	0.007000	0xffffffc08040bb1a	0x454	os::task::utils::user_stack_init
+MEMCPY	141	0xffffffc0802bf06a	488928	0.007000	0xffffffc0802beb60	0x50a	os::mm::vm::uvm::UserAddrSpace::detach_region
+MEMCPY	142	0xffffffc080264a72	488448	0.007000	0xffffffc080261f7c	0x2af6	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMCPY	143	0xffffffc08021ba4a	433792	0.006000	0xffffffc08021b99c	0xae	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	144	0xffffffc0802c1cf8	429088	0.006000	0xffffffc0802c18f8	0x400	os::mm::vm::uvm::UserAddrSpace::protect_range
+MEMCPY	145	0xffffffc0802c1c02	427240	0.006000	0xffffffc0802c18f8	0x30a	os::mm::vm::uvm::UserAddrSpace::protect_range
+MEMCPY	146	0xffffffc0802cf9d0	391020	0.005000	0xffffffc0802cf8ce	0x102	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data
+MEMCPY	147	0xffffffc0802c1bb2	368980	0.005000	0xffffffc0802c18f8	0x2ba	os::mm::vm::uvm::UserAddrSpace::protect_range
+MEMCPY	148	0xffffffc08040c100	365151	0.005000	0xffffffc08040bb1a	0x5e6	os::task::utils::user_stack_init
+MEMCPY	149	0xffffffc080207196	358912	0.005000	0xffffffc080206634	0xb62	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	150	0xffffffc08025b65a	358848	0.005000	0xffffffc08024fc1c	0xba3e	os::syscall::syscall::{{closure}}
+MEMCPY	151	0xffffffc0802d5554	358112	0.005000	0xffffffc0802d5346	0x20e	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache_read_at
+MEMCPY	152	0xffffffc080389648	347474	0.005000	0xffffffc0803895b2	0x96	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::new_neg_dentry
+MEMCPY	153	0xffffffc080230cf8	340320	0.005000	0xffffffc080230a6e	0x28a	os::syscall::fs::sys_fstatat
+MEMCPY	154	0xffffffc080213634	297408	0.004000	0xffffffc08021355c	0xd8	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	155	0xffffffc080223a92	296352	0.004000	0xffffffc080223728	0x36a	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	156	0xffffffc08027c330	284160	0.004000	0xffffffc08027b5d2	0xd5e	os::task::signal::<impl os::task::task::TaskBlock>::check_and_handle
+MEMCPY	157	0xffffffc08021d9fe	281552	0.004000	0xffffffc08021d8ca	0x134	alloc::collections::btree::split::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Owned,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::split_off
+MEMCPY	158	0xffffffc0803a8b88	269952	0.004000	0xffffffc0803a8a58	0x130	os::syscall::signal::sys_rt_sigreturn
+MEMCPY	159	0xffffffc0803a8b42	269952	0.004000	0xffffffc0803a8a58	0xea	os::syscall::signal::sys_rt_sigreturn
+MEMCPY	160	0xffffffc0802e5c6a	248600	0.003000	0xffffffc0802e5bd6	0x94	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+MEMCPY	161	0xffffffc08040bac4	235920	0.003000	0xffffffc08040ba32	0x92	os::task::utils::StackWriter::push_bytes
+MEMCPY	162	0xffffffc0802053a2	219560	0.003000	0xffffffc080204b02	0x8a0	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	163	0xffffffc0802f2e80	216392	0.003000	0xffffffc0802f2e30	0x50	os::fs::ext4_native::native::extent::planned_leaf_removals
+MEMCPY	164	0xffffffc08021f4f8	215896	0.003000	0xffffffc08021f110	0x3e8	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	165	0xffffffc08021f44c	179200	0.002000	0xffffffc08021f110	0x33c	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	166	0xffffffc08021f480	179200	0.002000	0xffffffc08021f110	0x370	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	167	0xffffffc080415af8	158720	0.002000	0xffffffc080415a6e	0x8a	os::net::socketpair::make_socketpair::{{closure}}
+MEMCPY	168	0xffffffc080415b32	158720	0.002000	0xffffffc080415a6e	0xc4	os::net::socketpair::make_socketpair::{{closure}}
+MEMCPY	169	0xffffffc080387540	150379	0.002000	0xffffffc080386a7e	0xac2	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::get_child
+MEMCPY	170	0xffffffc080386f2c	150379	0.002000	0xffffffc080386a7e	0x4ae	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::get_child
+MEMCPY	171	0xffffffc0804480c6	149184	0.002000	0xffffffc080448008	0xbe	<hal::component::signal::riscv64::UContext as hal::component::signal::UContextHal>::save_current_context
+MEMCPY	172	0xffffffc08025ae64	147048	0.002000	0xffffffc08024fc1c	0xb248	os::syscall::syscall::{{closure}}
+MEMCPY	173	0xffffffc0802bfc8e	126456	0.002000	0xffffffc0802bf9bc	0x2d2	os::mm::vm::uvm::UserAddrSpace::unmap_range
+MEMCPY	174	0xffffffc08020677e	126336	0.002000	0xffffffc080206634	0x14a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	175	0xffffffc0803f0856	124044	0.002000	0xffffffc0803f062e	0x228	os::fs::ext4_native::native::directory::read_dir
+MEMCPY	176	0xffffffc08028aa24	104763	0.001000	0xffffffc08028a6fc	0x328	os::task::task::TaskBlock::with_cwd
+MEMCPY	177	0xffffffc08038a554	104688	0.001000	0xffffffc08038a2de	0x276	os::fs::vfs::dentry::Dentry::path
+MEMCPY	178	0xffffffc08025ac6c	104304	0.001000	0xffffffc08024fc1c	0xb050	os::syscall::syscall::{{closure}}
+MEMCPY	179	0xffffffc080227156	94176	0.001000	0xffffffc080227086	0xd0	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+MEMCPY	180	0xffffffc080227100	94176	0.001000	0xffffffc080227086	0x7a	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+MEMCPY	181	0xffffffc080227168	94176	0.001000	0xffffffc080227086	0xe2	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+MEMCPY	182	0xffffffc08022719a	94176	0.001000	0xffffffc080227086	0x114	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+MEMCPY	183	0xffffffc080205158	92664	0.001000	0xffffffc080204b02	0x656	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	184	0xffffffc0802da028	91758	0.001000	0xffffffc0802d9bae	0x47a	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::readlink
+MEMCPY	185	0xffffffc0802471a2	87028	0.001000	0xffffffc080246e3c	0x366	os::syscall::fs::prepare_at_walk
+MEMCPY	186	0xffffffc080215ec6	85824	0.001000	0xffffffc080215d62	0x164	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	187	0xffffffc080215e9a	85824	0.001000	0xffffffc080215d62	0x138	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	188	0xffffffc080215eac	85824	0.001000	0xffffffc080215d62	0x14a	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	189	0xffffffc080215e68	85824	0.001000	0xffffffc080215d62	0x106	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	190	0xffffffc080224be4	80952	0.001000	0xffffffc0802247d8	0x40c	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	191	0xffffffc080213030	80296	0.001000	0xffffffc080212ee0	0x150	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	192	0xffffffc0802bc476	79904	0.001000	0xffffffc0802bc086	0x3f0	os::mm::vm::uvm::UserAddrSpace::map_elf
+MEMCPY	193	0xffffffc080204cfe	75840	0.001000	0xffffffc080204b02	0x1fc	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	194	0xffffffc08044806a	75776	0.001000	0xffffffc080448008	0x62	<hal::component::signal::riscv64::UContext as hal::component::signal::UContextHal>::save_current_context
+MEMCPY	195	0xffffffc08044815a	75776	0.001000	0xffffffc0804480f8	0x62	<hal::component::signal::riscv64::UContext as hal::component::signal::UContextHal>::restore_old_context
+MEMCPY	196	0xffffffc08020690e	75320	0.001000	0xffffffc080206634	0x2da	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	197	0xffffffc080448144	73408	0.001000	0xffffffc0804480f8	0x4c	<hal::component::signal::riscv64::UContext as hal::component::signal::UContextHal>::restore_old_context
+MEMCPY	198	0xffffffc080448094	73408	0.001000	0xffffffc080448008	0x8c	<hal::component::signal::riscv64::UContext as hal::component::signal::UContextHal>::save_current_context
+MEMCPY	199	0xffffffc08031debe	69632	0.001000	0xffffffc08031de54	0x6a	os::fs::ext4_native::native::block_cache::BlockCache::read_block
+MEMCPY	200	0xffffffc080224ade	66696	0.001000	0xffffffc0802247d8	0x306	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	201	0xffffffc080212fac	64936	0.001000	0xffffffc080212ee0	0xcc	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	202	0xffffffc08020e2c4	63936	0.001000	0xffffffc08020dbb8	0x70c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	203	0xffffffc08021364c	63648	0.001000	0xffffffc08021355c	0xf0	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	204	0xffffffc0802136c0	63648	0.001000	0xffffffc08021355c	0x164	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	205	0xffffffc0802135e8	63648	0.001000	0xffffffc08021355c	0x8c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	206	0xffffffc080223a3a	63072	0.001000	0xffffffc080223728	0x312	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	207	0xffffffc080223a70	63072	0.001000	0xffffffc080223728	0x348	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	208	0xffffffc080205058	58344	0.001000	0xffffffc080204b02	0x556	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	209	0xffffffc0803f10ee	57895	0.001000	0xffffffc0803f0e18	0x2d6	os::fs::ext4_native::native::directory::try_add_entry_existing::{{closure}}
+MEMCPY	210	0xffffffc080205028	57552	0.001000	0xffffffc080204b02	0x526	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	211	0xffffffc0802cea8a	57344	0.001000	0xffffffc0802ce632	0x458	os::fs::ext4_native::native::inode::Ext4NativeInode::add_directory_entry_locked
+MEMCPY	212	0xffffffc0802e547a	53064	0.001000	0xffffffc0802e53d8	0xa2	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+MEMCPY	213	0xffffffc080415ae4	50880	0.001000	0xffffffc080415a6e	0x76	os::net::socketpair::make_socketpair::{{closure}}
+MEMCPY	214	0xffffffc080208a38	47272	0.001000	0xffffffc080208834	0x204	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	215	0xffffffc08020b3fc	46944	0.001000	0xffffffc08020b05c	0x3a0	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	216	0xffffffc0802069de	45120	0.001000	0xffffffc080206634	0x3aa	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	217	0xffffffc080204f96	43472	0.001000	0xffffffc080204b02	0x494	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	218	0xffffffc0802d9f78	42888	0.001000	0xffffffc0802d9bae	0x3ca	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::readlink
+MEMCPY	219	0xffffffc08020e2d6	42624	0.001000	0xffffffc08020dbb8	0x71e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	220	0xffffffc0802d210a	40960	0.001000	0xffffffc0802d1c38	0x4d2	os::fs::ext4_native::native::inode::Ext4NativeInode::write_data_locked
+MEMCPY	221	0xffffffc0802f5e58	39264	0.001000	0xffffffc0802f5d80	0xd8	alloc::collections::btree::map::BTreeMap<K,V,A>::try_insert
+MEMCPY	222	0xffffffc08029efb8	38160	0.001000	0xffffffc08029ef3c	0x7c	os::task::signal::interruptible_await::{{closure}}
+MEMCPY	223	0xffffffc08029f514	38160	0.001000	0xffffffc08029ef3c	0x5d8	os::task::signal::interruptible_await::{{closure}}
+MEMCPY	224	0xffffffc080204c12	37440	0.001000	0xffffffc080204b02	0x110	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	225	0xffffffc08021dd32	34944	0.000000	0xffffffc08021dce8	0x4a	alloc::collections::btree::append::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Owned,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::bulk_push
+MEMCPY	226	0xffffffc080214ada	33408	0.000000	0xffffffc0802149b8	0x122	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	227	0xffffffc08021367c	30088	0.000000	0xffffffc08021355c	0x120	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	228	0xffffffc080223b08	29952	0.000000	0xffffffc080223728	0x3e0	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	229	0xffffffc08027c8ae	28416	0.000000	0xffffffc08027b5d2	0x12dc	os::task::signal::<impl os::task::task::TaskBlock>::check_and_handle
+MEMCPY	230	0xffffffc08029b20e	27240	0.000000	0xffffffc08029ad72	0x49c	os::task::task::TaskBlock::exec::{{closure}}
+MEMCPY	231	0xffffffc08029b1c6	27240	0.000000	0xffffffc08029ad72	0x454	os::task::task::TaskBlock::exec::{{closure}}
+MEMCPY	232	0xffffffc0802bc96a	27240	0.000000	0xffffffc0802bc608	0x362	os::mm::vm::uvm::UserAddrSpace::from_elf
+MEMCPY	233	0xffffffc080416414	26128	0.000000	0xffffffc08041630e	0x106	os::utils::path::abs_path_to_name
+MEMCPY	234	0xffffffc0803cd48c	25416	0.000000	0xffffffc0803cd442	0x4a	os::fs::ext4_native::native::Ext4FileSystem::snapshot_group_of_inode
+MEMCPY	235	0xffffffc080213614	24784	0.000000	0xffffffc08021355c	0xb8	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	236	0xffffffc080223a1a	24696	0.000000	0xffffffc080223728	0x2f2	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	237	0xffffffc08029aefe	24516	0.000000	0xffffffc08029ad72	0x18c	os::task::task::TaskBlock::exec::{{closure}}
+MEMCPY	238	0xffffffc0802bc692	24516	0.000000	0xffffffc0802bc608	0x8a	os::mm::vm::uvm::UserAddrSpace::from_elf
+MEMCPY	239	0xffffffc08029af4a	24516	0.000000	0xffffffc08029ad72	0x1d8	os::task::task::TaskBlock::exec::{{closure}}
+MEMCPY	240	0xffffffc080208a24	23636	0.000000	0xffffffc080208834	0x1f0	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	241	0xffffffc08020b416	23472	0.000000	0xffffffc08020b05c	0x3ba	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	242	0xffffffc08020b16c	22608	0.000000	0xffffffc08020b05c	0x110	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	243	0xffffffc0802be098	21840	0.000000	0xffffffc0802bddb6	0x2e2	os::mm::vm::uvm::UserAddrSpace::build_child_from_cow
+MEMCPY	244	0xffffffc08021a9d0	21112	0.000000	0xffffffc08021a866	0x16a	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	245	0xffffffc0802bde62	20384	0.000000	0xffffffc0802bddb6	0xac	os::mm::vm::uvm::UserAddrSpace::build_child_from_cow
+MEMCPY	246	0xffffffc0802704b0	19656	0.000000	0xffffffc08026f078	0x1438	os::task::task::TaskBlock::fork
+MEMCPY	247	0xffffffc080270462	19656	0.000000	0xffffffc08026f078	0x13ea	os::task::task::TaskBlock::fork
+MEMCPY	248	0xffffffc0802e58c8	17808	0.000000	0xffffffc0802e5850	0x78	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+MEMCPY	249	0xffffffc080255106	17488	0.000000	0xffffffc08024fc1c	0x54ea	os::syscall::syscall::{{closure}}
+MEMCPY	250	0xffffffc08020dcc2	16560	0.000000	0xffffffc08020dbb8	0x10a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	251	0xffffffc08040bc04	16405	0.000000	0xffffffc08040bb1a	0xea	os::task::utils::user_stack_init
+MEMCPY	252	0xffffffc0802374d2	16076	0.000000	0xffffffc080236e0e	0x6c4	os::syscall::fs::sys_readlinkat
+MEMCPY	253	0xffffffc0802bdcea	16016	0.000000	0xffffffc0802bdb5c	0x18e	os::mm::vm::uvm::UserAddrSpace::cow_snapshot
+MEMCPY	254	0xffffffc08020676c	15792	0.000000	0xffffffc080206634	0x138	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	255	0xffffffc080208008	14336	0.000000	0xffffffc080207e4e	0x1ba	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	256	0xffffffc080204fd4	14080	0.000000	0xffffffc080204b02	0x4d2	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	257	0xffffffc080204cc8	13904	0.000000	0xffffffc080204b02	0x1c6	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	258	0xffffffc080204d18	13904	0.000000	0xffffffc080204b02	0x216	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	259	0xffffffc080257412	12488	0.000000	0xffffffc08024fc1c	0x77f6	os::syscall::syscall::{{closure}}
+MEMCPY	260	0xffffffc080375946	11960	0.000000	0xffffffc0803755a8	0x39e	os::syscall::mm::sys_mremap
+MEMCPY	261	0xffffffc08035baac	11700	0.000000	0xffffffc08035b69a	0x412	os::syscall::misc::sys_uname
+MEMCPY	262	0xffffffc08020b186	11304	0.000000	0xffffffc08020b05c	0x12a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	263	0xffffffc08020dcd4	11040	0.000000	0xffffffc08020dbb8	0x11c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	264	0xffffffc0802c152a	10976	0.000000	0xffffffc0802c0c70	0x8ba	os::mm::vm::uvm::UserAddrSpace::move_mmap_area
+MEMCPY	265	0xffffffc08035e556	10117	0.000000	0xffffffc08035d052	0x1504	os::syscall::misc::sys_prctl
+MEMCPY	266	0xffffffc08038a034	9584	0.000000	0xffffffc080389ec8	0x16c	os::fs::vfs::dentry::Dentry::move_to
+MEMCPY	267	0xffffffc08022ae62	9507	0.000000	0xffffffc08022ae18	0x4a	<T as alloc::slice::hack::ConvertVec>::to_vec
+MEMCPY	268	0xffffffc0802c0c00	9230	0.000000	0xffffffc0802c0960	0x2a0	os::mm::vm::uvm::UserAddrSpace::resize_mmap_in_place
+MEMCPY	269	0xffffffc08021767e	8944	0.000000	0xffffffc08021756c	0x112	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	270	0xffffffc0802c1446	8624	0.000000	0xffffffc0802c0c70	0x7d6	os::mm::vm::uvm::UserAddrSpace::move_mmap_area
+MEMCPY	271	0xffffffc0802c13c0	8624	0.000000	0xffffffc0802c0c70	0x750	os::mm::vm::uvm::UserAddrSpace::move_mmap_area
+MEMCPY	272	0xffffffc08021b198	8400	0.000000	0xffffffc08021b0ac	0xec	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	273	0xffffffc08021ad4c	8400	0.000000	0xffffffc08021ac58	0xf4	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	274	0xffffffc0802082c4	8320	0.000000	0xffffffc080207e4e	0x476	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	275	0xffffffc0802bb9e8	8172	0.000000	0xffffffc0802bb99e	0x4a	<T as alloc::slice::hack::ConvertVec>::to_vec
+MEMCPY	276	0xffffffc0802c0cec	7840	0.000000	0xffffffc0802c0c70	0x7c	os::mm::vm::uvm::UserAddrSpace::move_mmap_area
+MEMCPY	277	0xffffffc0802c1152	7840	0.000000	0xffffffc0802c0c70	0x4e2	os::mm::vm::uvm::UserAddrSpace::move_mmap_area
+MEMCPY	278	0xffffffc0802119c0	7464	0.000000	0xffffffc0802118f8	0xc8	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	279	0xffffffc0802c1014	7448	0.000000	0xffffffc0802c0c70	0x3a4	os::mm::vm::uvm::UserAddrSpace::move_mmap_area
+MEMCPY	280	0xffffffc08021166c	7336	0.000000	0xffffffc080211580	0xec	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	281	0xffffffc080215cb6	6704	0.000000	0xffffffc080215ab0	0x206	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	282	0xffffffc080204ce6	6320	0.000000	0xffffffc080204b02	0x1e4	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	283	0xffffffc080280e94	6256	0.000000	0xffffffc080280a5c	0x438	os::task::task::TaskBlock::with_fd_table
+MEMCPY	284	0xffffffc08021163c	6208	0.000000	0xffffffc080211580	0xbc	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	285	0xffffffc0802bd9de	6048	0.000000	0xffffffc0802bd412	0x5cc	os::mm::vm::uvm::UserAddrSpace::reset_heap_break
+MEMCPY	286	0xffffffc080204c2c	5720	0.000000	0xffffffc080204b02	0x12a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	287	0xffffffc080204bd4	5720	0.000000	0xffffffc080204b02	0xd2	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	288	0xffffffc0802069cc	5640	0.000000	0xffffffc080206634	0x398	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	289	0xffffffc08021ad8c	5600	0.000000	0xffffffc08021ac58	0x134	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	290	0xffffffc0802089c0	5040	0.000000	0xffffffc080208834	0x18c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	291	0xffffffc0802119d4	4976	0.000000	0xffffffc0802118f8	0xdc	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	292	0xffffffc0802bd8f6	4752	0.000000	0xffffffc0802bd412	0x4e4	os::mm::vm::uvm::UserAddrSpace::reset_heap_break
+MEMCPY	293	0xffffffc0802bd982	4752	0.000000	0xffffffc0802bd412	0x570	os::mm::vm::uvm::UserAddrSpace::reset_heap_break
+MEMCPY	294	0xffffffc0802bd8d6	4752	0.000000	0xffffffc0802bd412	0x4c4	os::mm::vm::uvm::UserAddrSpace::reset_heap_break
+MEMCPY	295	0xffffffc0802133fe	4680	0.000000	0xffffffc080213322	0xdc	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	296	0xffffffc080256ce8	4680	0.000000	0xffffffc08024fc1c	0x70cc	os::syscall::syscall::{{closure}}
+MEMCPY	297	0xffffffc0802182d0	4448	0.000000	0xffffffc0802180f8	0x1d8	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	298	0xffffffc08021b21c	4200	0.000000	0xffffffc08021b0ac	0x170	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	299	0xffffffc080214a64	4176	0.000000	0xffffffc0802149b8	0xac	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	300	0xffffffc080214a78	4176	0.000000	0xffffffc0802149b8	0xc0	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	301	0xffffffc08021ca2a	4160	0.000000	0xffffffc08021c97c	0xae	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	302	0xffffffc0802082b2	4160	0.000000	0xffffffc080207e4e	0x464	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	303	0xffffffc0802bd8a6	4104	0.000000	0xffffffc0802bd412	0x494	os::mm::vm::uvm::UserAddrSpace::reset_heap_break
+MEMCPY	304	0xffffffc0802bd880	4104	0.000000	0xffffffc0802bd412	0x46e	os::mm::vm::uvm::UserAddrSpace::reset_heap_break
+MEMCPY	305	0xffffffc0802bd864	4104	0.000000	0xffffffc0802bd412	0x452	os::mm::vm::uvm::UserAddrSpace::reset_heap_break
+MEMCPY	306	0xffffffc08020ddbc	3600	0.000000	0xffffffc08020dbb8	0x204	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	307	0xffffffc08040425a	3488	0.000000	0xffffffc080403d26	0x534	os::fs::page::register_writeback_inode
+MEMCPY	308	0xffffffc0802a0df4	3339	0.000000	0xffffffc08029ef3c	0x1eb8	os::task::signal::interruptible_await::{{closure}}
+MEMCPY	309	0xffffffc0802ec614	3120	0.000000	0xffffffc0802ec330	0x2e4	os::fs::ext4_native::native::extent::upgrade_to_depth1
+MEMCPY	310	0xffffffc0802ec4d2	3120	0.000000	0xffffffc0802ec330	0x1a2	os::fs::ext4_native::native::extent::upgrade_to_depth1
+MEMCPY	311	0xffffffc080204bf6	3120	0.000000	0xffffffc080204b02	0xf4	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	312	0xffffffc08020b2aa	3120	0.000000	0xffffffc08020b05c	0x24e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	313	0xffffffc0802ec4e4	3120	0.000000	0xffffffc0802ec330	0x1b4	os::fs::ext4_native::native::extent::upgrade_to_depth1
+MEMCPY	314	0xffffffc080211626	3104	0.000000	0xffffffc080211580	0xa6	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	315	0xffffffc080211a1c	3040	0.000000	0xffffffc0802118f8	0x124	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	316	0xffffffc08040cd0c	2912	0.000000	0xffffffc08040c6e8	0x624	hashbrown::raw::RawTable<T,A>::reserve_rehash
+MEMCPY	317	0xffffffc08020cc0c	2848	0.000000	0xffffffc08020ca18	0x1f4	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	318	0xffffffc08020b328	2760	0.000000	0xffffffc08020b05c	0x2cc	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	319	0xffffffc080415962	2720	0.000000	0xffffffc08041587e	0xe4	os::net::socketpair::make_socketpair
+MEMCPY	320	0xffffffc080305676	2703	0.000000	0xffffffc0803033c4	0x22b2	<os::utils::async_utils::DualSelect<T1,T2,F1,F2> as core::future::future::Future>::poll
+MEMCPY	321	0xffffffc08025a3ec	2688	0.000000	0xffffffc08024fc1c	0xa7d0	os::syscall::syscall::{{closure}}
+MEMCPY	322	0xffffffc0802089ac	2520	0.000000	0xffffffc080208834	0x178	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	323	0xffffffc08020ddce	2400	0.000000	0xffffffc08020dbb8	0x216	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	324	0xffffffc08020de3e	2400	0.000000	0xffffffc08020dbb8	0x286	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	325	0xffffffc080213420	2340	0.000000	0xffffffc080213322	0xfe	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	326	0xffffffc08020834a	2208	0.000000	0xffffffc080207e4e	0x4fc	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	327	0xffffffc080312c50	1984	0.000000	0xffffffc080312ae2	0x16e	os::syscall::net::sys_socket
+MEMCPY	328	0xffffffc08035b9e4	1950	0.000000	0xffffffc08035b69a	0x34a	os::syscall::misc::sys_uname
+MEMCPY	329	0xffffffc08035b9bc	1950	0.000000	0xffffffc08035b69a	0x322	os::syscall::misc::sys_uname
+MEMCPY	330	0xffffffc08035b966	1950	0.000000	0xffffffc08035b69a	0x2cc	os::syscall::misc::sys_uname
+MEMCPY	331	0xffffffc08035b8de	1950	0.000000	0xffffffc08035b69a	0x244	os::syscall::misc::sys_uname
+MEMCPY	332	0xffffffc08035b856	1950	0.000000	0xffffffc08035b69a	0x1bc	os::syscall::misc::sys_uname
+MEMCPY	333	0xffffffc08035b9f8	1950	0.000000	0xffffffc08035b69a	0x35e	os::syscall::misc::sys_uname
+MEMCPY	334	0xffffffc08035b9d0	1950	0.000000	0xffffffc08035b69a	0x336	os::syscall::misc::sys_uname
+MEMCPY	335	0xffffffc08035b9a8	1950	0.000000	0xffffffc08035b69a	0x30e	os::syscall::misc::sys_uname
+MEMCPY	336	0xffffffc08035b920	1950	0.000000	0xffffffc08035b69a	0x286	os::syscall::misc::sys_uname
+MEMCPY	337	0xffffffc08035b898	1950	0.000000	0xffffffc08035b69a	0x1fe	os::syscall::misc::sys_uname
+MEMCPY	338	0xffffffc08035ba0c	1950	0.000000	0xffffffc08035b69a	0x372	os::syscall::misc::sys_uname
+MEMCPY	339	0xffffffc080217866	1920	0.000000	0xffffffc08021776a	0xfc	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	340	0xffffffc0802177ee	1920	0.000000	0xffffffc08021776a	0x84	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	341	0xffffffc080217824	1920	0.000000	0xffffffc08021776a	0xba	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	342	0xffffffc08035b90c	1920	0.000000	0xffffffc08035b69a	0x272	os::syscall::misc::sys_uname
+MEMCPY	343	0xffffffc080217836	1920	0.000000	0xffffffc08021776a	0xcc	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	344	0xffffffc080213478	1872	0.000000	0xffffffc080213322	0x156	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	345	0xffffffc080217626	1672	0.000000	0xffffffc08021756c	0xba	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	346	0xffffffc080217636	1672	0.000000	0xffffffc08021756c	0xca	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	347	0xffffffc08020de50	1600	0.000000	0xffffffc08020dbb8	0x298	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	348	0xffffffc08020b2c4	1560	0.000000	0xffffffc08020b05c	0x268	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	349	0xffffffc08021ab50	1520	0.000000	0xffffffc08021aa62	0xee	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	350	0xffffffc08020b342	1380	0.000000	0xffffffc08020b05c	0x2e6	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	351	0xffffffc080213880	1312	0.000000	0xffffffc080213752	0x12e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	352	0xffffffc080200508	1248	0.000000	0xffffffc080200366	0x1a2	alloc::collections::btree::fix::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::fix_node_and_affected_ancestors
+MEMCPY	353	0xffffffc080223512	1248	0.000000	0xffffffc080223148	0x3ca	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	354	0xffffffc080208718	1216	0.000000	0xffffffc080207e4e	0x8ca	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	355	0xffffffc08020874c	1024	0.000000	0xffffffc080207e4e	0x8fe	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	356	0xffffffc0802f3b14	1020	0.000000	0xffffffc0802f33c0	0x754	os::fs::ext4_native::native::extent::shrink_extent_tree_checked
+MEMCPY	357	0xffffffc080200548	832	0.000000	0xffffffc080200366	0x1e2	alloc::collections::btree::fix::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::fix_node_and_affected_ancestors
+MEMCPY	358	0xffffffc0802138c0	800	0.000000	0xffffffc080213752	0x16e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	359	0xffffffc0802050c8	792	0.000000	0xffffffc080204b02	0x5c6	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	360	0xffffffc08020507e	792	0.000000	0xffffffc080204b02	0x57c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	361	0xffffffc0802ea4a6	780	0.000000	0xffffffc0802ea0aa	0x3fc	os::fs::ext4_native::native::extent::ensure_with_block
+MEMCPY	362	0xffffffc08021ab0a	760	0.000000	0xffffffc08021aa62	0xa8	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMCPY	363	0xffffffc080207fa6	672	0.000000	0xffffffc080207e4e	0x158	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	364	0xffffffc0803f133c	671	0.000000	0xffffffc0803f1270	0xcc	os::fs::ext4_native::native::directory::make_entry_block
+MEMCPY	365	0xffffffc08021386c	656	0.000000	0xffffffc080213752	0x11a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+MEMCPY	366	0xffffffc080215f00	648	0.000000	0xffffffc080215d62	0x19e	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	367	0xffffffc080223596	624	0.000000	0xffffffc080223148	0x44e	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	368	0xffffffc08035b8ca	510	0.000000	0xffffffc08035b69a	0x230	os::syscall::misc::sys_uname
+MEMCPY	369	0xffffffc0802005c0	488	0.000000	0xffffffc080200366	0x25a	alloc::collections::btree::fix::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::fix_node_and_affected_ancestors
+MEMCPY	370	0xffffffc08022360a	488	0.000000	0xffffffc080223148	0x4c2	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	371	0xffffffc08020182a	480	0.000000	0xffffffc080201636	0x1f4	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	372	0xffffffc080201818	480	0.000000	0xffffffc080201636	0x1e2	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	373	0xffffffc08029105c	440	0.000000	0xffffffc080290dfc	0x260	<core::pin::Pin<P> as core::future::future::Future>::poll
+MEMCPY	374	0xffffffc080290f68	432	0.000000	0xffffffc080290dfc	0x16c	<core::pin::Pin<P> as core::future::future::Future>::poll
+MEMCPY	375	0xffffffc080318202	432	0.000000	0xffffffc08031773e	0xac4	os::syscall::net::sockaddr_reader
+MEMCPY	376	0xffffffc080290f50	432	0.000000	0xffffffc080290dfc	0x154	<core::pin::Pin<P> as core::future::future::Future>::poll
+MEMCPY	377	0xffffffc0803181de	432	0.000000	0xffffffc08031773e	0xaa0	os::syscall::net::sockaddr_reader
+MEMCPY	378	0xffffffc080207f94	336	0.000000	0xffffffc080207e4e	0x146	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	379	0xffffffc0802081b8	320	0.000000	0xffffffc080207e4e	0x36a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	380	0xffffffc08035b994	270	0.000000	0xffffffc08035b69a	0x2fa	os::syscall::misc::sys_uname
+MEMCPY	381	0xffffffc080418d7a	250	0.000000	0xffffffc080418cda	0xa0	<os::fs::procfs::sysinfo::ProcStat as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	382	0xffffffc080418da4	250	0.000000	0xffffffc080418cda	0xca	<os::fs::procfs::sysinfo::ProcStat as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	383	0xffffffc0803476f0	210	0.000000	0xffffffc080347556	0x19a	os::syscall::process::rewrite_script_argv
+MEMCPY	384	0xffffffc08035b952	210	0.000000	0xffffffc08035b69a	0x2b8	os::syscall::misc::sys_uname
+MEMCPY	385	0xffffffc080208538	176	0.000000	0xffffffc080207e4e	0x6ea	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	386	0xffffffc080418eee	170	0.000000	0xffffffc080418cda	0x214	<os::fs::procfs::sysinfo::ProcStat as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	387	0xffffffc080267178	170	0.000000	0xffffffc080267148	0x30	<alloc::string::String as core::fmt::Write>::write_str
+MEMCPY	388	0xffffffc0802251b0	168	0.000000	0xffffffc080224db2	0x3fe	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	389	0xffffffc080418f50	160	0.000000	0xffffffc080418cda	0x276	<os::fs::procfs::sysinfo::ProcStat as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	390	0xffffffc0802081a6	160	0.000000	0xffffffc080207e4e	0x358	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	391	0xffffffc080418f78	160	0.000000	0xffffffc080418cda	0x29e	<os::fs::procfs::sysinfo::ProcStat as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	392	0xffffffc08035b842	150	0.000000	0xffffffc08035b69a	0x1a8	os::syscall::misc::sys_uname
+MEMCPY	393	0xffffffc08035b884	150	0.000000	0xffffffc08035b69a	0x1ea	os::syscall::misc::sys_uname
+MEMCPY	394	0xffffffc08022513c	144	0.000000	0xffffffc080224db2	0x38a	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	395	0xffffffc08036a950	144	0.000000	0xffffffc08036a392	0x5be	<os::fs::devfs::tty::TtyFileObj as os::fs::vfs::file::File>::ioctl
+MEMCPY	396	0xffffffc080217900	128	0.000000	0xffffffc08021776a	0x196	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	397	0xffffffc080418f2a	120	0.000000	0xffffffc080418cda	0x250	<os::fs::procfs::sysinfo::ProcStat as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	398	0xffffffc080418e6e	115	0.000000	0xffffffc080418cda	0x194	<os::fs::procfs::sysinfo::ProcStat as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	399	0xffffffc0802f897e	112	0.000000	0xffffffc0802f88a4	0xda	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+MEMCPY	400	0xffffffc080418b50	90	0.000000	0xffffffc080418a80	0xd0	<os::fs::procfs::sysinfo::Filesystems as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	401	0xffffffc08020856a	80	0.000000	0xffffffc080207e4e	0x71c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	402	0xffffffc0802080e2	80	0.000000	0xffffffc080207e4e	0x294	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	403	0xffffffc080418b74	78	0.000000	0xffffffc080418a80	0xf4	<os::fs::procfs::sysinfo::Filesystems as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	404	0xffffffc0802250fa	72	0.000000	0xffffffc080224db2	0x348	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMCPY	405	0xffffffc0803c0ce8	72	0.000000	0xffffffc0803c0bd0	0x118	<os::fs::tmpfs::dentry::TmpDentry as os::fs::vfs::dentry::Dentry>::new_neg_dentry
+MEMCPY	406	0xffffffc080418b2a	72	0.000000	0xffffffc080418a80	0xaa	<os::fs::procfs::sysinfo::Filesystems as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	407	0xffffffc080418ad8	72	0.000000	0xffffffc080418a80	0x58	<os::fs::procfs::sysinfo::Filesystems as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	408	0xffffffc080418b04	66	0.000000	0xffffffc080418a80	0x84	<os::fs::procfs::sysinfo::Filesystems as os::fs::tmpfs::inode::InodeContent>::serialize
+MEMCPY	409	0xffffffc0802081da	64	0.000000	0xffffffc080207e4e	0x38c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	410	0xffffffc0802080d0	40	0.000000	0xffffffc080207e4e	0x282	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	411	0xffffffc08038b6f8	40	0.000000	0xffffffc08038ad76	0x982	os::syscall::futex::with_readable_futex_word
+MEMCPY	412	0xffffffc08020cb3c	40	0.000000	0xffffffc08020ca18	0x124	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	413	0xffffffc080280db6	34	0.000000	0xffffffc080280a5c	0x35a	os::task::task::TaskBlock::with_fd_table
+MEMCPY	414	0xffffffc0802085ba	32	0.000000	0xffffffc080207e4e	0x76c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMCPY	415	0xffffffc080345714	31	0.000000	0xffffffc0803456ca	0x4a	<T as alloc::slice::hack::ConvertVec>::to_vec
+MEMCPY	416	0xffffffc0803475ea	31	0.000000	0xffffffc080347556	0x94	os::syscall::process::rewrite_script_argv
+MEMCPY	417	0xffffffc080341a3c	24	0.000000	0xffffffc08034148c	0x5b0	<os::syscall::io::EPollFuture as core::future::future::Future>::poll
+MEMCPY	418	0xffffffc0803c9ba4	16	0.000000	0xffffffc0803c9b74	0x30	os::processor::processor::SmpRunQueue::push_back
+MEMCPY	419	0xffffffc08025839a	16	0.000000	0xffffffc08024fc1c	0x877e	os::syscall::syscall::{{closure}}
+MEMCPY	420	0xffffffc08034763e	8	0.000000	0xffffffc080347556	0xe8	os::syscall::process::rewrite_script_argv
+MEMCPY	421	0xffffffc08034704e	8	0.000000	0xffffffc08034701a	0x34	os::syscall::process::try_owned_bytes
+MEMCPY	422	0xffffffc080215104	0	0.000000	0xffffffc080215038	0xcc	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	423	0xffffffc080216f96	0	0.000000	0xffffffc080216e90	0x106	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	424	0xffffffc080219986	0	0.000000	0xffffffc080219802	0x184	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	425	0xffffffc080215b5a	0	0.000000	0xffffffc080215ab0	0xaa	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	426	0xffffffc0802148be	0	0.000000	0xffffffc080214834	0x8a	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	427	0xffffffc080215e42	0	0.000000	0xffffffc080215d62	0xe0	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	428	0xffffffc0802178a6	0	0.000000	0xffffffc08021776a	0x13c	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	429	0xffffffc080294030	0	0.000000	0xffffffc080293d1e	0x312	<core::pin::Pin<P> as core::future::future::Future>::poll
+MEMCPY	430	0xffffffc0802184c4	0	0.000000	0xffffffc0802183b8	0x10c	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	431	0xffffffc08021533e	0	0.000000	0xffffffc08021526c	0xd2	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	432	0xffffffc08021826c	0	0.000000	0xffffffc0802180f8	0x174	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	433	0xffffffc080216f70	0	0.000000	0xffffffc080216e90	0xe0	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	434	0xffffffc08021511a	0	0.000000	0xffffffc080215038	0xe2	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	435	0xffffffc080215e20	0	0.000000	0xffffffc080215d62	0xbe	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	436	0xffffffc08021996c	0	0.000000	0xffffffc080219802	0x16a	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	437	0xffffffc080215b6e	0	0.000000	0xffffffc080215ab0	0xbe	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	438	0xffffffc0802196e8	0	0.000000	0xffffffc080219652	0x96	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	439	0xffffffc08021788a	0	0.000000	0xffffffc08021776a	0x120	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	440	0xffffffc080215322	0	0.000000	0xffffffc08021526c	0xb6	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMCPY	441	0xffffffc08021827e	0	0.000000	0xffffffc0802180f8	0x186	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMCPY	442	0xffffffc0802184b2	0	0.000000	0xffffffc0802183b8	0xfa	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMSET	1	0xffffffc0802c75ac	5936017408	74.014000	0xffffffc0802c7442	0x16a	os::mm::vm::uvm::PageMapper::map_zero_page
+MEMSET	2	0xffffffc08041661a	547123200	6.822000	0xffffffc0804165be	0x5c	os::fs::page::page::Page::try_new
+MEMSET	3	0xffffffc0802d25bc	383635456	4.783000	0xffffffc0802d1c38	0x984	os::fs::ext4_native::native::inode::Ext4NativeInode::write_data_locked
+MEMSET	4	0xffffffc08022d1ec	343995253	4.289000	0xffffffc08022cea4	0x348	os::syscall::fs::try_io_bounce
+MEMSET	5	0xffffffc08032e7da	178307072	2.223000	0xffffffc08032e790	0x4a	os::drivers::block::multiflight::IoRequest::read
+MEMSET	6	0xffffffc08042834a	149663744	1.866000	0xffffffc08042819a	0x1b0	hal::component::pagetable::riscv64::PageTable<A>::find_pte_create
+MEMSET	7	0xffffffc080399f36	91324760	1.139000	0xffffffc080399e20	0x116	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::fault_around_cached_file
+MEMSET	8	0xffffffc080399f48	91324760	1.139000	0xffffffc080399e20	0x128	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::fault_around_cached_file
+MEMSET	9	0xffffffc08039a15e	91324760	1.139000	0xffffffc080399e20	0x33e	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::fault_around_cached_file
+MEMSET	10	0xffffffc0803e4c08	30541952	0.381000	0xffffffc0803e466c	0x59c	<os::mm::allocator::heap_allocator::HeapAllocator as core::alloc::global::GlobalAlloc>::alloc
+MEMSET	11	0xffffffc0802ee588	30440616	0.380000	0xffffffc0802ee500	0x88	os::fs::ext4_native::native::extent::rewrite_leaf_node
+MEMSET	12	0xffffffc080356532	26345472	0.328000	0xffffffc080356470	0xc2	os::fs::pipefs::make_pipe
+MEMSET	13	0xffffffc0802cfbac	18877950	0.235000	0xffffffc0802cf8ce	0x2de	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data
+MEMSET	14	0xffffffc0803c1fe2	14496256	0.181000	0xffffffc0803c18b8	0x72a	<os::mm::allocator::frame_allocator::FrameAllocator as hal::interface::allocator::FrameAllocatorHal>::alloc_with_align
+MEMSET	15	0xffffffc08031e188	12046336	0.150000	0xffffffc08031df10	0x278	os::fs::ext4_native::native::block_cache::BlockCache::read_block_shared
+MEMSET	16	0xffffffc080415906	10485760	0.131000	0xffffffc08041587e	0x88	os::net::socketpair::make_socketpair
+MEMSET	17	0xffffffc0804158d8	10485760	0.131000	0xffffffc08041587e	0x5a	os::net::socketpair::make_socketpair
+MEMSET	18	0xffffffc0802e09ee	10458630	0.130000	0xffffffc0802e09a8	0x46	alloc::vec::Vec<T,A>::resize
+MEMSET	19	0xffffffc080428262	10260480	0.128000	0xffffffc08042819a	0xc8	hal::component::pagetable::riscv64::PageTable<A>::find_pte_create
+MEMSET	20	0xffffffc08041626a	6334690	0.079000	0xffffffc08041604e	0x21c	os::utils::path::user_path_to_string_with_lock
+MEMSET	21	0xffffffc0803f1dbe	2555904	0.032000	0xffffffc0803f1d66	0x58	os::fs::ext4_native::native::directory::init_dir_block
+MEMSET	22	0xffffffc0802e5e90	2555904	0.032000	0xffffffc0802e5e50	0x40	<u8 as alloc::vec::spec_from_elem::SpecFromElem>::from_elem
+MEMSET	23	0xffffffc0802d9e46	2482176	0.031000	0xffffffc0802d9bae	0x298	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::readlink
+MEMSET	24	0xffffffc0803f9e5a	2479440	0.031000	0xffffffc0803f9db8	0xa2	virtio_drivers::queue::VirtQueue<H,_>::add
+MEMSET	25	0xffffffc08032194c	2293760	0.029000	0xffffffc0803216f0	0x25c	os::fs::ext4_native::native::block_cache::BlockCache::modify_block
+MEMSET	26	0xffffffc080437002	1675264	0.021000	0xffffffc080436f8e	0x74	os::mm::vm::kvm::riscv64::user_space_from_kernel_snapshot
+MEMSET	27	0xffffffc0802c7bba	1315060	0.016000	0xffffffc0802c79f0	0x1ca	os::mm::vm::uvm::PageMapper::map_private_file_page
+MEMSET	28	0xffffffc0803ac64e	1212416	0.015000	0xffffffc0803ac1c2	0x48c	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::{{closure}}
+MEMSET	29	0xffffffc0802649d4	1171504	0.015000	0xffffffc080261f7c	0x2a58	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMSET	30	0xffffffc08028aa36	1066693	0.013000	0xffffffc08028a6fc	0x33a	os::task::task::TaskBlock::with_cwd
+MEMSET	31	0xffffffc080264450	1037952	0.013000	0xffffffc080261f7c	0x24d4	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMSET	32	0xffffffc08034738a	943574	0.012000	0xffffffc080347094	0x2f6	os::syscall::process::collect_exec_args
+MEMSET	33	0xffffffc0802ec1ea	886128	0.011000	0xffffffc0802ec16c	0x7e	os::fs::ext4_native::native::extent::try_root_leaf_insert
+MEMSET	34	0xffffffc0802ee9d8	503388	0.006000	0xffffffc0802ee920	0xb8	os::fs::ext4_native::native::extent::rewrite_index_node
+MEMSET	35	0xffffffc080263848	488448	0.006000	0xffffffc080261f7c	0x18cc	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMSET	36	0xffffffc080263826	488448	0.006000	0xffffffc080261f7c	0x18aa	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMSET	37	0xffffffc0802629c4	488448	0.006000	0xffffffc080261f7c	0xa48	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMSET	38	0xffffffc08026411c	488448	0.006000	0xffffffc080261f7c	0x21a0	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMSET	39	0xffffffc080262f58	488448	0.006000	0xffffffc080261f7c	0xfdc	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+MEMSET	40	0xffffffc0802d048a	468584	0.006000	0xffffffc0802cfffe	0x48c	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::{{closure}}
+MEMSET	41	0xffffffc0804142f0	350600	0.004000	0xffffffc080414238	0xb8	os::fs::utils::read_exact
+MEMSET	42	0xffffffc0802ee732	212992	0.003000	0xffffffc0802ee6aa	0x88	os::fs::ext4_native::native::extent::make_leaf_node
+MEMSET	43	0xffffffc08025adea	173784	0.002000	0xffffffc08024fc1c	0xb1ce	os::syscall::syscall::{{closure}}
+MEMSET	44	0xffffffc0802d0e10	85904	0.001000	0xffffffc0802d0cc4	0x14c	os::fs::ext4_native::native::inode::Ext4NativeInode::create_impl
+MEMSET	45	0xffffffc080448056	78144	0.001000	0xffffffc080448008	0x4e	<hal::component::signal::riscv64::UContext as hal::component::signal::UContextHal>::save_current_context
+MEMSET	46	0xffffffc080320b26	65536	0.001000	0xffffffc0803208d8	0x24e	os::fs::ext4_native::native::block_cache::BlockCache::modify_block
+MEMSET	47	0xffffffc0803efb96	65472	0.001000	0xffffffc0803efaa2	0xf4	os::fs::devfs::urandom::CsRng::fill_buf
+MEMSET	48	0xffffffc080447064	59928	0.001000	0xffffffc080446fd6	0x8e	<hal::component::trap::riscv64::TrapContext as hal::component::trap::TrapContextHal>::app_init_context
+MEMSET	49	0xffffffc0803f12dc	57344	0.001000	0xffffffc0803f1270	0x6c	os::fs::ext4_native::native::directory::make_entry_block
+MEMSET	50	0xffffffc08032131e	57344	0.001000	0xffffffc0803210d0	0x24e	os::fs::ext4_native::native::block_cache::BlockCache::modify_block
+MEMSET	51	0xffffffc0802f4840	57240	0.001000	0xffffffc0802f4762	0xde	os::fs::ext4_native::native::extent::free_all_extents
+MEMSET	52	0xffffffc0802d20da	40960	0.001000	0xffffffc0802d1c38	0x4a2	os::fs::ext4_native::native::inode::Ext4NativeInode::write_data_locked
+MEMSET	53	0xffffffc080448080	35520	0.000000	0xffffffc080448008	0x78	<hal::component::signal::riscv64::UContext as hal::component::signal::UContextHal>::save_current_context
+MEMSET	54	0xffffffc08044703c	34504	0.000000	0xffffffc080446fd6	0x66	<hal::component::trap::riscv64::TrapContext as hal::component::trap::TrapContextHal>::app_init_context
+MEMSET	55	0xffffffc0802d0f48	32448	0.000000	0xffffffc0802d0cc4	0x284	os::fs::ext4_native::native::inode::Ext4NativeInode::create_impl
+MEMSET	56	0xffffffc08027c408	28416	0.000000	0xffffffc08027b5d2	0xe36	os::task::signal::<impl os::task::task::TaskBlock>::check_and_handle
+MEMSET	57	0xffffffc0802f2d10	28224	0.000000	0xffffffc0802f284c	0x4c4	os::fs::ext4_native::native::extent::prune_leaf
+MEMSET	58	0xffffffc08026fc1c	26760	0.000000	0xffffffc08026f078	0xba4	os::task::task::TaskBlock::fork
+MEMSET	59	0xffffffc080447052	21792	0.000000	0xffffffc080446fd6	0x7c	<hal::component::trap::riscv64::TrapContext as hal::component::trap::TrapContextHal>::app_init_context
+MEMSET	60	0xffffffc0803efc4c	14728	0.000000	0xffffffc0803efaa2	0x1aa	os::fs::devfs::urandom::CsRng::fill_buf
+MEMSET	61	0xffffffc0803073b0	7776	0.000000	0xffffffc0803072ac	0x104	os::net::socket::Socket::new
+MEMSET	62	0xffffffc0802cff18	4096	0.000000	0xffffffc0802cf8ce	0x64a	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data
+MEMSET	63	0xffffffc0802ee7bc	3120	0.000000	0xffffffc0802ee6aa	0x112	os::fs::ext4_native::native::extent::make_leaf_node
+MEMSET	64	0xffffffc0802ec476	2496	0.000000	0xffffffc0802ec330	0x146	os::fs::ext4_native::native::extent::upgrade_to_depth1
+MEMSET	65	0xffffffc08035b870	1950	0.000000	0xffffffc08035b69a	0x1d6	os::syscall::misc::sys_uname
+MEMSET	66	0xffffffc08035b93a	1950	0.000000	0xffffffc08035b69a	0x2a0	os::syscall::misc::sys_uname
+MEMSET	67	0xffffffc08035b980	1950	0.000000	0xffffffc08035b69a	0x2e6	os::syscall::misc::sys_uname
+MEMSET	68	0xffffffc08035b8b2	1950	0.000000	0xffffffc08035b69a	0x218	os::syscall::misc::sys_uname
+MEMSET	69	0xffffffc08035b8f8	1950	0.000000	0xffffffc08035b69a	0x25e	os::syscall::misc::sys_uname
+MEMSET	70	0xffffffc08035b82a	1950	0.000000	0xffffffc08035b69a	0x190	os::syscall::misc::sys_uname
+MEMSET	71	0xffffffc0802f43d0	816	0.000000	0xffffffc0802f33c0	0x1010	os::fs::ext4_native::native::extent::shrink_extent_tree_checked
+MEMSET	72	0xffffffc080317cb0	432	0.000000	0xffffffc08031773e	0x572	os::syscall::net::sockaddr_reader
+MEMSET	73	0xffffffc08040cc4a	152	0.000000	0xffffffc08040c6e8	0x562	hashbrown::raw::RawTable<T,A>::reserve_rehash
+MEMMOVE	1	0xffffffc0802237b8	155070912	23.530000	0xffffffc080223728	0x90	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	2	0xffffffc080204c74	152920512	23.204000	0xffffffc080204b02	0x172	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	3	0xffffffc080200ffa	79365760	12.043000	0xffffffc080200f80	0x7a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	4	0xffffffc080200fe6	79365760	12.043000	0xffffffc080200f80	0x66	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	5	0xffffffc080224876	19851392	3.012000	0xffffffc0802247d8	0x9e	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	6	0xffffffc080206814	14182592	2.152000	0xffffffc080206634	0x1e0	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	7	0xffffffc0802014e0	14173200	2.151000	0xffffffc080200f80	0x560	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	8	0xffffffc0802014ca	14173200	2.151000	0xffffffc080200f80	0x54a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	9	0xffffffc0802014fe	14173200	2.151000	0xffffffc080200f80	0x57e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	10	0xffffffc080223780	12922576	1.961000	0xffffffc080223728	0x58	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	11	0xffffffc080204c4c	12743376	1.934000	0xffffffc080204b02	0x14a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	12	0xffffffc0802011ac	10037936	1.523000	0xffffffc080200f80	0x22c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	13	0xffffffc0802011c6	10037936	1.523000	0xffffffc080200f80	0x246	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	14	0xffffffc08021f17e	8720672	1.323000	0xffffffc08021f110	0x6e	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	15	0xffffffc08021f168	8720672	1.323000	0xffffffc08021f110	0x58	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	16	0xffffffc08021d22a	7567488	1.148000	0xffffffc08021d140	0xea	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	17	0xffffffc080205344	7381824	1.120000	0xffffffc080204b02	0x842	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	18	0xffffffc080215b2e	3404032	0.517000	0xffffffc080215ab0	0x7e	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	19	0xffffffc08021ba90	2572736	0.390000	0xffffffc08021b99c	0xf4	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	20	0xffffffc08020524e	2499552	0.379000	0xffffffc080204b02	0x74c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	21	0xffffffc080224830	2481424	0.377000	0xffffffc0802247d8	0x58	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	22	0xffffffc08020736c	2191424	0.333000	0xffffffc080206634	0xd38	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	23	0xffffffc080207256	1819072	0.276000	0xffffffc080206634	0xc22	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	24	0xffffffc0802067fa	1772824	0.269000	0xffffffc080206634	0x1c6	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	25	0xffffffc080214a32	1684504	0.256000	0xffffffc0802149b8	0x7a	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	26	0xffffffc080214a1e	1684504	0.256000	0xffffffc0802149b8	0x66	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	27	0xffffffc080201378	1288048	0.195000	0xffffffc080200f80	0x3f8	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	28	0xffffffc080201362	1288048	0.195000	0xffffffc080200f80	0x3e2	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	29	0xffffffc080201396	1288048	0.195000	0xffffffc080200f80	0x416	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	30	0xffffffc08021a8ec	1107576	0.168000	0xffffffc08021a866	0x86	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	31	0xffffffc08021a970	1107576	0.168000	0xffffffc08021a866	0x10a	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	32	0xffffffc08021a92e	1107576	0.168000	0xffffffc08021a866	0xc8	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	33	0xffffffc08021d1c6	630624	0.096000	0xffffffc08021d140	0x86	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	34	0xffffffc08021d288	630624	0.096000	0xffffffc08021d140	0x148	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	35	0xffffffc08020537a	615152	0.093000	0xffffffc080204b02	0x878	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	36	0xffffffc080205312	615152	0.093000	0xffffffc080204b02	0x810	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	37	0xffffffc080224b24	527872	0.080000	0xffffffc0802247d8	0x34c	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	38	0xffffffc0802182aa	491200	0.075000	0xffffffc0802180f8	0x1b2	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	39	0xffffffc080215b1a	425504	0.065000	0xffffffc080215ab0	0x6a	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	40	0xffffffc08021764a	374384	0.057000	0xffffffc08021756c	0xde	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	41	0xffffffc08021765a	374384	0.057000	0xffffffc08021756c	0xee	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	42	0xffffffc080215dee	343296	0.052000	0xffffffc080215d62	0x8c	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	43	0xffffffc08021ba22	321592	0.049000	0xffffffc08021b99c	0x86	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	44	0xffffffc08021baf8	321592	0.049000	0xffffffc08021b99c	0x15c	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	45	0xffffffc080208934	305016	0.046000	0xffffffc080208834	0x100	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	46	0xffffffc08020b1de	294264	0.045000	0xffffffc08020b05c	0x182	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	47	0xffffffc08020dd1a	281184	0.043000	0xffffffc08020dbb8	0x162	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	48	0xffffffc080207352	273928	0.042000	0xffffffc080206634	0xd1e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	49	0xffffffc08020740a	273928	0.042000	0xffffffc080206634	0xdd6	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	50	0xffffffc080206d04	259904	0.039000	0xffffffc080206634	0x6d0	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	51	0xffffffc080207238	227384	0.035000	0xffffffc080206634	0xc04	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	52	0xffffffc080205228	208296	0.032000	0xffffffc080204b02	0x726	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	53	0xffffffc08020dd46	187456	0.028000	0xffffffc08020dbb8	0x18e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	54	0xffffffc080204f7a	176640	0.027000	0xffffffc080204b02	0x478	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	55	0xffffffc080214ac8	164896	0.025000	0xffffffc0802149b8	0x110	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	56	0xffffffc08029bfe8	152544	0.023000	0xffffffc08029ad72	0x1276	os::task::task::TaskBlock::exec::{{closure}}
+MEMMOVE	57	0xffffffc080208918	152508	0.023000	0xffffffc080208834	0xe4	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	58	0xffffffc08020b21e	147132	0.022000	0xffffffc08020b05c	0x1c2	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	59	0xffffffc08021f49c	120560	0.018000	0xffffffc08021f110	0x38c	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	60	0xffffffc08021f41a	120560	0.018000	0xffffffc08021f110	0x30a	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	61	0xffffffc08021f466	120560	0.018000	0xffffffc08021f110	0x356	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	62	0xffffffc080217690	74168	0.011000	0xffffffc08021756c	0x124	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	63	0xffffffc080224ab8	65984	0.010000	0xffffffc0802247d8	0x2e0	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	64	0xffffffc080224b8a	65984	0.010000	0xffffffc0802247d8	0x3b2	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	65	0xffffffc080218296	61400	0.009000	0xffffffc0802180f8	0x19e	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	66	0xffffffc0802231ba	59160	0.009000	0xffffffc080223148	0x72	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	67	0xffffffc080220f6e	58968	0.009000	0xffffffc080220f00	0x6e	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	68	0xffffffc080208df0	46112	0.007000	0xffffffc080208834	0x5bc	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	69	0xffffffc080208e0a	46112	0.007000	0xffffffc080208834	0x5d6	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	70	0xffffffc080220f8c	39312	0.006000	0xffffffc080220f00	0x8c	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	71	0xffffffc0802182e2	37648	0.006000	0xffffffc0802180f8	0x1ea	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	72	0xffffffc080222778	37488	0.006000	0xffffffc080222726	0x52	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	73	0xffffffc080215ca0	33520	0.005000	0xffffffc080215ab0	0x1f0	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	74	0xffffffc080206ce8	32488	0.005000	0xffffffc080206634	0x6b4	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	75	0xffffffc080206d8a	32488	0.005000	0xffffffc080206634	0x756	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	76	0xffffffc0802231f8	29580	0.004000	0xffffffc080223148	0xb0	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	77	0xffffffc080215dcc	28608	0.004000	0xffffffc080215d62	0x6a	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	78	0xffffffc08020b99e	27072	0.004000	0xffffffc08020b05c	0x942	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	79	0xffffffc080224e28	26736	0.004000	0xffffffc080224db2	0x76	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	80	0xffffffc080208dd0	23056	0.003000	0xffffffc080208834	0x59c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	81	0xffffffc08020b484	22176	0.003000	0xffffffc08020b05c	0x428	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	82	0xffffffc08020e436	21792	0.003000	0xffffffc08020dbb8	0x87e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	83	0xffffffc080208a92	20456	0.003000	0xffffffc080208834	0x25e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	84	0xffffffc080207ff6	20080	0.003000	0xffffffc080207e4e	0x1a8	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	85	0xffffffc08020e33e	19848	0.003000	0xffffffc08020dbb8	0x786	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	86	0xffffffc080204f4e	14720	0.002000	0xffffffc080204b02	0x44c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	87	0xffffffc080204fb0	14720	0.002000	0xffffffc080204b02	0x4ae	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	88	0xffffffc08020e46c	14528	0.002000	0xffffffc08020dbb8	0x8b4	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	89	0xffffffc08020b9e2	13536	0.002000	0xffffffc08020b05c	0x986	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	90	0xffffffc080224e0a	13368	0.002000	0xffffffc080224db2	0x58	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	91	0xffffffc08020e370	13232	0.002000	0xffffffc08020dbb8	0x7b8	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	92	0xffffffc0802178de	12864	0.002000	0xffffffc08021776a	0x174	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	93	0xffffffc0802ca7de	11376	0.002000	0xffffffc0802ca766	0x78	alloc::collections::vec_deque::VecDeque<T,A>::insert
+MEMMOVE	94	0xffffffc08020b4bc	11088	0.002000	0xffffffc08020b05c	0x460	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	95	0xffffffc080208a72	10228	0.002000	0xffffffc080208834	0x23e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	96	0xffffffc080207fdc	10040	0.002000	0xffffffc080207e4e	0x18e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	97	0xffffffc08020ba0e	9024	0.001000	0xffffffc08020b05c	0x9b2	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	98	0xffffffc08021acfe	8088	0.001000	0xffffffc08021ac58	0xa6	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	99	0xffffffc08021b14a	8088	0.001000	0xffffffc08021b0ac	0x9e	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	100	0xffffffc0802e07a0	7344	0.001000	0xffffffc0802e073e	0x62	alloc::vec::Vec<T,A>::insert
+MEMMOVE	101	0xffffffc08020e48a	7264	0.001000	0xffffffc08020dbb8	0x8d2	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	102	0xffffffc08021ad6a	5392	0.001000	0xffffffc08021ac58	0x112	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	103	0xffffffc080208708	4464	0.001000	0xffffffc080207e4e	0x8ba	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	104	0xffffffc08021b1d6	4044	0.001000	0xffffffc08021b0ac	0x12a	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	105	0xffffffc080223a52	3456	0.001000	0xffffffc080223728	0x32a	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	106	0xffffffc080215eee	3240	0.000000	0xffffffc080215d62	0x18c	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	107	0xffffffc080208332	2880	0.000000	0xffffffc080207e4e	0x4e4	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	108	0xffffffc080208c52	2824	0.000000	0xffffffc080208834	0x41e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	109	0xffffffc080208c6c	2824	0.000000	0xffffffc080208834	0x438	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	110	0xffffffc08021adaa	2696	0.000000	0xffffffc08021ac58	0x152	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	111	0xffffffc08021b238	2696	0.000000	0xffffffc08021b0ac	0x18c	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	112	0xffffffc08021c9fe	2408	0.000000	0xffffffc08021c97c	0x82	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	113	0xffffffc08021ca46	2408	0.000000	0xffffffc08021c97c	0xca	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	114	0xffffffc08020b708	2376	0.000000	0xffffffc08020b05c	0x6ac	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	115	0xffffffc0802086ea	2232	0.000000	0xffffffc080207e4e	0x89c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	116	0xffffffc080208732	2232	0.000000	0xffffffc080207e4e	0x8e4	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	117	0xffffffc08020e04c	2136	0.000000	0xffffffc08020dbb8	0x494	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	118	0xffffffc0802ca3ba	1840	0.000000	0xffffffc0802ca346	0x74	alloc::collections::vec_deque::VecDeque<T,A>::grow
+MEMMOVE	119	0xffffffc08020ca76	1816	0.000000	0xffffffc08020ca18	0x5e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	120	0xffffffc0802199ac	1680	0.000000	0xffffffc080219802	0x1aa	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	121	0xffffffc0802184e8	1680	0.000000	0xffffffc0802183b8	0x130	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	122	0xffffffc0802196fc	1608	0.000000	0xffffffc080219652	0xaa	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	123	0xffffffc08021ab6c	1544	0.000000	0xffffffc08021aa62	0x10a	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	124	0xffffffc08021ab28	1544	0.000000	0xffffffc08021aa62	0xc6	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	125	0xffffffc0802150b0	1440	0.000000	0xffffffc080215038	0x78	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	126	0xffffffc080208318	1440	0.000000	0xffffffc080207e4e	0x4ca	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	127	0xffffffc080216f0a	1440	0.000000	0xffffffc080216e90	0x7a	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	128	0xffffffc08020e07a	1424	0.000000	0xffffffc08020dbb8	0x4c2	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	129	0xffffffc080208c36	1412	0.000000	0xffffffc080208834	0x402	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	130	0xffffffc08020b746	1188	0.000000	0xffffffc08020b05c	0x6ea	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	131	0xffffffc0802184fc	1120	0.000000	0xffffffc0802183b8	0x144	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	132	0xffffffc0802178be	1072	0.000000	0xffffffc08021776a	0x154	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	133	0xffffffc0802016b0	1048	0.000000	0xffffffc080201636	0x7a	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	134	0xffffffc08020169c	1048	0.000000	0xffffffc080201636	0x66	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	135	0xffffffc080217912	976	0.000000	0xffffffc08021776a	0x1a8	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	136	0xffffffc0802150c4	960	0.000000	0xffffffc080215038	0x8c	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	137	0xffffffc0802199cc	840	0.000000	0xffffffc080219802	0x1ca	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+MEMMOVE	138	0xffffffc08020b772	792	0.000000	0xffffffc08020b05c	0x716	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	139	0xffffffc08021aae6	772	0.000000	0xffffffc08021aa62	0x84	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+MEMMOVE	140	0xffffffc080216f30	720	0.000000	0xffffffc080216e90	0xa0	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	141	0xffffffc08020e09c	712	0.000000	0xffffffc08020dbb8	0x4e4	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	142	0xffffffc0802004be	576	0.000000	0xffffffc080200366	0x158	alloc::collections::btree::fix::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::fix_node_and_affected_ancestors
+MEMMOVE	143	0xffffffc0802234ca	576	0.000000	0xffffffc080223148	0x382	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	144	0xffffffc0802152ee	576	0.000000	0xffffffc08021526c	0x82	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	145	0xffffffc080208528	512	0.000000	0xffffffc080207e4e	0x6da	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	146	0xffffffc080200526	384	0.000000	0xffffffc080200366	0x1c0	alloc::collections::btree::fix::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::fix_node_and_affected_ancestors
+MEMMOVE	147	0xffffffc0802c9e76	360	0.000000	0xffffffc0802c9df8	0x7e	alloc::collections::vec_deque::VecDeque<T,A>::grow
+MEMMOVE	148	0xffffffc0802152d2	288	0.000000	0xffffffc08021526c	0x66	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	149	0xffffffc080223550	288	0.000000	0xffffffc080223148	0x408	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	150	0xffffffc0802239f4	288	0.000000	0xffffffc080223728	0x2cc	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	151	0xffffffc080223aae	288	0.000000	0xffffffc080223728	0x386	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	152	0xffffffc08020cc36	264	0.000000	0xffffffc08020ca18	0x21e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	153	0xffffffc08020850c	256	0.000000	0xffffffc080207e4e	0x6be	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	154	0xffffffc080208552	256	0.000000	0xffffffc080207e4e	0x704	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	155	0xffffffc080200566	192	0.000000	0xffffffc080200366	0x200	alloc::collections::btree::fix::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::fix_node_and_affected_ancestors
+MEMMOVE	156	0xffffffc0802235b4	192	0.000000	0xffffffc080223148	0x46c	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	157	0xffffffc080214898	160	0.000000	0xffffffc080214834	0x64	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+MEMMOVE	158	0xffffffc0802ca43e	72	0.000000	0xffffffc0802ca3ca	0x74	alloc::collections::vec_deque::VecDeque<T,A>::grow
+MEMMOVE	159	0xffffffc08022515a	48	0.000000	0xffffffc080224db2	0x3a8	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	160	0xffffffc080225118	48	0.000000	0xffffffc080224db2	0x366	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	161	0xffffffc080201862	24	0.000000	0xffffffc080201636	0x22c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	162	0xffffffc08020187c	24	0.000000	0xffffffc080201636	0x246	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	163	0xffffffc08020ce56	24	0.000000	0xffffffc08020ca18	0x43e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	164	0xffffffc08020ce40	24	0.000000	0xffffffc08020ca18	0x428	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+MEMMOVE	165	0xffffffc0802250d6	24	0.000000	0xffffffc080224db2	0x324	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	166	0xffffffc080221a0a	0	0.000000	0xffffffc0802219b0	0x5a	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	167	0xffffffc080221a3c	0	0.000000	0xffffffc0802219b0	0x8c	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+MEMMOVE	168	0xffffffc0802ec97e	0	0.000000	0xffffffc0802ec788	0x1f6	os::fs::ext4_native::native::extent::updated_leaf_entries

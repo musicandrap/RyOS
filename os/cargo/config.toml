@@ -1,0 +1,19 @@
+[build]
+target = "loongarch64-unknown-none"
+
+[target.riscv64gc-unknown-none-elf]
+rustflags = [
+    "-Clink-arg=-Tos/src/linker.ld", 
+    "-Cforce-frame-pointers=yes"
+]
+
+[target.loongarch64-unknown-none]
+rustflags = [
+    "-Clink-arg=-Tos/src/linker.ld",
+    "-Cforce-frame-pointers=yes",
+    # 注:loongarch64-unknown-none 默认就【不带】lsx/lasx(rustc --print cfg 仅 d/f/ual),
+    #    原 "-Ctarget-feature=-lsx,-lasx" 是禁用已禁用项=冗余,且指定不稳定 target-feature 会告警 → 移除。
+]
+
+[net]
+git-fetch-with-cli = true

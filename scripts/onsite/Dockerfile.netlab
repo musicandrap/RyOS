@@ -1,0 +1,7 @@
+FROM zhouzhouyi/os-contest:20260510
+
+# 只增加真实 SSH 服务端。HTTP/HTTPS/DNS/Git daemon 继续由仓库脚本启动，
+# 保持实验端点透明且可审计。
+RUN apt-get update \
+    && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends openssh-server \
+    && rm -rf /var/lib/apt/lists/*

@@ -1,0 +1,39 @@
+
+Elf file type is DYN (Position-Independent Executable file)
+Entry point 0x6e0
+There are 9 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset             VirtAddr           PhysAddr
+                 FileSiz            MemSiz              Flags  Align
+  PHDR           0x0000000000000040 0x0000000000000040 0x0000000000000040
+                 0x00000000000001f8 0x00000000000001f8  R      0x8
+  INTERP         0x0000000000000238 0x0000000000000238 0x0000000000000238
+                 0x0000000000000025 0x0000000000000025  R      0x1
+      [Requesting program interpreter: /lib64/ld-linux-loongarch-lp64d.so.1]
+  LOAD           0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000000000904 0x0000000000000904  R E    0x4000
+  LOAD           0x0000000000003e20 0x0000000000007e20 0x0000000000007e20
+                 0x0000000000000248 0x0000000000000250  RW     0x4000
+  DYNAMIC        0x0000000000003e30 0x0000000000007e30 0x0000000000007e30
+                 0x00000000000001d0 0x00000000000001d0  RW     0x8
+  NOTE           0x0000000000000260 0x0000000000000260 0x0000000000000260
+                 0x0000000000000020 0x0000000000000020  R      0x4
+  GNU_EH_FRAME   0x0000000000000888 0x0000000000000888 0x0000000000000888
+                 0x000000000000001c 0x000000000000001c  R      0x4
+  GNU_STACK      0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000000000000 0x0000000000000000  RW     0x10
+  GNU_RELRO      0x0000000000003e20 0x0000000000007e20 0x0000000000007e20
+                 0x00000000000001e0 0x00000000000001e0  R      0x1
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .interp 
+   02     .interp .note.ABI-tag .hash .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt .plt .text .rodata .eh_frame_hdr .eh_frame 
+   03     .init_array .fini_array .dynamic .got.plt .got .sdata .bss 
+   04     .dynamic 
+   05     .note.ABI-tag 
+   06     .eh_frame_hdr 
+   07     
+   08     .init_array .fini_array .dynamic 

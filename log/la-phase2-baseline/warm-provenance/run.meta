@@ -1,0 +1,17 @@
+run_id=la-phase1-quiet-warm-ca50b4b-20260730-0931
+purpose=LA Phase1 clean quiet warm image
+source_image=/Users/chen/Desktop/工作空间/sdcards-final/sdcard-la-pub.img.gz
+source_image_sha256=cc175200c62f1c6a8b5084c02bf1de6d2b40431ce5c0138fddfe4c71714b23fd
+kernel_sha256=a270e4c85257a32c624112be191373d64330daa51b7d07e2ccb10ba9f52ad5cc
+build_guest_sha256=cd839dd119c13f13fdb1dfa91dbb71049a47398557d85e6b18cbe36532504e74
+cagent_guest_sha256=f316133f306f3a0d5e8d44e3fa80ba961f454a21237f7b83b2b44d5c1632a8d6
+docker_image_id=sha256:85dec949df7cef41fd03d30c6ad69f952204540e18d2c62bced9d2e262fef12d
+diagnostics=off
+plugin=off
+console_capture=progress-and-failure-evidence-only
+guest_clean=rm-rf-target
+memory=16G
+smp=8
+second_disk=none
+cap_seconds=43200
+qemu_command=qemu-system-loongarch64 -kernel /work/kernel-la -m 16G -nographic -smp 8 -drive file=/work/sdcard-la-PHASE1-BUILDING.img,if=none,format=raw,id=x0 -device virtio-blk-pci,drive=x0 -no-reboot -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -rtc base=utc

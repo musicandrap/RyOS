@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">RISC-V Phase2 静默完整 A/B</title>
+  <desc id="desc">相同暖盘与八核拓扑下，基线 2735.28 秒，common3 批次 1924.05 秒，下降 29.66%。</desc>
+  <rect width="1200" height="560" fill="#fff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans CJK SC',sans-serif">
+    <text x="72" y="70" font-size="34" font-weight="700" fill="#111">RISC-V Phase2 静默完整 A/B</text>
+    <text x="72" y="108" font-size="18" fill="#5b5b5b">同一只读暖盘 · 8 vCPU · 191/191 · 秒 · 越低越好</text>
+    <g stroke="#d7d7d7" stroke-width="1">
+      <line x1="270" y1="148" x2="270" y2="438"/>
+      <line x1="530" y1="148" x2="530" y2="438"/>
+      <line x1="790" y1="148" x2="790" y2="438"/>
+      <line x1="1050" y1="148" x2="1050" y2="438"/>
+    </g>
+    <g font-size="15" fill="#777" text-anchor="middle">
+      <text x="270" y="139">0</text>
+      <text x="530" y="139">1000</text>
+      <text x="790" y="139">2000</text>
+      <text x="1050" y="139">3000</text>
+    </g>
+    <text x="72" y="230" font-size="22" font-weight="650" fill="#111">原始 Phase2 基线</text>
+    <rect x="270" y="190" width="711.17" height="58" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="996" y="227" font-size="20" font-weight="700" fill="#111">2735.28 s</text>
+    <text x="72" y="355" font-size="22" font-weight="650" fill="#111">common3 批次</text>
+    <rect x="270" y="315" width="500.25" height="58" fill="#111"/>
+    <text x="785" y="352" font-size="20" font-weight="700" fill="#111">1924.05 s</text>
+    <line x1="270" y1="426" x2="1050" y2="426" stroke="#111" stroke-width="2"/>
+    <text x="1050" y="416" text-anchor="end" font-size="19" font-weight="700" fill="#111">-811.23 s · -29.66%</text>
+    <text x="1128" y="510" text-anchor="end" font-size="14" fill="#777">原始记录：log/historical-ab/</text>
+  </g>
+</svg>

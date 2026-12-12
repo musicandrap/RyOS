@@ -1,0 +1,13 @@
+run_id=rv-phase2-warm-valid-20260728-0154
+prepared_at=2026-07-28T04:21:01+0800
+source_master=sdcard-rv-DIRECT-PHASE2-a30e1ed.img
+master=/Users/chen/Desktop/工作空间/测试日志/rv-phase2-current/rv-phase2-warm-valid-20260728-0154/sdcard-rv-DIRECT-PHASE2-CURRENT.img
+master_sha256=c1970d615da7a0d265ef6349ba351627f5eae38c331145aaffa6f89f2d7197be
+kernel_sha256=ae870ba5684e865f49c2afa0513fd69475830f0fa094a894a8b8e02475c674a2
+cagent_sha256=a7e689952d30e442dfd2cd91520bcdd663a7cccc170054e8b2fd6d7fe6c281cf
+buildstorm_sha256=87c814e13db77b8d8f1b0e0d19936baeac4b2e76fcc19d307b957faafc79bb89
+prep_ready=1
+smoke_tg_xtask_running=1
+smoke_host_rebuild_lines=0
+smoke_panic=0
+fsck_used=false

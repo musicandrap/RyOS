@@ -1,0 +1,15 @@
+mapping_kind=team submission record; platform did not return tested binary hashes
+remote=https://gitlab.eduxiji.net/T202612332999758/openre-final.git
+branch=main
+commit=ca50b4b8f1da76d3c0d4bc7fa70227853d92c36b
+commit_time=2026-07-30T00:20:59+08:00
+commit_subject=修复双架构ELF HWCAP并统一auxv构造
+evaluation_start=2026-07-30T01:30:13.298837+08:00
+evaluation_end=2026-07-30T02:48:42.164991+08:00
+score=758.2/758.2
+official_rv_log_sha256=d1adc86126edf29f97b8fec64678956a8b4c4c366f6fa5f3a2adfbf93df30117
+official_la_log_sha256=2c1c039542ee083236b2f7a69ca664909fb29b26810d5fb51edfe49fd77a928b
+leaderboard_image_sha256=9c0bc50f851d36518028d7357ad8addc32854ebb21fac88a55f34223d3d3acbb
+result_image_sha256=03ed8762a7c1edf1d78dfac7fe8aeb3aef07b763deb3416a870d6ac18f1d9e1f
+leaderboard_image_file=leaderboard-final-758.png
+result_image_file=official-result-final-758.png

@@ -1,0 +1,15 @@
+run_id=la-phase1-quiet-warm-ca50b4b-20260730-0931
+master=/Users/chen/Desktop/工作空间/测试日志/la-phase1-warm/la-phase1-quiet-warm-ca50b4b-20260730-0931/sdcard-la-PHASE1-WARM.img
+master_sha256=989f322fb66910fef208ef8b5394596bff3a63c316b5c9eb45a990f6c7d55def
+source_image_sha256=cc175200c62f1c6a8b5084c02bf1de6d2b40431ce5c0138fddfe4c71714b23fd
+kernel_sha256=a270e4c85257a32c624112be191373d64330daa51b7d07e2ccb10ba9f52ad5cc
+phase1_ready=1
+phase1_plugin=off
+phase1_diagnostics=off
+smoke_direct_phase2=1
+smoke_cargo_entry=1
+smoke_phase2_axbuild=1
+smoke_host_rebuild_lines=0
+smoke_panic=0
+fsck_used=false
+recovered_from_host_assertion=1

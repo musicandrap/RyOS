@@ -1,0 +1,4 @@
+[toolchain]
+# official env has everything pre-installed, don't check/download anything
+profile = "minimal"
+channel = "nightly-2025-01-18"

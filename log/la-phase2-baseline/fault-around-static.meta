@@ -1,0 +1,9 @@
+expected=op5
+invtlb_total=2
+invtlb_op0=1
+invtlb_op4=0
+invtlb_op5=1
+dbar_total=14
+dbar0=2
+dbar18=1
+dbar20=11

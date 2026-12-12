@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">LoongArch Phase1 负 A/B 与根修</title>
+  <desc id="desc">第一版批次使完整窗口 Guest 指令增加 8.27%、内核指令增加 58.56%；短边界根修将 Guest 和内核指令分别降低 8.44% 与 34.50%。</desc>
+  <rect width="1200" height="720" fill="#fff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans CJK SC',sans-serif">
+    <text x="72" y="70" font-size="34" font-weight="700" fill="#111">LoongArch：一次必须保留的负 A/B</text>
+    <text x="72" y="108" font-size="18" fill="#5b5b5b">QEMU 插件动态指令 · 同工作阶段比较 · 越低越好</text>
+
+    <text x="72" y="165" font-size="24" font-weight="700" fill="#111">完整 Phase1：墙钟略快，指令却显著回归</text>
+    <text x="72" y="214" font-size="18" fill="#333">Guest</text>
+    <rect x="220" y="187" width="414" height="38" fill="#fff" stroke="#111" stroke-width="2"/>
+    <rect x="634" y="187" width="448" height="38" fill="#111"/>
+    <text x="220" y="246" font-size="15" fill="#555">基线 1.801T</text>
+    <text x="1082" y="246" text-anchor="end" font-size="15" font-weight="700" fill="#111">第一版 1.950T · +8.27%</text>
+    <text x="72" y="301" font-size="18" fill="#333">内核</text>
+    <rect x="220" y="274" width="261" height="38" fill="#fff" stroke="#111" stroke-width="2"/>
+    <rect x="481" y="274" width="413" height="38" fill="#111"/>
+    <text x="220" y="333" font-size="15" fill="#555">基线 254.112B</text>
+    <text x="894" y="333" text-anchor="end" font-size="15" font-weight="700" fill="#111">第一版 402.925B · +58.56%</text>
+
+    <line x1="72" y1="381" x2="1128" y2="381" stroke="#d0d0d0"/>
+    <text x="72" y="432" font-size="24" font-weight="700" fill="#111">约 101/446：恢复进展条件并重写 Ext4 校验</text>
+    <text x="72" y="481" font-size="18" fill="#333">Guest</text>
+    <rect x="220" y="454" width="422" height="38" fill="#fff" stroke="#111" stroke-width="2"/>
+    <rect x="220" y="502" width="386" height="38" fill="#111"/>
+    <text x="657" y="481" font-size="15" fill="#555">负批次 169.890B</text>
+    <text x="621" y="529" font-size="15" font-weight="700" fill="#111">根修 155.556B · -8.44%</text>
+    <text x="72" y="594" font-size="18" fill="#333">内核</text>
+    <rect x="220" y="567" width="383" height="38" fill="#fff" stroke="#111" stroke-width="2"/>
+    <rect x="220" y="615" width="251" height="38" fill="#111"/>
+    <text x="618" y="594" font-size="15" fill="#555">负批次 38.556B</text>
+    <text x="486" y="642" font-size="15" font-weight="700" fill="#111">根修 25.256B · -34.50%</text>
+    <text x="1128" y="684" text-anchor="end" font-size="14" fill="#777">短边界相差 1 个编译单元，只用于证明数量级回归已消除</text>
+  </g>
+</svg>

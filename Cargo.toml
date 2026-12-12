@@ -1,0 +1,66 @@
+[workspace]
+# workspace members
+members = [
+    "os",
+    "user",
+    "hal",
+    "utils/range-map",
+    "utils/segment-tree",
+]
+
+# dependencies resolver
+resolver = "2"
+
+[workspace.dependencies]
+# crates on crates-io
+bitflags = "1.2.1"
+# 官方内核固定以 release + LOG=ERROR 构建。把生产版静态日志上限同步到
+# Error，使广泛分布在 syscall/锁/调度热路径的 info/debug/trace 在编译期
+# 整块裁掉，不再每次执行全局 max_level 原子读取与分支。debug 构建仍
+# 保留全部级别，不影响诊断；error 在 release 中仍保留。
+log = { version = "0.4", features = ["release_max_level_error"] }
+lazy_static = { version = "1.4.0", features = ["spin_no_std"] }
+buddy_system_allocator = "0.6"
+spin = "0.9"
+virtio-drivers = { version = "0.9.0" }
+async-task = { version = "4.7.1", default-features = false }
+paste = "1.0"
+async-trait = "0.1.88"
+hashbrown = "0.14"
+strum = { version = "0.26", default-features = false, features = ["derive"] }
+rand = { version = "0.9.0-beta.3", default-features = false, features = ["small_rng"] }
+downcast-rs = { version = "2.0.1", default-features = false, features = ["sync"]}
+sbi-rt = { version = "0.0.2", features = ["legacy"] }
+riscv = "0.11.0"
+plic = "0.0.3"
+bitfield-struct = "0.8"
+dyn-clone = "1.0.20"
+salsa20 = { version = "0.10.2", default-features = false }
+aes = {version = "0.8.4", default-features = false }
+polyval = {version = "0.6.2", default-features = false }
+universal-hash = { version = "0.5.1", default-features = false }
+sha2 = {version = "0.10.9", default-features = false }
+sha1 = {version = "0.10.6", default-features = false }
+hmac = { version = "0.12", default-features = false }
+byteorder = {version = "1.5.0", default-features = false }
+
+# crates on github
+bitmap-allocator = { git = "https://github.com/rcore-os/bitmap-allocator.git", branch = "main"}
+fdt = { git = "https://github.com/repnop/fdt.git", branch = "master", features = ["pretty-printing"] }
+fatfs = { git = "https://github.com/rafalh/rust-fatfs", branch = "master", default-features = false, features = ["alloc", "lfn", "unicode"] }
+xmas-elf = { git = "https://github.com/zlc-dev/xmas-elf", branch = "master" }
+lwext4_rust = { git = "https://github.com/PACTHEMAN123/ext4fs.git", default-features = false, branch = "main" }
+# lwext4_rust = { path = "../ext4fs", default-features = false }
+
+# ★ 网络栈已完全自研(RyOS 后端,见 os/src/net/),不再依赖 smoltcp。
+#   原 [workspace.dependencies.smoltcp](指向第三方 fork)为死依赖——源码零 `use smoltcp`、
+#   Cargo.lock 无该包、无任何成员 crate 引用——已删除。
+
+# profile 必须在 workspace 根才生效(子包里的会被忽略并告警)。debug=true 保留富 backtrace。
+[profile.release]
+debug = true
+# ★ 内核 .text 逼近 RISC-V jal ±1MB 边界：编译器对【同一 CGU 内】的跨函数调用(如 pre_main→mm::init)
+#   直发 jal，CGU 跨度一旦 >1MB 即 R_RISCV_JAL out of range(链接层 --no-relax 管不了编译器直发的 jal)。
+#   拆细 CGU：每个 CU 极小→intra-CU 跨度都 <1MB 无越界、跨 CU 调用走可松弛远调(auipc+jalr,±2GB)。
+#   代价仅少量跨 CU 内联机会(对内核可忽略)，随内核增长一劳永逸。
+codegen-units = 256

@@ -1,0 +1,19 @@
+epoch	elapsed_s	stage	pass	fail	skip	cpu	memory	memory_pct	running	panic
+1786460871	1	boot	0	0	0	158.24%	833.2MiB / 23.43GiB	3.47%	true	0
+1786460877	7	arceos-hello-qemu_	0	0	0	46.97%	941.7MiB / 23.43GiB	3.92%	true	0
+1786460884	14	nested-qemu-fresh-artifact	0	0	0	37.03%	960.5MiB / 23.43GiB	4.00%	true	0
+1786460890	20	nested-qemu-fresh-artifact	0	0	0	35.25%	964.3MiB / 23.43GiB	4.02%	true	0
+1786460896	26	nested-qemu-fresh-artifact	0	0	0	31.53%	972.1MiB / 23.43GiB	4.05%	true	0
+1786460902	32	nested-qemu-fresh-artifact	0	0	0	38.67%	987.3MiB / 23.43GiB	4.11%	true	0
+1786460908	38	nested-qemu-fresh-artifact	0	0	0	40.30%	1012MiB / 23.43GiB	4.22%	true	0
+1786460915	45	nested-qemu-fresh-artifact	0	0	0	43.74%	1.028GiB / 23.43GiB	4.39%	true	0
+1786460921	51	nested-qemu-fresh-artifact	0	0	0	105.30%	1.083GiB / 23.43GiB	4.62%	true	0
+1786460927	57	nested-qemu-fresh-artifact	0	0	0	107.61%	1.136GiB / 23.43GiB	4.85%	true	0
+1786460934	64	nested-qemu-fresh-artifact	0	0	0	113.59%	1.212GiB / 23.43GiB	5.17%	true	0
+1786460940	70	nested-qemu-fresh-artifact	0	0	0	116.73%	1.355GiB / 23.43GiB	5.78%	true	0
+1786460946	76	nested-qemu-fresh-artifact	0	0	0	115.67%	1.484GiB / 23.43GiB	6.33%	true	0
+1786460952	82	nested-qemu-fresh-artifact	0	0	0	113.01%	1.53GiB / 23.43GiB	6.53%	true	0
+1786460958	88	nested-qemu-fresh-artifact	0	0	0	44.04%	1.551GiB / 23.43GiB	6.62%	true	0
+1786460965	95	nested-qemu-fresh-artifact	0	0	0	107.92%	1.581GiB / 23.43GiB	6.75%	true	0
+1786460971	101	nested-qemu-fresh-artifact	0	0	0	109.36%	1.605GiB / 23.43GiB	6.85%	true	0
+1786460977	107	ended	1	0	0	0.00%	0B / 0B	0.00%	false	0

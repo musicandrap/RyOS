@@ -1,0 +1,26 @@
+run_id=la-phase1-prologue-ladder-20260729-0100
+purpose=LA Phase1 complete warm image plus instruction baseline
+source_image=/Users/chen/Desktop/工作空间/sdcards-final/sdcard-la-pub.img.gz
+source_image_sha256=cc175200c62f1c6a8b5084c02bf1de6d2b40431ce5c0138fddfe4c71714b23fd
+kernel_sha256=a441a963469cef43f848de7652b820b8b2ecca88f9a2a1fb2f9e96abdd2c2327
+elf_sha256=a441a963469cef43f848de7652b820b8b2ecca88f9a2a1fb2f9e96abdd2c2327
+plugin_source_sha256=6998600e9ede7d5e37c32742df0e7eb86f0e49a157bac84aad36927e0183c38f
+plugin_binary_sha256=06c3988544a4d010a823c8e13194afd4f2ee77f04e2e131c1ddf64ed6decbc5d
+marker_source_sha256=9509d40df47dce162193e33403139bd7a76abd4f01737432cfb438d88c726d42
+marker_binary_sha256=6273f4d0ca8401849f84b7fd4b1b0c98753706fd10fd69e72fc8dee2213af6d6
+git_head=0ccb8a197d06cf8b3432b41af882ff9e77f59593
+git_diff_sha256=1db1de6781a167e1ea943398aa8692b2cc6897b0e007b1d2c59ee89dfdc614db
+docker_image_id=sha256:85dec949df7cef41fd03d30c6ad69f952204540e18d2c62bced9d2e262fef12d
+diagnostics=off
+plugin=la_phase1 classes=0
+cagent=skipped-to-isolate-phase1
+second_disk=none
+cap_seconds=43200
+boot_timeout_seconds=300
+report_seconds=120
+qemu_command=qemu-system-loongarch64 -kernel /work/kernel-la -m 16G -nographic -smp 8 -plugin /work/la_phase1.so,... -d plugin -drive file=/work/sdcard-la-PHASE1-BUILDING.img,if=none,format=raw,id=x0 -device virtio-blk-pci,drive=x0 -no-reboot -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -rtc base=utc
+phase1_result=ready
+phase1_ready=1
+phase1_wall_seconds=6320
+phase1_last_progress=445/446
+plugin_dump_complete=1

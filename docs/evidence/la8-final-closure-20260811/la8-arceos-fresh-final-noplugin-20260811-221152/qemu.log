@@ -1,0 +1,135 @@
+[36m
+ ________  ___  ________   ________  ___  ___  ________  ___
+|\   ____\|\  \|\   ___  \|\   __  \|\  \|\  \|\   __  \|\  \
+\ \  \___|\ \  \ \  \\ \  \ \  \|\  \ \  \\\  \ \  \|\  \ \  \
+ \ \  \    \ \  \ \  \\ \  \ \   ____\ \   __  \ \   __  \ \  \
+  \ \  \____\ \  \ \  \\ \  \ \  \___|\ \  \ \  \ \  \ \  \ \  \____
+   \ \_______\ \__\ \__\\ \__\ \__\    \ \__\ \__\ \__\ \__\ \_______\
+    \|_______|\|__|\|__| \|__|\|__|     \|__|\|__|\|__|\|__|\|_______|[0m
+[CINPHAL] IOCSR Support: true
+[CINPHAL] PA_LEN: 48
+[CINPHAL] VA_LEN: 48
+[CINPHAL] Frequency: 100000000 Hz
+[CINPHAL] start address: 0x9000000080000000
+
+[boot] fdt @ 0x100000: mem_end_pa=0x270000000, cpus=8
+[1;95;5m
+ ____         ___  ____
+|  _ \ _   _ / _ \/ ___|
+| |_) | | | | | | \___ \
+|  _ <| |_| | |_| |___) |
+|_| \_\\__, |\___/|____/
+       |___/
+[0m
+[FIELD_PROBE] begin name=guest-category-run.sh bytes=95555 shell=/bin/bash
+RYOS_PLUGIN_WINDOW_BEGIN
+[RYOS-OBS BEGIN] id=p1:arceos-fresh-hello-qemu mode=multi cpus=8 jobs=8
+[RYOS-CASE BEGIN] arceos-fresh-build-and-qemu
+[ARCEOS-FRESH BUILD BEGIN] arch=loongarch64 package=arceos-helloworld cache=dependencies-only
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3m 17s
+     Running `target/debug/tg-xtask arceos build -p arceos-helloworld --arch loongarch64`
+[2026-08-11T14:17:44Z INFO  axbuild::context] Workspace root: /work/tgoskits
+Using build config: /work/tgoskits/tmp/axbuild/config/arceos-helloworld/build-loongarch64-unknown-none-softfloat.toml
+[2026-08-11T14:17:50Z INFO  axbuild::build::config_file] Found build config at /work/tgoskits/tmp/axbuild/config/arceos-helloworld/build-loongarch64-unknown-none-softfloat.toml
+Using build config: /work/tgoskits/tmp/axbuild/config/arceos-helloworld/build-loongarch64-unknown-none-softfloat.toml
+[2026-08-11T14:17:53Z INFO  axbuild::build::config_file] Found build config at /work/tgoskits/tmp/axbuild/config/arceos-helloworld/build-loongarch64-unknown-none-softfloat.toml
+[axbuild] cargo build package=arceos-helloworld target=scripts/targets/std/pie/loongarch64-unknown-linux-musl.json config=/work/tgoskits/tmp/axbuild/config/arceos-helloworld/build-loongarch64-unknown-none-softfloat.toml ...
+sh -c /work/tgoskits/tmp/axbuild/std/prebuild/prebuild-loongarch64-unknown-linux-musl-bd8e59296c60d6af.sh
+AR_loongarch64_unknown_linux_musl=loongarch64-linux-musl-ar
+AX_LOG=info
+AX_TARGET=loongarch64-unknown-none-softfloat
+CARGO_UNSTABLE_JSON_TARGET_SPEC=true
+CC_loongarch64_unknown_linux_musl=loongarch64-linux-musl-cc
+CFLAGS_loongarch64_unknown_linux_musl=-mabi=lp64s -msoft-float -fno-stack-protector
+CXXFLAGS_loongarch64_unknown_linux_musl=-mabi=lp64s -msoft-float -fno-stack-protector
+SMP=1
+cargo build --config /work/tgoskits/tmp/axbuild/std/config-loongarch64-unknown-linux-musl-dynamic.toml -p arceos-helloworld --target scripts/targets/std/pie/loongarch64-unknown-linux-musl.json -Z unstable-options --target-dir /work/tgoskits/target --features arceos,ax-std/irq,ax-std/paging,ax-std/smp,ax-std/std-compat -Z json-target-spec --release --message-format json-render-diagnostics
+   Compiling ax-errno v0.6.1 (/work/tgoskits/components/axerrno)
+   Compiling ax-percpu v0.4.14 (/work/tgoskits/components/percpu/percpu)
+   Compiling ax-alloc v0.8.12 (/work/tgoskits/os/arceos/modules/axalloc)
+   Compiling ax-driver v0.12.0 (/work/tgoskits/drivers/ax-driver)
+   Compiling somehal v0.8.0 (/work/tgoskits/platforms/somehal)
+   Compiling ax-plat v0.12.0 (/work/tgoskits/platforms/ax-plat)
+   Compiling scope-local v0.4.2 (/work/tgoskits/components/scope-local)
+   Compiling ax-page-table-multiarch v0.8.13 (/work/tgoskits/memory/page_table_multiarch)
+   Compiling ax-memory-set v0.6.12 (/work/tgoskits/memory/memory_set)
+   Compiling ax-io v0.6.1 (/work/tgoskits/components/axio)
+   Compiling ax-cpu v0.8.3 (/work/tgoskits/components/axcpu)
+   Compiling axklib v0.7.5 (/work/tgoskits/components/axklib)
+   Compiling axplat-dyn v0.7.12 (/work/tgoskits/platforms/axplat-dyn)
+   Compiling ax-hal v0.5.28 (/work/tgoskits/os/arceos/modules/axhal)
+   Compiling ax-task v0.6.4 (/work/tgoskits/os/arceos/modules/axtask)
+   Compiling ax-mm v0.5.28 (/work/tgoskits/os/arceos/modules/axmm)
+   Compiling ax-sync v0.5.28 (/work/tgoskits/os/arceos/modules/axsync)
+   Compiling ax-runtime v0.10.4 (/work/tgoskits/os/arceos/modules/axruntime)
+   Compiling ax-api v0.7.4 (/work/tgoskits/os/arceos/api/arceos_api)
+   Compiling ax-posix-api v0.5.29 (/work/tgoskits/os/arceos/api/arceos_posix_api)
+   Compiling ax-std v0.5.28 (/work/tgoskits/os/arceos/ulib/axstd)
+   Compiling arceos-helloworld v0.1.0 (/work/tgoskits/apps/arceos/helloworld)
+    Finished `release` profile [optimized] target(s) in 6m 41s
+Converting ELF to BIN format...
+  elf: /work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld
+  bin: /work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld.bin
+/root/.rustup/toolchains/nightly-2026-05-28-loongarch64-unknown-linux-gnu/lib/rustlib/loongarch64-unknown-linux-gnu/bin/llvm-objcopy --strip-all -O binary /work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld /work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld.bin
+[axbuild] cargo build package=arceos-helloworld target=scripts/targets/std/pie/loongarch64-unknown-linux-musl.json config=/work/tgoskits/tmp/axbuild/config/arceos-helloworld/build-loongarch64-unknown-none-softfloat.toml ... done (417.76s)
+[axbuild] cargo build elf=/work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld
+[axbuild] cargo build artifact_dir=/work/tgoskits/target/loongarch64-unknown-linux-musl/release
+[ARCEOS-FRESH BUILD PASS] rc=0 elapsed_s=650 elf_sha256=a1c98cc27742e96c0ef699085ec21f77c5f42c80187e7fe171c07fad1a9e6b52 bin_sha256=66873c94a63d67f8f5593dd6d1f4deeb105c7004145489b0f3c11d3781b79a1d
+[ARCEOS-FRESH ARTIFACT SAVED] root=/opt/ryos-tests/results/arceos-fresh elf_sha256=a1c98cc27742e96c0ef699085ec21f77c5f42c80187e7fe171c07fad1a9e6b52 bin_sha256=66873c94a63d67f8f5593dd6d1f4deeb105c7004145489b0f3c11d3781b79a1d
+[ARCEOS-QEMU INPUT] elf=/work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld elf_bytes=1714568 elf_sha256=a1c98cc27742e96c0ef699085ec21f77c5f42c80187e7fe171c07fad1a9e6b52 bin=/work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld.bin bin_bytes=1060896 bin_sha256=66873c94a63d67f8f5593dd6d1f4deeb105c7004145489b0f3c11d3781b79a1d
+[ARCEOS-QEMU COMMAND] arch=loongarch64 launcher=/work/tgoskits/target/debug/tg-xtask package=arceos-helloworld timeout_s=180
+[2026-08-11T14:25:06Z INFO  axbuild::context] Workspace root: /work/tgoskits
+Using build config: /work/tgoskits/tmp/axbuild/config/arceos-helloworld/build-loongarch64-unknown-none-softfloat.toml
+[2026-08-11T14:25:07Z INFO  axbuild::build::config_file] Found build config at /work/tgoskits/tmp/axbuild/config/arceos-helloworld/build-loongarch64-unknown-none-softfloat.toml
+Using build config: /work/tgoskits/tmp/axbuild/config/arceos-helloworld/build-loongarch64-unknown-none-softfloat.toml
+[2026-08-11T14:25:10Z INFO  axbuild::build::config_file] Found build config at /work/tgoskits/tmp/axbuild/config/arceos-helloworld/build-loongarch64-unknown-none-softfloat.toml
+[2026-08-11T14:25:13Z INFO  ostool::run::qemu] Using QEMU config file: /work/tgoskits/os/arceos/configs/qemu/qemu-loongarch64.toml
+generating FAT32 rootfs /work/tgoskits/tmp/axbuild/rootfs/arceos-loongarch64-fat32.img ...
+generating FAT32 rootfs /work/tgoskits/tmp/axbuild/rootfs/arceos-loongarch64-fat32.img ... done
+[axbuild] qemu build+run package=arceos-helloworld target=scripts/targets/std/pie/loongarch64-unknown-linux-musl.json config=/work/tgoskits/tmp/axbuild/config/arceos-helloworld/build-loongarch64-unknown-none-softfloat.toml ...
+sh -c /work/tgoskits/tmp/axbuild/std/prebuild/prebuild-loongarch64-unknown-linux-musl-bd8e59296c60d6af.sh
+AR_loongarch64_unknown_linux_musl=loongarch64-linux-musl-ar
+AX_LOG=info
+AX_TARGET=loongarch64-unknown-none-softfloat
+CARGO_UNSTABLE_JSON_TARGET_SPEC=true
+CC_loongarch64_unknown_linux_musl=loongarch64-linux-musl-cc
+CFLAGS_loongarch64_unknown_linux_musl=-mabi=lp64s -msoft-float -fno-stack-protector
+CXXFLAGS_loongarch64_unknown_linux_musl=-mabi=lp64s -msoft-float -fno-stack-protector
+SMP=1
+cargo build --config /work/tgoskits/tmp/axbuild/std/config-loongarch64-unknown-linux-musl-dynamic.toml -p arceos-helloworld --target scripts/targets/std/pie/loongarch64-unknown-linux-musl.json -Z unstable-options --target-dir /work/tgoskits/target --features arceos,ax-std/irq,ax-std/paging,ax-std/smp,ax-std/std-compat -Z json-target-spec --release --message-format json-render-diagnostics
+    Finished `release` profile [optimized] target(s) in 3.34s
+Converting ELF to BIN format...
+  elf: /work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld
+  bin: /work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld.bin
+/root/.rustup/toolchains/nightly-2026-05-28-loongarch64-unknown-linux-gnu/lib/rustlib/loongarch64-unknown-linux-gnu/bin/llvm-objcopy --strip-all -O binary /work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld /work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld.bin
+Preparing OVMF firmware for architecture: LoongArch64
+[2026-08-11T14:25:31Z INFO  ostool::run::ovmf_prebuilt::fetch] probing OVMF mirror https://gitee.com/zr233/ovmf-prebuilt/releases/download/edk2-stable202508-r1/edk2-stable202508-r1-bin.tar.xz
+[2026-08-11T14:25:42Z INFO  ostool::run::ovmf_prebuilt::fetch] probing OVMF mirror https://github.com/rust-osdev/ovmf-prebuilt/releases/download/edk2-stable202508-r1/edk2-stable202508-r1-bin.tar.xz
+[2026-08-11T14:25:46Z INFO  ostool::run::ovmf_prebuilt::fetch] OVMF download source: gitee (https://gitee.com/zr233/ovmf-prebuilt/releases/download/edk2-stable202508-r1/edk2-stable202508-r1-bin.tar.xz)
+[2026-08-11T14:25:46Z INFO  ostool::run::ovmf_prebuilt::fetch] downloading https://gitee.com/zr233/ovmf-prebuilt/releases/download/edk2-stable202508-r1/edk2-stable202508-r1-bin.tar.xz
+[2026-08-11T14:26:20Z INFO  ostool::run::ovmf_prebuilt::fetch] received 8508740 bytes
+[2026-08-11T14:26:21Z INFO  ostool::run::ovmf_prebuilt::fetch] decompressing tarball
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/loongarch64/shell.efi
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/loongarch64/vars.fd
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/loongarch64/code.fd
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/x64/shell.efi
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/x64/vars.fd
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/x64/code.fd
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/ia32/shell.efi
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/ia32/vars.fd
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/ia32/code.fd
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/riscv64/vars.fd
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/riscv64/code.fd
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/riscv64/shell.efi
+[2026-08-11T14:27:28Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/aarch64/vars.fd
+[2026-08-11T14:27:29Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/aarch64/code.fd
+[2026-08-11T14:27:29Z INFO  ostool::run::ovmf_prebuilt::fetch] unpacking to /tmp/ostool/ovmf/aarch64/shell.efi
+qemu-system-loongarch64 -machine virt -cpu la464 -m 2G -smp 1 -nographic -device virtio-blk-pci,drive=disk0 -drive id=disk0,if=none,format=raw,file=/work/tgoskits/tmp/axbuild/rootfs/arceos-loongarch64-fat32.img -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -serial mon:stdio -drive if=pflash,format=raw,unit=0,readonly=on,file=/tmp/ostool/ovmf/loongarch64/code.fd -drive if=pflash,format=raw,unit=1,file=/work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld.vars.fd -drive format=raw,file=fat:rw:/work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld.esp
+qemu-system-loongarch64: -device virtio-net-pci,netdev=net0: failed to find romfile "efi-virtio.rom"
+Error: qemu-system-loongarch64: -device virtio-net-pci,netdev=net0: failed to find romfile "efi-virtio.rom"
+
+[ARCEOS-QEMU RESULT] rc=1 hello_count=0
+[RYOS-CASE FAIL] arceos-fresh-build-and-qemu rc=1
+[RYOS-OBS END] id=p1:arceos-fresh-hello-qemu mode=multi rc=1
+RYOS_PLUGIN_WINDOW_END_FAIL
+[CINPHAL] system shutdown, failure: false

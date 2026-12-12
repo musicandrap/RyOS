@@ -1,0 +1,42 @@
+# 构建产物
+target/
+os/target/
+user/target/
+hal/target/
+kernel-rv
+kernel-la
+*.bin
+
+# 构建期展开物(由 tar 解出/脚本生成)
+vendor/
+testcase/
+.cargo/
+os/.cargo/
+hal/.cargo/
+mnt/
+
+# 磁盘镜像与运行日志
+disk*.img
+*.img.gz
+sdcard*.img*
+run-*.log
+/运行记录/
+
+# 杂项
+.DS_Store
+.idea/
+.claude/
+__pycache__/
+*.pyc
+
+# 提交排除:dev-only(net_outbound git-clone 的 beta 流程用,make all 不需要)
+attach/
+beta-pkg/
+# 本地测试 mimic 工具(官方测试脚本在官方 fs;这是我们的自造替身,非内核源码)
+final2026/
+
+# 技术文档生成缓存（最终 DOCX/PDF 位于 docs/build-v3）
+docs/techdoc-v3/__pycache__/
+docs/techdoc-v3/figures/
+docs/techdoc-v3/rendered*/
+docs/techdoc-v3/*contact*.png

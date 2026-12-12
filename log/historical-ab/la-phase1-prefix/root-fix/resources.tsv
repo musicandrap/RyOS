@@ -1,0 +1,6 @@
+epoch	elapsed_s	stage	progress	cpu	memory	memory_pct	panic
+1785276540	4	boot	none	197.19%	845.8MiB / 23.43GiB	3.52%	0
+1785276662	126	phase1	none	32.03%	1.158GiB / 23.43GiB	4.94%	0
+1785276784	248	phase1	0/446	304.30%	2.651GiB / 23.43GiB	11.31%	0
+1785276906	370	phase1	51/446	777.43%	3.608GiB / 23.43GiB	15.40%	0
+1785277029	493	phase1	97/446	724.03%	3.786GiB / 23.43GiB	16.16%	0

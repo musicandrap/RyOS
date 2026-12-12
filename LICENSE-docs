@@ -1,0 +1,30 @@
+文档与答辩材料开源协议 / License for Documentation & Presentation Materials
+============================================================================
+
+本仓库中的【技术文档与答辩材料】采用
+「知识共享 署名-相同方式共享 4.0 国际」(CC BY-SA 4.0) 许可协议授权。
+
+The technical documentation and presentation/defense materials in this
+repository are licensed under the
+Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+
+适用范围 / Scope（包括但不限于 / including but not limited to）:
+  - README.md
+  - docs/内核设计优化实现文档.md
+  - docs/assets/ 下的官方成绩截图与图表
+  - log/ 下的开发记录、实验数据、分析报告与复现说明
+  - 答辩汇报幻灯片与视频 / defense slides and video
+
+协议链接 / License links:
+  - 法律文本 / Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+  - 协议摘要 / Human-readable deed: https://creativecommons.org/licenses/by-sa/4.0/
+  - 中文版 / Chinese: https://creativecommons.org/licenses/by-sa/4.0/deed.zh
+
+署名 / Attribution:
+  RyOS 团队 — 队长 陈久粮;队员 郝欣雨;指导教师 杨琼、柳丹阳。
+  RyOS Team — Lead: Chen Jiuliang; Member: Hao Xinyu; Advisors: Yang Qiong, Liu Danyang.
+
+------------------------------------------------------------------------------
+注:本仓库的【源代码】单独采用 GNU GPL-3.0 授权,详见同目录 LICENSE 文件。
+Note: The SOURCE CODE of this repository is separately licensed under
+GNU GPL-3.0; see the LICENSE file in this directory.

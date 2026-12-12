@@ -1,0 +1,100 @@
+[package]
+name = "os"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+lazy_static.workspace = true
+buddy_system_allocator.workspace = true
+bitflags.workspace = true
+log.workspace = true
+spin.workspace = true
+virtio-drivers.workspace = true
+async-task.workspace = true
+paste.workspace = true
+async-trait.workspace = true
+hashbrown.workspace = true
+strum.workspace = true
+rand.workspace = true
+plic.workspace = true
+downcast-rs.workspace = true
+bitmap-allocator.workspace = true
+fdt.workspace = true
+xmas-elf.workspace = true
+	bitfield-struct.workspace = true
+dyn-clone.workspace = true
+salsa20.workspace = true
+aes.workspace = true
+polyval.workspace = true
+universal-hash.workspace = true
+sha2.workspace = true
+sha1.workspace = true
+hmac.workspace = true
+byteorder.workspace = true
+
+# use other cargos in this project
+range-map = { path = "../utils/range-map" }
+segment-tree = { path = "../utils/segment-tree" }
+hal = { path = "../hal" }
+
+
+[features]
+# [SMP] 多核支持。os 的 smp 转发给 hal/smp → 编译进 hal 的异步控制台（async_console）。
+# 关闭时（默认）单核路径完全不受影响、零多核代码侵入。
+smp = ["hal/smp"]
+fat32 = []
+memdiag = []
+net = []
+# [现场调试] 自定义低频探针。默认关闭；只编译 `self_diag!` 调用，
+# 不隐式开启 INFO、飞行记录仪、心跳或其它诊断模块。
+self_diag = []
+# [net_outbound] 真实外网 git clone(virtio-net→自研栈桥接 + 主动 ARP + CSPRNG)。
+#   默认关;每处新代码均配对 #[cfg(not(feature="net_outbound"))] 保持 loopback 行为字节不变。
+net_outbound = ["net"]
+# [netcheck] bring-up 自检:内核内主动 TCP 连公网(隐含 net_outbound)。默认关,仅调试用。
+netcheck = ["net_outbound"]
+autotest = []
+# [现场赛] 有界根文件系统扫描，扫描后直接关机。
+scan = []
+# [现场赛] 将宿主机上的 Shell 探针在编译期嵌入内核，并以 `sh -c` 在客户机执行。
+# 官方根盘无需包含该脚本，也不会因载荷注入而被修改。
+field_probe = []
+# 现场脚本的定向逐事件输出，与 field_probe 的脚本执行能力分离；默认关闭。
+field_trace = ["field_probe"]
+# [现场赛/通用镜像] 从标准 Linux 根盘中选择可用 busybox，启动交互 shell。
+# 默认关闭；只由本地 Docker 控制面显式传 INTERACTIVE=1 启用，不进入 make all/AUTOTEST。
+interactive = []
+# 生产优化内部编译标记：由 mk/kernel.mk 对 SMP=1..N 统一启用，不作为用户侧开关。
+# 单在线核时窃取集合为空，必须安全退化。
+work_steal = []
+# ── 以下为多核相关的可选诊断/证明 feature，默认全关、零开销，不影响单核构建 ──
+# [排障] framediag：帧泄漏诊断（地址空间生灭计数 + 全局/每核空闲帧快照）。
+#   隐含 smp：需要读取 per-CPU 帧缓存；默认关闭、零开销。
+framediag = ["smp"]
+# [6.3] lockdep：运行期锁依赖图 + 死锁环检测。仅 debug/排障用，默认关闭、零开销。
+lockdep = []
+# [6.2] diag：开启 per-core 飞行记录仪（record/dump 实体）。默认关闭时 record/dump 编译为空 no-op。
+diag = []
+# [观测] heartbeat：timer-IRQ 心跳——定时器中断里直写 UART 打各核调度进度。默认关、零开销。
+#   隐含 smp：心跳直写 UART 用 hal 异步控制台直写接口（仅 smp 编译），且观测对象是各核进度。
+heartbeat = ["smp"]
+# [性能剖面] perfdiag：低扰动 per-core 计数器，约每 2 秒直写一份聚合增量。
+#   与逐事件 flight recorder 分离：只回答吞吐瓶颈，不记录高频事件明细；默认关、评分零开销。
+perfdiag = ["smp"]
+# [题一专项取证] 仅运行 CAgent，启用 180 秒内核硬看门狗和少量定向探针。
+# 这是提交到官方环境复现 RV 单项失败 / LA 静默卡死的临时诊断形态；
+# 正式评分构建不启用，因而不改变完整题一+题二流程，也没有探针开销。
+cagentdiag = ["smp"]
+# [单核生命周期专项取证] 跟踪 kill -> signal -> group-exit -> zombie 因果链。
+# 不依赖 smp，默认关闭；正式构建不会编译任何探针。
+lifecycle_diag = []
+# [6.1] oops：增强 panic 诊断（飞行记录仪 + backtrace + 富报告）后干净停机。默认关。
+oops = []
+# [测试] verifyperf：VERIFYPERF=1 时开启；内核启动在 tmpfs 建 /tmp/perf_mode 标记。
+verifyperf = []
+# [S1+S2 lazy-TLB] 生产优化内部编译标记：统一默认启用。RV 缓存 satp，LA 缓存并校验
+#   (PGDL, ASID, per-CPU generation)；SMP=1 时远端驻留集合为空。
+lazytlb = ["smp"]
+# [profile.release] 已上移到 workspace 根 Cargo.toml(子包 profile 会被忽略并告警)

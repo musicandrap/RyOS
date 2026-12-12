@@ -1,0 +1,15 @@
+[build]
+target = "loongarch64-unknown-none"
+
+[target.riscv64gc-unknown-none-elf]
+rustflags = [
+    "-Cforce-frame-pointers=yes",
+]
+
+[target.loongarch64-unknown-none]
+rustflags = [
+    "-Cforce-frame-pointers=yes",
+    # rustc 的 loongarch64-unknown-none 默认不生成 LSX/LASX。HAL 仅在
+    # 显式上下文保存汇编中使用这些指令；重复传负 feature 会产生
+    # “不稳定 target feature”告警，但不会改变代码生成，故删除。
+]

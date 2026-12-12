@@ -1,0 +1,174 @@
+
+/workspace/ryos-hwcap-check:     file format elf64-loongarch
+
+
+Disassembly of section .plt:
+
+0000000000000600 <.plt>:
+ 600:	1c00010e 	pcaddu12i   	$t2, 8
+ 604:	0011bdad 	sub.d       	$t1, $t1, $t3
+ 608:	28e801cf 	ld.d        	$t3, $t2, -1536
+ 60c:	02ff51ad 	addi.d      	$t1, $t1, -44
+ 610:	02e801cc 	addi.d      	$t0, $t2, -1536
+ 614:	004505ad 	srli.d      	$t1, $t1, 0x1
+ 618:	28c0218c 	ld.d        	$t0, $t0, 8
+ 61c:	4c0001e0 	jr          	$t3
+
+0000000000000620 <printf@plt>:
+ 620:	1c00010f 	pcaddu12i   	$t3, 8
+ 624:	28e7c1ef 	ld.d        	$t3, $t3, -1552
+ 628:	4c0001ed 	jirl        	$t1, $t3, 0
+ 62c:	03400000 	nop         
+
+0000000000000630 <getauxval@plt>:
+ 630:	1c00010f 	pcaddu12i   	$t3, 8
+ 634:	28e7a1ef 	ld.d        	$t3, $t3, -1560
+ 638:	4c0001ed 	jirl        	$t1, $t3, 0
+ 63c:	03400000 	nop         
+
+0000000000000640 <__cxa_finalize@plt>:
+ 640:	1c00010f 	pcaddu12i   	$t3, 8
+ 644:	28e781ef 	ld.d        	$t3, $t3, -1568
+ 648:	4c0001ed 	jirl        	$t1, $t3, 0
+ 64c:	03400000 	nop         
+
+Disassembly of section .text:
+
+0000000000000650 <main>:
+ 650:	02ff0063 	addi.d      	$sp, $sp, -64
+ 654:	29c08079 	st.d        	$s2, $sp, 32
+ 658:	15135799 	lu12i.w     	$s2, -484676
+ 65c:	02804004 	li.w        	$a0, 16
+ 660:	03b7bf39 	ori         	$s2, $s2, 0xdef
+ 664:	29c0e061 	st.d        	$ra, $sp, 56
+ 668:	29c0c077 	st.d        	$s0, $sp, 48
+ 66c:	29c0a078 	st.d        	$s1, $sp, 40
+ 670:	1668acf9 	lu32i.d     	$s2, 214375
+ 674:	57ffbfff 	bl          	-68	# 630 <getauxval@plt>
+ 678:	00150085 	move        	$a1, $a0
+ 67c:	29c02060 	st.d        	$zero, $sp, 8
+ 680:	29c04060 	st.d        	$zero, $sp, 16
+ 684:	29c06060 	st.d        	$zero, $sp, 24
+ 688:	03004b39 	lu52i.d     	$s2, $s2, 18
+ 68c:	02c02467 	addi.d      	$a3, $sp, 9
+ 690:	29c000f9 	st.d        	$s2, $a3, 0
+ 694:	28c000f7 	ld.d        	$s0, $a3, 0
+ 698:	00c20886 	bstrpick.d  	$a2, $a0, 0x2, 0x2
+ 69c:	1a000024 	pcalau12i   	$a0, 1
+ 6a0:	034010b8 	andi        	$s1, $a1, 0x4
+ 6a4:	001502e7 	move        	$a3, $s0
+ 6a8:	02e16084 	addi.d      	$a0, $a0, -1960
+ 6ac:	57ff77ff 	bl          	-140	# 620 <printf@plt>
+ 6b0:	40002b00 	beqz        	$s1, 40	# 6d8 <main+0x88>
+ 6b4:	0015e6e7 	xor         	$a3, $s0, $s2
+ 6b8:	02800c0c 	li.w        	$t0, 3
+ 6bc:	00131d84 	maskeqz     	$a0, $t0, $a3
+ 6c0:	28c0e061 	ld.d        	$ra, $sp, 56
+ 6c4:	28c0c077 	ld.d        	$s0, $sp, 48
+ 6c8:	28c0a078 	ld.d        	$s1, $sp, 40
+ 6cc:	28c08079 	ld.d        	$s2, $sp, 32
+ 6d0:	02c10063 	addi.d      	$sp, $sp, 64
+ 6d4:	4c000020 	ret         
+ 6d8:	02800804 	li.w        	$a0, 2
+ 6dc:	53ffe7ff 	b           	-28	# 6c0 <main+0x70>
+
+00000000000006e0 <_start>:
+ 6e0:	00150089 	move        	$a5, $a0
+ 6e4:	1a000104 	pcalau12i   	$a0, 8
+ 6e8:	02c1200c 	li.d        	$t0, 72
+ 6ec:	1600000c 	lu32i.d     	$t0, 0
+ 6f0:	0300018c 	lu52i.d     	$t0, $t0, 0
+ 6f4:	380c3084 	ldx.d       	$a0, $a0, $t0
+ 6f8:	28c00065 	ld.d        	$a1, $sp, 0
+ 6fc:	02c02066 	addi.d      	$a2, $sp, 8
+ 700:	00830003 	bstrins.d   	$sp, $zero, 0x3, 0x0
+ 704:	00150007 	move        	$a3, $zero
+ 708:	00150008 	move        	$a4, $zero
+ 70c:	0015006a 	move        	$a6, $sp
+ 710:	1a000101 	pcalau12i   	$ra, 8
+ 714:	02c0e00c 	li.d        	$t0, 56
+ 718:	1600000c 	lu32i.d     	$t0, 0
+ 71c:	0300018c 	lu52i.d     	$t0, $t0, 0
+ 720:	380c3021 	ldx.d       	$ra, $ra, $t0
+ 724:	4c000021 	jirl        	$ra, $ra, 0
+ 728:	1a000101 	pcalau12i   	$ra, 8
+ 72c:	02c1000c 	li.d        	$t0, 64
+ 730:	1600000c 	lu32i.d     	$t0, 0
+ 734:	0300018c 	lu52i.d     	$t0, $t0, 0
+ 738:	380c3021 	ldx.d       	$ra, $ra, $t0
+ 73c:	4c000021 	jirl        	$ra, $ra, 0
+
+0000000000000740 <deregister_tm_clones>:
+ 740:	02ffc063 	addi.d      	$sp, $sp, -16
+ 744:	29c02076 	st.d        	$fp, $sp, 8
+ 748:	1a000104 	pcalau12i   	$a0, 8
+ 74c:	02c04076 	addi.d      	$fp, $sp, 16
+ 750:	1a00010c 	pcalau12i   	$t0, 8
+ 754:	02c0a084 	addi.d      	$a0, $a0, 40
+ 758:	02c0a18c 	addi.d      	$t0, $t0, 40
+ 75c:	58001d84 	beq         	$t0, $a0, 28	# 778 <deregister_tm_clones+0x38>
+ 760:	1a00010c 	pcalau12i   	$t0, 8
+ 764:	28c0c18c 	ld.d        	$t0, $t0, 48
+ 768:	40001180 	beqz        	$t0, 16	# 778 <deregister_tm_clones+0x38>
+ 76c:	28c02076 	ld.d        	$fp, $sp, 8
+ 770:	02c04063 	addi.d      	$sp, $sp, 16
+ 774:	4c000180 	jr          	$t0
+ 778:	28c02076 	ld.d        	$fp, $sp, 8
+ 77c:	02c04063 	addi.d      	$sp, $sp, 16
+ 780:	4c000020 	ret         
+
+0000000000000784 <register_tm_clones>:
+ 784:	1a000104 	pcalau12i   	$a0, 8
+ 788:	1a00010c 	pcalau12i   	$t0, 8
+ 78c:	02c0a084 	addi.d      	$a0, $a0, 40
+ 790:	02c0a185 	addi.d      	$a1, $t0, 40
+ 794:	001190a5 	sub.d       	$a1, $a1, $a0
+ 798:	02ffc063 	addi.d      	$sp, $sp, -16
+ 79c:	00490cac 	srai.d      	$t0, $a1, 0x3
+ 7a0:	0045fca5 	srli.d      	$a1, $a1, 0x3f
+ 7a4:	29c02076 	st.d        	$fp, $sp, 8
+ 7a8:	0010b0a5 	add.d       	$a1, $a1, $t0
+ 7ac:	02c04076 	addi.d      	$fp, $sp, 16
+ 7b0:	004904a5 	srai.d      	$a1, $a1, 0x1
+ 7b4:	40001ca0 	beqz        	$a1, 28	# 7d0 <register_tm_clones+0x4c>
+ 7b8:	1a00010c 	pcalau12i   	$t0, 8
+ 7bc:	28c1418c 	ld.d        	$t0, $t0, 80
+ 7c0:	40001180 	beqz        	$t0, 16	# 7d0 <register_tm_clones+0x4c>
+ 7c4:	28c02076 	ld.d        	$fp, $sp, 8
+ 7c8:	02c04063 	addi.d      	$sp, $sp, 16
+ 7cc:	4c000180 	jr          	$t0
+ 7d0:	28c02076 	ld.d        	$fp, $sp, 8
+ 7d4:	02c04063 	addi.d      	$sp, $sp, 16
+ 7d8:	4c000020 	ret         
+
+00000000000007dc <__do_global_dtors_aux>:
+ 7dc:	02ff8063 	addi.d      	$sp, $sp, -32
+ 7e0:	29c04076 	st.d        	$fp, $sp, 16
+ 7e4:	29c02077 	st.d        	$s0, $sp, 8
+ 7e8:	29c06061 	st.d        	$ra, $sp, 24
+ 7ec:	02c08076 	addi.d      	$fp, $sp, 32
+ 7f0:	1a000117 	pcalau12i   	$s0, 8
+ 7f4:	2a01a2ec 	ld.bu       	$t0, $s0, 104
+ 7f8:	44002980 	bnez        	$t0, 40	# 820 <__do_global_dtors_aux+0x44>
+ 7fc:	1a00010c 	pcalau12i   	$t0, 8
+ 800:	28c1618c 	ld.d        	$t0, $t0, 88
+ 804:	40001180 	beqz        	$t0, 16	# 814 <__do_global_dtors_aux+0x38>
+ 808:	1a00010c 	pcalau12i   	$t0, 8
+ 80c:	28c18184 	ld.d        	$a0, $t0, 96
+ 810:	57fe33ff 	bl          	-464	# 640 <__cxa_finalize@plt>
+ 814:	57ff2fff 	bl          	-212	# 740 <deregister_tm_clones>
+ 818:	0280040c 	li.w        	$t0, 1
+ 81c:	2901a2ec 	st.b        	$t0, $s0, 104
+ 820:	28c06061 	ld.d        	$ra, $sp, 24
+ 824:	28c04076 	ld.d        	$fp, $sp, 16
+ 828:	28c02077 	ld.d        	$s0, $sp, 8
+ 82c:	02c08063 	addi.d      	$sp, $sp, 32
+ 830:	4c000020 	ret         
+
+0000000000000834 <frame_dummy>:
+ 834:	02ffc063 	addi.d      	$sp, $sp, -16
+ 838:	29c02076 	st.d        	$fp, $sp, 8
+ 83c:	02c04076 	addi.d      	$fp, $sp, 16
+ 840:	28c02076 	ld.d        	$fp, $sp, 8
+ 844:	02c04063 	addi.d      	$sp, $sp, 16
+ 848:	53ff3fff 	b           	-196	# 784 <register_tm_clones>

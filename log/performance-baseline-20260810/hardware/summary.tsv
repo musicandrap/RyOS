@@ -1,0 +1,3 @@
+board	arch	physical_cores	phase2_elapsed_s	comparison_baseline	baseline_elapsed_s	elapsed_reduction_pct	speedup_vs_baseline	data_source	note
+VisionFive_2_星光二代板	riscv64	4	709.16	同仓库4_vCPU_QEMU静默基线	1522.74	53.43	2.15	现场实测记录	真实硬件完成从零编译与运行ArceOS
+广东龙芯_2K1000_星云板	loongarch64	2	7616.18	不作跨平台直接比较	NA	NA	NA	现场实测记录	先跑通再优化_部分优化尚未接入

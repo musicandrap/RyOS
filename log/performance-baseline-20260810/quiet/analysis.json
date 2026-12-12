@@ -1,0 +1,250 @@
+[
+  {
+    "arch": "la",
+    "smp": 1,
+    "validity": "VALID",
+    "validity_reason": "complete",
+    "phase2_elapsed_s": 1954.94,
+    "wall_seconds": 1993,
+    "max_sample_gap_seconds": 7,
+    "all_memory": {
+      "samples": 328,
+      "first_bytes": 870003507,
+      "last_bytes": 4833985692,
+      "min_bytes": 870003507,
+      "max_bytes": 4911295103,
+      "mean_bytes": 3932157967,
+      "median_bytes": 4183298146,
+      "delta_bytes": 3963982185,
+      "peak_iso": "2026-08-10T16:14:33Z"
+    },
+    "phase2_memory": {
+      "samples": 322,
+      "first_bytes": 1773821493,
+      "last_bytes": 4833985692,
+      "min_bytes": 1773821493,
+      "max_bytes": 4911295103,
+      "mean_bytes": 3980544345,
+      "median_bytes": 4188129984,
+      "delta_bytes": 3060164199,
+      "peak_iso": "2026-08-10T16:14:33Z"
+    }
+  },
+  {
+    "arch": "la",
+    "smp": 2,
+    "validity": "VALID",
+    "validity_reason": "complete",
+    "phase2_elapsed_s": 1485.55,
+    "wall_seconds": 1820,
+    "max_sample_gap_seconds": 7,
+    "all_memory": {
+      "samples": 299,
+      "first_bytes": 873883238,
+      "last_bytes": 4962834711,
+      "min_bytes": 873883238,
+      "max_bytes": 5043365347,
+      "mean_bytes": 3662579261,
+      "median_bytes": 4269197492,
+      "delta_bytes": 4088951473,
+      "peak_iso": "2026-08-10T15:02:26Z"
+    },
+    "phase2_memory": {
+      "samples": 246,
+      "first_bytes": 1832877294,
+      "last_bytes": 4962834711,
+      "min_bytes": 1832877294,
+      "max_bytes": 5043365347,
+      "mean_bytes": 4141225799,
+      "median_bytes": 4422205702,
+      "delta_bytes": 3129957417,
+      "peak_iso": "2026-08-10T15:02:26Z"
+    }
+  },
+  {
+    "arch": "la",
+    "smp": 4,
+    "validity": "VALID",
+    "validity_reason": "complete",
+    "phase2_elapsed_s": 1295.41,
+    "wall_seconds": 1646,
+    "max_sample_gap_seconds": 7,
+    "all_memory": {
+      "samples": 270,
+      "first_bytes": 879230976,
+      "last_bytes": 5157181981,
+      "min_bytes": 879230976,
+      "max_bytes": 5157181981,
+      "mean_bytes": 3749878671,
+      "median_bytes": 4381940384,
+      "delta_bytes": 4277951005,
+      "peak_iso": "2026-08-10T14:01:28Z"
+    },
+    "phase2_memory": {
+      "samples": 215,
+      "first_bytes": 1910186705,
+      "last_bytes": 5157181981,
+      "min_bytes": 1910186705,
+      "max_bytes": 5157181981,
+      "mean_bytes": 4321156608,
+      "median_bytes": 4683661836,
+      "delta_bytes": 3246995276,
+      "peak_iso": "2026-08-10T14:01:28Z"
+    }
+  },
+  {
+    "arch": "la",
+    "smp": 8,
+    "validity": "VALID",
+    "validity_reason": "complete",
+    "phase2_elapsed_s": 1164.15,
+    "wall_seconds": 1508,
+    "max_sample_gap_seconds": 7,
+    "all_memory": {
+      "samples": 247,
+      "first_bytes": 885732147,
+      "last_bytes": 5517959234,
+      "min_bytes": 885732147,
+      "max_bytes": 5517959234,
+      "mean_bytes": 3878974680,
+      "median_bytes": 4570918945,
+      "delta_bytes": 4632227087,
+      "peak_iso": "2026-08-10T13:07:41Z"
+    },
+    "phase2_memory": {
+      "samples": 193,
+      "first_bytes": 1935956509,
+      "last_bytes": 5517959234,
+      "min_bytes": 1935956509,
+      "max_bytes": 5517959234,
+      "mean_bytes": 4530639718,
+      "median_bytes": 4868345430,
+      "delta_bytes": 3582002725,
+      "peak_iso": "2026-08-10T13:07:41Z"
+    }
+  },
+  {
+    "arch": "rv",
+    "smp": 1,
+    "validity": "VALID",
+    "validity_reason": "complete",
+    "phase2_elapsed_s": 2321.54,
+    "wall_seconds": 2358,
+    "max_sample_gap_seconds": 7,
+    "all_memory": {
+      "samples": 388,
+      "first_bytes": 815477555,
+      "last_bytes": 4596688749,
+      "min_bytes": 815477555,
+      "max_bytes": 4596688749,
+      "mean_bytes": 3867659009,
+      "median_bytes": 4027605582,
+      "delta_bytes": 3781211194,
+      "peak_iso": "2026-08-10T15:41:57Z"
+    },
+    "phase2_memory": {
+      "samples": 382,
+      "first_bytes": 1823213617,
+      "last_bytes": 4596688749,
+      "min_bytes": 1823213617,
+      "max_bytes": 4596688749,
+      "mean_bytes": 3907787800,
+      "median_bytes": 4027605582,
+      "delta_bytes": 2773475132,
+      "peak_iso": "2026-08-10T15:41:57Z"
+    }
+  },
+  {
+    "arch": "rv",
+    "smp": 2,
+    "validity": "VALID",
+    "validity_reason": "complete",
+    "phase2_elapsed_s": 1798.0,
+    "wall_seconds": 1843,
+    "max_sample_gap_seconds": 7,
+    "all_memory": {
+      "samples": 303,
+      "first_bytes": 821139866,
+      "last_bytes": 4939212390,
+      "min_bytes": 821139866,
+      "max_bytes": 4939212390,
+      "mean_bytes": 4276044188,
+      "median_bytes": 4576287654,
+      "delta_bytes": 4118072524,
+      "peak_iso": "2026-08-10T14:32:18Z"
+    },
+    "phase2_memory": {
+      "samples": 296,
+      "first_bytes": 1898375545,
+      "last_bytes": 4939212390,
+      "min_bytes": 1898375545,
+      "max_bytes": 4939212390,
+      "mean_bytes": 4344595208,
+      "median_bytes": 4596688748,
+      "delta_bytes": 3040836845,
+      "peak_iso": "2026-08-10T14:32:18Z"
+    }
+  },
+  {
+    "arch": "rv",
+    "smp": 4,
+    "validity": "VALID",
+    "validity_reason": "complete",
+    "phase2_elapsed_s": 1522.74,
+    "wall_seconds": 1580,
+    "max_sample_gap_seconds": 7,
+    "all_memory": {
+      "samples": 259,
+      "first_bytes": 828689613,
+      "last_bytes": 4973572129,
+      "min_bytes": 828689613,
+      "max_bytes": 4973572129,
+      "mean_bytes": 4264984500,
+      "median_bytes": 4637490938,
+      "delta_bytes": 4144882516,
+      "peak_iso": "2026-08-10T13:34:07Z"
+    },
+    "phase2_memory": {
+      "samples": 250,
+      "first_bytes": 1902670512,
+      "last_bytes": 4973572129,
+      "min_bytes": 1902670512,
+      "max_bytes": 4973572129,
+      "mean_bytes": 4368308158,
+      "median_bytes": 4675071902,
+      "delta_bytes": 3070901617,
+      "peak_iso": "2026-08-10T13:34:07Z"
+    }
+  },
+  {
+    "arch": "rv",
+    "smp": 8,
+    "validity": "VALID",
+    "validity_reason": "complete",
+    "phase2_elapsed_s": 1391.88,
+    "wall_seconds": 1467,
+    "max_sample_gap_seconds": 7,
+    "all_memory": {
+      "samples": 240,
+      "first_bytes": 839909376,
+      "last_bytes": 5186173010,
+      "min_bytes": 839909376,
+      "max_bytes": 5186173010,
+      "mean_bytes": 4204542174,
+      "median_bytes": 4618163585,
+      "delta_bytes": 4346263634,
+      "peak_iso": "2026-08-10T12:42:39Z"
+    },
+    "phase2_memory": {
+      "samples": 228,
+      "first_bytes": 1929514058,
+      "last_bytes": 5186173010,
+      "min_bytes": 1929514058,
+      "max_bytes": 5186173010,
+      "mean_bytes": 4351145657,
+      "median_bytes": 4624069165,
+      "delta_bytes": 3256658952,
+      "peak_iso": "2026-08-10T12:42:39Z"
+    }
+  }
+]

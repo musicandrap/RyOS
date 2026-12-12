@@ -1,0 +1,815 @@
+[36m
+ ________  ___  ________   ________  ___  ___  ________  ___
+|\   ____\|\  \|\   ___  \|\   __  \|\  \|\  \|\   __  \|\  \
+\ \  \___|\ \  \ \  \\ \  \ \  \|\  \ \  \\\  \ \  \|\  \ \  \
+ \ \  \    \ \  \ \  \\ \  \ \   ____\ \   __  \ \   __  \ \  \
+  \ \  \____\ \  \ \  \\ \  \ \  \___|\ \  \ \  \ \  \ \  \ \  \____
+   \ \_______\ \__\ \__\\ \__\ \__\    \ \__\ \__\ \__\ \__\ \_______\
+    \|_______|\|__|\|__| \|__|\|__|     \|__|\|__|\|__|\|__|\|_______|[0m
+[CINPHAL] IOCSR Support: true
+[CINPHAL] PA_LEN: 48
+[CINPHAL] VA_LEN: 48
+[CINPHAL] Frequency: 100000000 Hz
+[CINPHAL] start address: 0x9000000080000000
+
+[boot] fdt @ 0x100000: mem_end_pa=0x270000000, cpus=8
+[1;95;5m
+ ____         ___  ____
+|  _ \ _   _ / _ \/ ___|
+| |_) | | | | | | \___ \
+|  _ <| |_| | |_| |___) |
+|_| \_\\__, |\___/|____/
+       |___/
+[0m
+[FIELD_PROBE] begin name=guest-category-run.sh bytes=92815 shell=/bin/bash
+RYOS_PLUGIN_WINDOW_BEGIN
+[RYOS-OBS BEGIN] id=la8:final-closure-recovery mode=multi cpus=8 jobs=8
+[RYOS-CASE BEGIN] la8-fio-crc32c-verify
+fio: multiple writers may overwrite blocks that belong to other jobs. This can cause verification failures.
+verify: (g=0): rw=randwrite, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=psync, iodepth=1
+...
+fio-3.42
+Starting 8 processes
+
+verify: (groupid=0, jobs=8): err= 0: pid=19: Tue Aug 11 12:52:57 2026
+  read: IOPS=1803, BW=7213KiB/s (7387kB/s)(256MiB/36341msec)
+    clat (usec): min=41, max=139078, avg=2921.48, stdev=3818.24
+     lat (usec): min=47, max=139416, avg=2971.31, stdev=3833.15
+    clat percentiles (usec):
+     |  1.00th=[   53],  5.00th=[   76], 10.00th=[  143], 20.00th=[  685],
+     | 30.00th=[ 1074], 40.00th=[ 1336], 50.00th=[ 1631], 60.00th=[ 2073],
+     | 70.00th=[ 2835], 80.00th=[ 4490], 90.00th=[ 7570], 95.00th=[10028],
+     | 99.00th=[16057], 99.50th=[19006], 99.90th=[31065], 99.95th=[43779],
+     | 99.99th=[88605]
+  write: IOPS=2352, BW=9409KiB/s (9635kB/s)(256MiB/27861msec)
+    clat (usec): min=46, max=651602, avg=2302.27, stdev=11749.24
+     lat (usec): min=85, max=1009.2k, avg=2553.95, stdev=14797.48
+    clat percentiles (usec):
+     |  1.00th=[    61],  5.00th=[    75], 10.00th=[    87], 20.00th=[   102],
+     | 30.00th=[   123], 40.00th=[   159], 50.00th=[   273], 60.00th=[   586],
+     | 70.00th=[  1549], 80.00th=[  2442], 90.00th=[  4080], 95.00th=[  6259],
+     | 99.00th=[ 33424], 99.50th=[ 59507], 99.90th=[156238], 99.95th=[198181],
+     | 99.99th=[534774]
+   bw (  KiB/s): min=   45, max=45312, per=100.00%, avg=14361.65, stdev=1453.71, samples=226
+   iops        : min=    7, max=11324, avg=3587.01, stdev=363.42, samples=226
+  lat (usec)   : 50=0.26%, 100=12.83%, 250=18.34%, 500=6.68%, 750=3.40%
+  lat (usec)   : 1000=4.22%
+  lat (msec)   : 2=21.30%, 4=16.70%, 10=12.33%, 20=2.97%, 50=0.63%
+  lat (msec)   : 100=0.23%, 250=0.09%, 500=0.01%, 750=0.01%
+  cpu          : usr=22.94%, sys=47.33%, ctx=0, majf=0, minf=0
+  IO depths    : 1=100.0%, 2=0.0%, 4=0.0%, 8=0.0%, 16=0.0%, 32=0.0%, >=64=0.0%
+     submit    : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     issued rwts: total=65536,65536,0,0 short=0,0,0,0 dropped=0,0,0,0
+     latency   : target=0.00ns, window=0.00ns, percentile=100.00%, depth=1
+
+Run status group 0 (all jobs):
+   READ: bw=7213KiB/s (7387kB/s), 7213KiB/s-7213KiB/s (7387kB/s-7387kB/s), io=256MiB (268MB), run=36341-36341msec
+  WRITE: bw=9409KiB/s (9635kB/s), 9409KiB/s-9409KiB/s (9635kB/s-9635kB/s), io=256MiB (268MB), run=27861-27861msec
+[FIO STRICT SUMMARY] rc=0 zero_error_rows=1 jobs=8 bytes_per_job=33554432 verify=crc32c preallocated=serial
+[RYOS-CASE PASS] la8-fio-crc32c-verify
+[RYOS-CASE BEGIN] la8-busybox-official-55-glibc
+#### OS COMP TEST GROUP START busybox-glibc ####
+#### independent command test
+
+testcase busybox echo "#### independent command test" success
+
+testcase busybox ash -c exit success
+
+testcase busybox sh -c exit success
+bbb
+
+testcase busybox basename /aaa/bbb success
+    August 2026
+Su Mo Tu We Th Fr Sa
+                   1
+ 2  3  4  5  6  7  8
+ 9 10 11 12 13 14 15
+16 17 18 19 20 21 22
+23 24 25 26 27 28 29
+30 31
+
+testcase busybox cal success
+[H[J
+testcase busybox clear success
+Tue Aug 11 12:52:59 UTC 2026
+
+testcase busybox date  success
+Filesystem           1K-blocks      Used Available Use% Mounted on
+
+testcase busybox df  success
+/aaa
+
+testcase busybox dirname /aaa/bbb success
+
+testcase busybox dmesg  success
+4	./basic/mnt
+2012	./basic
+17456	./lib
+50240	.
+
+testcase busybox du success
+2
+
+testcase busybox expr 1 + 1 success
+
+testcase busybox false success
+
+testcase busybox true success
+/usr/bin/ls
+
+testcase busybox which ls success
+Linux
+
+testcase busybox uname success
+ 12:53:00 up 2 min,  0 users,  load average: 0.00, 0.00, 0.00
+
+testcase busybox uptime success
+abc
+
+testcase busybox printf "abc\n" success
+PID   USER     TIME  COMMAND
+    1 root      0:00 /bin/bash -c #!/bin/sh  set -u  test_root=/opt/ryos-tests runner=$test_root/scripts/ryos-tests.sh workload=${RYOS_PROBE_ARG:-}  case "$workload" in     calibration|la8:final-closure-batch|la8:final-closure-recovery|la8:nonheavy-batch|la8:failure-repro-batch|la8:payload-regression-batch|la8:p1-recovery-batch|la8:p1-services|la8:cyclic-regression-batch|p0:functional-small|p0:mount-tmpfs|p0:cyclictest|p0:hackbench|p0:iozone|p0:fio|p0:fsx|\     p0:stress-batch|p0:stress-cpu|p0:stress-fork|p0:stress-futex|p0:stress-pipe|p0:stress-vm|\     p0:network|p0:network-regression|p0:cagent-pipeline-probe|p0:cagent-output-diagnostic|p0:core-small-batch|p0:p1-tools-ltp-batch|p0:p1-focused-tools-ltp-batch|p0:p1-debug-regression|p0:p1-ptrace-debug|p0:functional-glibc|p0:functional-musl|p0:functional-both|p0:functional-lua-runtime-glibc|\     p0:cyclic-single-glibc|p0:benchmark-gap-glibc|p0:benchmark-all-glibc|p0:benchmark-all-musl|p0:benchmark-all-both|p0:remaining-suite|p0:rv8-remaining-suite|p0:ext4-final-regression|p0:lmbench-null-probe|p0:lmbench-read-timeout-probe|p0:lmbench-both|p0:unixbench-both|p0:libctest-musl|p0:ltp-core|\     p0:lmbench-shell-env|p0:unixbench-shell-probe|p0:tools|p0:ltp-*|p0:netperf-tcp-crr-debug|p0:legacy-*-glibc|p0:legacy-*-musl|\     p1:all|p1:cagent|p1:tg-xtask-446|p1:tg-xtask-help|p1:tg-xtask-runtime-smoke|p1:arceos-hello-qemu|p1:arceos-fresh-hello-qemu|p1:buildstorm|\     p2:git|p2:network|p2:remaining|p2:fix-regression|p2:oracle-regression|p2:identity-regression|p2:failure-diagnostic|p2:wget-diagnostic|p2:all|p2:git-network-regression|p2:git-external-official|p2:git-hosted-push) ;;     *)         printf '[RYOS-OBS ERROR] unsupported workload=%s\n' "$workload"         exit 2         ;; esac  cpus=$(getconf _NPROCESSORS_ONLN 2>/dev/null || true) case "$cpus" in     ''|0|*[!0-9]*) cpus=$(grep -c '^processor' /proc/cpuinfo 2>/dev/null || true) ;; esac case "$cpus" in ''|0|*[!0-9]*) cpus=1 ;; esac if [ "$cpus" -eq 1 ]; then     mode=single     jobs=1 else     mode=multi     jobs=$
+   31 root      0:00 /bin/bash -c #!/bin/sh  set -u  test_root=/opt/ryos-tests runner=$test_root/scripts/ryos-tests.sh workload=${RYOS_PROBE_ARG:-}  case "$workload" in     calibration|la8:final-closure-batch|la8:final-closure-recovery|la8:nonheavy-batch|la8:failure-repro-batch|la8:payload-regression-batch|la8:p1-recovery-batch|la8:p1-services|la8:cyclic-regression-batch|p0:functional-small|p0:mount-tmpfs|p0:cyclictest|p0:hackbench|p0:iozone|p0:fio|p0:fsx|\     p0:stress-batch|p0:stress-cpu|p0:stress-fork|p0:stress-futex|p0:stress-pipe|p0:stress-vm|\     p0:network|p0:network-regression|p0:cagent-pipeline-probe|p0:cagent-output-diagnostic|p0:core-small-batch|p0:p1-tools-ltp-batch|p0:p1-focused-tools-ltp-batch|p0:p1-debug-regression|p0:p1-ptrace-debug|p0:functional-glibc|p0:functional-musl|p0:functional-both|p0:functional-lua-runtime-glibc|\     p0:cyclic-single-glibc|p0:benchmark-gap-glibc|p0:benchmark-all-glibc|p0:benchmark-all-musl|p0:benchmark-all-both|p0:remaining-suite|p0:rv8-remaining-suite|p0:ext4-final-regression|p0:lmbench-null-probe|p0:lmbench-read-timeout-probe|p0:lmbench-both|p0:unixbench-both|p0:libctest-musl|p0:ltp-core|\     p0:lmbench-shell-env|p0:unixbench-shell-probe|p0:tools|p0:ltp-*|p0:netperf-tcp-crr-debug|p0:legacy-*-glibc|p0:legacy-*-musl|\     p1:all|p1:cagent|p1:tg-xtask-446|p1:tg-xtask-help|p1:tg-xtask-runtime-smoke|p1:arceos-hello-qemu|p1:arceos-fresh-hello-qemu|p1:buildstorm|\     p2:git|p2:network|p2:remaining|p2:fix-regression|p2:oracle-regression|p2:identity-regression|p2:failure-diagnostic|p2:wget-diagnostic|p2:all|p2:git-network-regression|p2:git-external-official|p2:git-hosted-push) ;;     *)         printf '[RYOS-OBS ERROR] unsupported workload=%s\n' "$workload"         exit 2         ;; esac  cpus=$(getconf _NPROCESSORS_ONLN 2>/dev/null || true) case "$cpus" in     ''|0|*[!0-9]*) cpus=$(grep -c '^processor' /proc/cpuinfo 2>/dev/null || true) ;; esac case "$cpus" in ''|0|*[!0-9]*) cpus=1 ;; esac if [ "$cpus" -eq 1 ]; then     mode=single     jobs=1 else     mode=multi     jobs=$
+   53 root      0:00 ./busybox ps
+
+testcase busybox ps success
+/opt/ryos-tests/legacy/glibc
+
+testcase busybox pwd success
+              total        used        free      shared  buff/cache   available
+Mem:        7385268        2028     7116552           0      266688     7383232
+-/+ buffers/cache:         2028     7383240
+Swap:             0           0           0
+
+testcase busybox free success
+Sun Dec 31 00:00:00 1899  0.000000 seconds
+
+testcase busybox hwclock success
+
+testcase busybox kill 10 success
+arithoh
+basic
+basic_testcode.sh
+busy
+busybox
+busybox_cmd.txt
+busybox_testcode.sh
+bw_file_rd
+bw_mem
+bw_mmap_rd
+bw_pipe
+bw_tcp
+bw_unix
+cache
+clock
+context1
+cyclictest
+cyclictest_testcode.sh
+date.lua
+dhry2
+dhry2reg
+disk
+dlopen_dso.so
+double
+enough
+entry-dynamic.exe
+entry-static.exe
+execl
+file_io.lua
+float
+flushdisk
+fstime
+getopt
+gfx-x11
+hackbench
+hanoi
+hello
+index.base
+int
+iozone
+iozone_testcode.sh
+iperf3
+iperf_testcode.sh
+lat_cmd
+lat_connect
+lat_ctx
+lat_dram_page
+lat_fcntl
+lat_fifo
+lat_fs
+lat_http
+lat_mem_rd
+lat_mmap
+lat_ops
+lat_pagefault
+lat_pipe
+lat_pmake
+lat_proc
+lat_rand
+lat_rpc
+lat_select
+lat_sem
+lat_sig
+lat_syscall
+lat_tcp
+lat_udp
+lat_unix
+lat_unix_connect
+lat_usleep
+lib
+libc-bench
+libcbench_testcode.sh
+libctest_testcode.sh
+line
+lmbench
+lmbench_all
+lmbench_testcode.sh
+lmdd
+lmhttp
+long
+loop_o
+looper
+ltp_testcode.sh
+lua
+lua_testcode.sh
+max_min.lua
+memsize
+mhz
+msleep
+multi.sh
+netperf
+netperf_testcode.sh
+netserver
+par_mem
+par_ops
+pipe
+random.lua
+register
+remove.lua
+rhttp
+round_num.lua
+run-dynamic.sh
+run-static.sh
+runtest.exe
+seek
+short
+sin30.lua
+sort.lua
+spawn
+stream
+strings.lua
+syscall
+test.sh
+timing_o
+tlb
+tls_get_new-dtv_dso.so
+tst.sh
+unixbench.logo
+unixbench_testcode.sh
+whetstone-double
+
+testcase busybox ls success
+
+testcase busybox sleep 1 success
+#### file opration test
+
+testcase busybox echo "#### file opration test" success
+
+testcase busybox touch test.txt success
+
+testcase busybox echo "hello world" > test.txt success
+hello world
+
+testcase busybox cat test.txt success
+l
+
+testcase busybox cut -c 3 test.txt success
+0000000 062550 066154 020157 067567 066162 005144
+0000014
+
+testcase busybox od test.txt success
+hello world
+
+testcase busybox head test.txt success
+hello world
+
+testcase busybox tail test.txt  success
+00000000  68 65 6c 6c 6f 20 77 6f  72 6c 64 0a              |hello world.|
+0000000c
+
+testcase busybox hexdump -C test.txt  success
+6f5902ac237024bdd0c176cb93063dc4  test.txt
+
+testcase busybox md5sum test.txt success
+
+testcase busybox echo "ccccccc" >> test.txt success
+
+testcase busybox echo "bbbbbbb" >> test.txt success
+
+testcase busybox echo "aaaaaaa" >> test.txt success
+
+testcase busybox echo "2222222" >> test.txt success
+
+testcase busybox echo "1111111" >> test.txt success
+
+testcase busybox echo "bbbbbbb" >> test.txt success
+1111111
+2222222
+aaaaaaa
+bbbbbbb
+ccccccc
+hello world
+
+testcase busybox sort test.txt | ./busybox uniq success
+  File: test.txt
+  Size: 60        	Blocks: 8          IO Block: 4096   regular file
+Device: 0h/0d	Inode: 89540       Links: 1
+Access: (0644/-rw-r--r--)  Uid: (    0/    root)   Gid: (    0/    root)
+Access: 2026-08-11 12:53:02.074280650 +0000
+Modify: 2026-08-11 12:53:02.058371480 +0000
+Change: 2026-08-11 12:53:02.058371480 +0000
+
+testcase busybox stat test.txt success
+hello world
+ccccccc
+bbbbbbb
+aaaaaaa
+2222222
+1111111
+bbbbbbb
+
+testcase busybox strings test.txt  success
+        7         8        60 test.txt
+
+testcase busybox wc test.txt success
+
+testcase busybox [ -f test.txt ] success
+hello world
+ccccccc
+bbbbbbb
+aaaaaaa
+2222222
+1111111
+bbbbbbb
+
+testcase busybox more test.txt success
+
+testcase busybox rm test.txt success
+
+testcase busybox mkdir test_dir success
+
+testcase busybox mv test_dir test success
+
+testcase busybox rmdir test success
+echo "hello world" > test.txt
+grep hello busybox_cmd.txt
+
+testcase busybox grep hello busybox_cmd.txt success
+
+testcase busybox cp busybox_cmd.txt busybox_cmd.bak success
+
+testcase busybox rm busybox_cmd.bak success
+./busybox_cmd.txt
+
+testcase busybox find -name "busybox_cmd.txt" success
+#### OS COMP TEST GROUP END busybox-glibc ####
+[BUSYBOX STRICT SUMMARY] libc=glibc seen=55 passed=55 failed=0 expected=55
+[RYOS-CASE PASS] la8-busybox-official-55-glibc
+[RYOS-CASE BEGIN] la8-lua-official-9-glibc
+#### OS COMP TEST GROUP START lua-glibc ####
+testcase lua date.lua success
+testcase lua file_io.lua success
+testcase lua max_min.lua success
+testcase lua random.lua success
+testcase lua remove.lua success
+testcase lua round_num.lua success
+testcase lua sin30.lua success
+testcase lua sort.lua success
+testcase lua strings.lua success
+#### OS COMP TEST GROUP END lua-glibc ####
+[RYOS-CASE PASS] la8-lua-official-9-glibc
+[RYOS-CASE BEGIN] la8-busybox-official-55-musl
+#### OS COMP TEST GROUP START busybox-musl ####
+#### independent command test
+
+testcase busybox echo "#### independent command test" success
+
+testcase busybox ash -c exit success
+
+testcase busybox sh -c exit success
+bbb
+
+testcase busybox basename /aaa/bbb success
+    August 2026
+Su Mo Tu We Th Fr Sa
+                   1
+ 2  3  4  5  6  7  8
+ 9 10 11 12 13 14 15
+16 17 18 19 20 21 22
+23 24 25 26 27 28 29
+30 31
+
+testcase busybox cal success
+[H[J
+testcase busybox clear success
+Tue Aug 11 12:53:05 UTC 2026
+
+testcase busybox date  success
+Filesystem           1K-blocks      Used Available Use% Mounted on
+
+testcase busybox df  success
+/aaa
+
+testcase busybox dirname /aaa/bbb success
+
+testcase busybox dmesg  success
+4	./basic/mnt
+2012	./basic
+1084	./lib
+11184	.
+
+testcase busybox du success
+2
+
+testcase busybox expr 1 + 1 success
+
+testcase busybox false success
+
+testcase busybox true success
+/usr/bin/ls
+
+testcase busybox which ls success
+Linux
+
+testcase busybox uname success
+ 12:53:05 up 2 min,  0 users,  load average: 0.00, 0.00, 0.00
+
+testcase busybox uptime success
+abc
+
+testcase busybox printf "abc\n" success
+PID   USER     TIME  COMMAND
+    1 root      0:00 /bin/bash -c #!/bin/sh  set -u  test_root=/opt/ryos-tests runner=$test_root/scripts/ryos-tests.sh workload=${RYOS_PROBE_ARG:-}  case "$workload" in     calibration|la8:final-closure-batch|la8:final-closure-recovery|la8:nonheavy-batch|la8:failure-repro-batch|la8:payload-regression-batch|la8:p1-recovery-batch|la8:p1-services|la8:cyclic-regression-batch|p0:functional-small|p0:mount-tmpfs|p0:cyclictest|p0:hackbench|p0:iozone|p0:fio|p0:fsx|\     p0:stress-batch|p0:stress-cpu|p0:stress-fork|p0:stress-futex|p0:stress-pipe|p0:stress-vm|\     p0:network|p0:network-regression|p0:cagent-pipeline-probe|p0:cagent-output-diagnostic|p0:core-small-batch|p0:p1-tools-ltp-batch|p0:p1-focused-tools-ltp-batch|p0:p1-debug-regression|p0:p1-ptrace-debug|p0:functional-glibc|p0:functional-musl|p0:functional-both|p0:functional-lua-runtime-glibc|\     p0:cyclic-single-glibc|p0:benchmark-gap-glibc|p0:benchmark-all-glibc|p0:benchmark-all-musl|p0:benchmark-all-both|p0:remaining-suite|p0:rv8-remaining-suite|p0:ext4-final-regression|p0:lmbench-null-probe|p0:lmbench-read-timeout-probe|p0:lmbench-both|p0:unixbench-both|p0:libctest-musl|p0:ltp-core|\     p0:lmbench-shell-env|p0:unixbench-shell-probe|p0:tools|p0:ltp-*|p0:netperf-tcp-crr-debug|p0:legacy-*-glibc|p0:legacy-*-musl|\     p1:all|p1:cagent|p1:tg-xtask-446|p1:tg-xtask-help|p1:tg-xtask-runtime-smoke|p1:arceos-hello-qemu|p1:arceos-fresh-hello-qemu|p1:buildstorm|\     p2:git|p2:network|p2:remaining|p2:fix-regression|p2:oracle-regression|p2:identity-regression|p2:failure-diagnostic|p2:wget-diagnostic|p2:all|p2:git-network-regression|p2:git-external-official|p2:git-hosted-push) ;;     *)         printf '[RYOS-OBS ERROR] unsupported workload=%s\n' "$workload"         exit 2         ;; esac  cpus=$(getconf _NPROCESSORS_ONLN 2>/dev/null || true) case "$cpus" in     ''|0|*[!0-9]*) cpus=$(grep -c '^processor' /proc/cpuinfo 2>/dev/null || true) ;; esac case "$cpus" in ''|0|*[!0-9]*) cpus=1 ;; esac if [ "$cpus" -eq 1 ]; then     mode=single     jobs=1 else     mode=multi     jobs=$
+  120 root      0:00 /bin/bash -c #!/bin/sh  set -u  test_root=/opt/ryos-tests runner=$test_root/scripts/ryos-tests.sh workload=${RYOS_PROBE_ARG:-}  case "$workload" in     calibration|la8:final-closure-batch|la8:final-closure-recovery|la8:nonheavy-batch|la8:failure-repro-batch|la8:payload-regression-batch|la8:p1-recovery-batch|la8:p1-services|la8:cyclic-regression-batch|p0:functional-small|p0:mount-tmpfs|p0:cyclictest|p0:hackbench|p0:iozone|p0:fio|p0:fsx|\     p0:stress-batch|p0:stress-cpu|p0:stress-fork|p0:stress-futex|p0:stress-pipe|p0:stress-vm|\     p0:network|p0:network-regression|p0:cagent-pipeline-probe|p0:cagent-output-diagnostic|p0:core-small-batch|p0:p1-tools-ltp-batch|p0:p1-focused-tools-ltp-batch|p0:p1-debug-regression|p0:p1-ptrace-debug|p0:functional-glibc|p0:functional-musl|p0:functional-both|p0:functional-lua-runtime-glibc|\     p0:cyclic-single-glibc|p0:benchmark-gap-glibc|p0:benchmark-all-glibc|p0:benchmark-all-musl|p0:benchmark-all-both|p0:remaining-suite|p0:rv8-remaining-suite|p0:ext4-final-regression|p0:lmbench-null-probe|p0:lmbench-read-timeout-probe|p0:lmbench-both|p0:unixbench-both|p0:libctest-musl|p0:ltp-core|\     p0:lmbench-shell-env|p0:unixbench-shell-probe|p0:tools|p0:ltp-*|p0:netperf-tcp-crr-debug|p0:legacy-*-glibc|p0:legacy-*-musl|\     p1:all|p1:cagent|p1:tg-xtask-446|p1:tg-xtask-help|p1:tg-xtask-runtime-smoke|p1:arceos-hello-qemu|p1:arceos-fresh-hello-qemu|p1:buildstorm|\     p2:git|p2:network|p2:remaining|p2:fix-regression|p2:oracle-regression|p2:identity-regression|p2:failure-diagnostic|p2:wget-diagnostic|p2:all|p2:git-network-regression|p2:git-external-official|p2:git-hosted-push) ;;     *)         printf '[RYOS-OBS ERROR] unsupported workload=%s\n' "$workload"         exit 2         ;; esac  cpus=$(getconf _NPROCESSORS_ONLN 2>/dev/null || true) case "$cpus" in     ''|0|*[!0-9]*) cpus=$(grep -c '^processor' /proc/cpuinfo 2>/dev/null || true) ;; esac case "$cpus" in ''|0|*[!0-9]*) cpus=1 ;; esac if [ "$cpus" -eq 1 ]; then     mode=single     jobs=1 else     mode=multi     jobs=$
+  142 root      0:00 ./busybox ps
+
+testcase busybox ps success
+/opt/ryos-tests/legacy/musl
+
+testcase busybox pwd success
+              total        used        free      shared  buff/cache   available
+Mem:        7385268        1996     7115020           0      268252     7383256
+-/+ buffers/cache:         1996     7383272
+Swap:             0           0           0
+
+testcase busybox free success
+Sun Dec 31 00:00:00 1899  0.000000 seconds
+
+testcase busybox hwclock success
+
+testcase busybox kill 10 success
+arithoh
+basic
+basic_testcode.sh
+busy
+busybox
+busybox_cmd.txt
+busybox_testcode.sh
+bw_file_rd
+bw_mem
+bw_mmap_rd
+bw_pipe
+bw_tcp
+bw_unix
+cache
+clock
+context1
+cyclictest
+cyclictest_testcode.sh
+date.lua
+dhry2
+dhry2reg
+disk
+dlopen_dso.so
+double
+enough
+entry-dynamic.exe
+entry-static.exe
+execl
+file_io.lua
+float
+flushdisk
+fstime
+getopt
+gfx-x11
+hackbench
+hanoi
+hello
+index.base
+int
+iozone
+iozone_testcode.sh
+iperf3
+iperf_testcode.sh
+lat_cmd
+lat_connect
+lat_ctx
+lat_dram_page
+lat_fcntl
+lat_fifo
+lat_fs
+lat_http
+lat_mem_rd
+lat_mmap
+lat_ops
+lat_pagefault
+lat_pipe
+lat_pmake
+lat_proc
+lat_rand
+lat_rpc
+lat_select
+lat_sem
+lat_sig
+lat_syscall
+lat_tcp
+lat_udp
+lat_unix
+lat_unix_connect
+lat_usleep
+lib
+libc-bench
+libcbench_testcode.sh
+libctest_testcode.sh
+libryos-la-sched-compat.so
+line
+lmbench
+lmbench_all
+lmbench_testcode.sh
+lmdd
+lmhttp
+long
+loop_o
+looper
+ltp_testcode.sh
+lua
+lua_testcode.sh
+max_min.lua
+memsize
+mhz
+msleep
+multi.sh
+netperf
+netperf_testcode.sh
+netserver
+par_mem
+par_ops
+pipe
+random.lua
+register
+remove.lua
+rhttp
+round_num.lua
+run-dynamic.sh
+run-static.sh
+runtest.exe
+seek
+short
+sin30.lua
+sort.lua
+spawn
+stream
+strings.lua
+syscall
+test.sh
+timing_o
+tlb
+tls_get_new-dtv_dso.so
+tst.sh
+unixbench.logo
+unixbench_testcode.sh
+whetstone-double
+
+testcase busybox ls success
+
+testcase busybox sleep 1 success
+#### file opration test
+
+testcase busybox echo "#### file opration test" success
+
+testcase busybox touch test.txt success
+
+testcase busybox echo "hello world" > test.txt success
+hello world
+
+testcase busybox cat test.txt success
+l
+
+testcase busybox cut -c 3 test.txt success
+0000000 062550 066154 020157 067567 066162 005144
+0000014
+
+testcase busybox od test.txt success
+hello world
+
+testcase busybox head test.txt success
+hello world
+
+testcase busybox tail test.txt  success
+00000000  68 65 6c 6c 6f 20 77 6f  72 6c 64 0a              |hello world.|
+0000000c
+
+testcase busybox hexdump -C test.txt  success
+6f5902ac237024bdd0c176cb93063dc4  test.txt
+
+testcase busybox md5sum test.txt success
+
+testcase busybox echo "ccccccc" >> test.txt success
+
+testcase busybox echo "bbbbbbb" >> test.txt success
+
+testcase busybox echo "aaaaaaa" >> test.txt success
+
+testcase busybox echo "2222222" >> test.txt success
+
+testcase busybox echo "1111111" >> test.txt success
+
+testcase busybox echo "bbbbbbb" >> test.txt success
+1111111
+2222222
+aaaaaaa
+bbbbbbb
+ccccccc
+hello world
+
+testcase busybox sort test.txt | ./busybox uniq success
+  File: test.txt
+  Size: 60        	Blocks: 8          IO Block: 4096   regular file
+Device: 0h/0d	Inode: 89546       Links: 1
+Access: (0644/-rw-r--r--)  Uid: (    0/    root)   Gid: (    0/    root)
+Access: 2026-08-11 12:53:07.031615020 +0000
+Modify: 2026-08-11 12:53:07.001271730 +0000
+Change: 2026-08-11 12:53:07.001271730 +0000
+
+testcase busybox stat test.txt success
+hello world
+ccccccc
+bbbbbbb
+aaaaaaa
+2222222
+1111111
+bbbbbbb
+
+testcase busybox strings test.txt  success
+        7         8        60 test.txt
+
+testcase busybox wc test.txt success
+
+testcase busybox [ -f test.txt ] success
+hello world
+ccccccc
+bbbbbbb
+aaaaaaa
+2222222
+1111111
+bbbbbbb
+
+testcase busybox more test.txt success
+
+testcase busybox rm test.txt success
+
+testcase busybox mkdir test_dir success
+
+testcase busybox mv test_dir test success
+
+testcase busybox rmdir test success
+echo "hello world" > test.txt
+grep hello busybox_cmd.txt
+
+testcase busybox grep hello busybox_cmd.txt success
+
+testcase busybox cp busybox_cmd.txt busybox_cmd.bak success
+
+testcase busybox rm busybox_cmd.bak success
+./busybox_cmd.txt
+
+testcase busybox find -name "busybox_cmd.txt" success
+#### OS COMP TEST GROUP END busybox-musl ####
+[BUSYBOX STRICT SUMMARY] libc=musl seen=55 passed=55 failed=0 expected=55
+[RYOS-CASE PASS] la8-busybox-official-55-musl
+[RYOS-CASE BEGIN] la8-lua-official-9-musl
+#### OS COMP TEST GROUP START lua-musl ####
+testcase lua date.lua success
+testcase lua file_io.lua success
+testcase lua max_min.lua success
+testcase lua random.lua success
+testcase lua remove.lua success
+testcase lua round_num.lua success
+testcase lua sin30.lua success
+testcase lua sort.lua success
+testcase lua strings.lua success
+#### OS COMP TEST GROUP END lua-musl ####
+[RYOS-CASE PASS] la8-lua-official-9-musl
+[RYOS-CASE BEGIN] la8-github-hosted-push
+[GITHUB HOSTED PUSH BEGIN] remote=github.com/musicandrap/OPENRE branch=ryos-la8-hosted-push-1786452788-1
+debug1: OpenSSH_10.0p2 Debian-8, OpenSSL 3.5.2 5 Aug 2025
+debug2: resolving "ssh.github.com" port 443
+debug1: Connecting to ssh.github.com [20.205.243.160] port 443.
+setsockopt socket 3 IP_TOS 16: Protocol not available
+debug2: fd 3 setting O_NONBLOCK
+debug1: fd 3 clearing O_NONBLOCK
+debug1: Connection established.
+debug1: identity file /root/.ssh/id_rsa type -1
+debug1: identity file /root/.ssh/id_rsa-cert type -1
+debug1: identity file /root/.ssh/id_ecdsa type -1
+debug1: identity file /root/.ssh/id_ecdsa-cert type -1
+debug1: identity file /root/.ssh/id_ecdsa_sk type -1
+debug1: identity file /root/.ssh/id_ecdsa_sk-cert type -1
+debug1: identity file /root/.ssh/id_ed25519 type -1
+debug1: identity file /root/.ssh/id_ed25519-cert type -1
+debug1: identity file /root/.ssh/id_ed25519_sk type -1
+debug1: identity file /root/.ssh/id_ed25519_sk-cert type -1
+debug1: identity file /root/.ssh/id_xmss type -1
+debug1: identity file /root/.ssh/id_xmss-cert type -1
+debug1: Local version string SSH-2.0-OpenSSH_10.0p2 Debian-8
+debug1: Remote protocol version 2.0, remote software version dad0df6
+debug1: compat_banner: no match: dad0df6
+debug2: fd 3 setting O_NONBLOCK
+debug1: Authenticating to ssh.github.com:443 as 'git'
+debug1: load_hostkeys: fopen /var/tmp/ryos-observe/la8-final-closure-recovery-1/github-hosted-push/home/.ssh/known_hosts: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts2: No such file or directory
+debug1: SSH2_MSG_KEXINIT sent
+debug1: SSH2_MSG_KEXINIT received
+debug2: local client KEXINIT proposal
+debug2: KEX algorithms: mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,ext-info-c,kex-strict-c-v00@openssh.com
+debug2: host key algorithms: ssh-ed25519-cert-v01@openssh.com,ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521-cert-v01@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,rsa-sha2-512-cert-v01@openssh.com,rsa-sha2-256-cert-v01@openssh.com,ssh-ed25519,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ssh-ed25519@openssh.com,sk-ecdsa-sha2-nistp256@openssh.com,rsa-sha2-512,rsa-sha2-256
+debug2: ciphers ctos: chacha20-poly1305@openssh.com,aes128-gcm@openssh.com,aes256-gcm@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr
+debug2: ciphers stoc: chacha20-poly1305@openssh.com,aes128-gcm@openssh.com,aes256-gcm@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr
+debug2: MACs ctos: umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1
+debug2: MACs stoc: umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1
+debug2: compression ctos: none,zlib@openssh.com
+debug2: compression stoc: none,zlib@openssh.com
+debug2: languages ctos:
+debug2: languages stoc:
+debug2: first_kex_follows 0
+debug2: reserved 0
+debug2: peer server KEXINIT proposal
+debug2: KEX algorithms: sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,kex-strict-s-v00@openssh.com
+debug2: host key algorithms: ssh-ed25519,ecdsa-sha2-nistp256,rsa-sha2-512,rsa-sha2-256,ssh-rsa
+debug2: ciphers ctos: chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr
+debug2: ciphers stoc: chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr
+debug2: MACs ctos: hmac-sha2-512-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512,hmac-sha2-256
+debug2: MACs stoc: hmac-sha2-512-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512,hmac-sha2-256
+debug2: compression ctos: none,zlib@openssh.com
+debug2: compression stoc: none,zlib@openssh.com
+debug2: languages ctos:
+debug2: languages stoc:
+debug2: first_kex_follows 0
+debug2: reserved 0
+debug1: kex: algorithm: sntrup761x25519-sha512
+debug1: kex: host key algorithm: ssh-ed25519
+debug1: kex: server->client cipher: chacha20-poly1305@openssh.com MAC: <implicit> compression: none
+debug1: kex: client->server cipher: chacha20-poly1305@openssh.com MAC: <implicit> compression: none
+debug1: expecting SSH2_MSG_KEX_ECDH_REPLY
+debug1: SSH2_MSG_KEX_ECDH_REPLY received
+debug1: Server host key: ssh-ed25519 SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU
+debug1: load_hostkeys: fopen /var/tmp/ryos-observe/la8-final-closure-recovery-1/github-hosted-push/home/.ssh/known_hosts: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts2: No such file or directory
+debug1: checking without port identifier
+debug1: load_hostkeys: fopen /var/tmp/ryos-observe/la8-final-closure-recovery-1/github-hosted-push/home/.ssh/known_hosts: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts: No such file or directory
+debug1: load_hostkeys: fopen /etc/ssh/ssh_known_hosts2: No such file or directory
+Warning: Permanently added '[ssh.github.com]:443' (ED25519) to the list of known hosts.
+debug1: ssh_packet_send2_wrapped: resetting send seqnr 3
+debug2: ssh_set_newkeys: mode 1
+debug1: rekey out after 134217728 blocks
+debug1: SSH2_MSG_NEWKEYS sent
+debug1: expecting SSH2_MSG_NEWKEYS
+debug1: ssh_packet_read_poll2: resetting read seqnr 3
+debug1: SSH2_MSG_NEWKEYS received
+debug2: ssh_set_newkeys: mode 0
+debug1: rekey in after 134217728 blocks
+debug2: KEX algorithms: mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,ext-info-c,kex-strict-c-v00@openssh.com
+debug2: host key algorithms: ssh-ed25519-cert-v01@openssh.com,ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521-cert-v01@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,rsa-sha2-512-cert-v01@openssh.com,rsa-sha2-256-cert-v01@openssh.com,ssh-ed25519,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ssh-ed25519@openssh.com,sk-ecdsa-sha2-nistp256@openssh.com,rsa-sha2-512,rsa-sha2-256
+debug2: ciphers ctos: chacha20-poly1305@openssh.com,aes128-gcm@openssh.com,aes256-gcm@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr
+debug2: ciphers stoc: chacha20-poly1305@openssh.com,aes128-gcm@openssh.com,aes256-gcm@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr
+debug2: MACs ctos: umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1
+debug2: MACs stoc: umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1
+debug2: compression ctos: none,zlib@openssh.com
+debug2: compression stoc: none,zlib@openssh.com
+debug2: languages ctos:
+debug2: languages stoc:
+debug2: first_kex_follows 0
+debug2: reserved 0
+debug1: SSH2_MSG_EXT_INFO received
+debug1: kex_ext_info_client_parse: server-sig-algs=<ssh-ed25519-cert-v01@openssh.com,ecdsa-sha2-nistp521-cert-v01@openssh.com,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp256-cert-v01@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,rsa-sha2-512-cert-v01@openssh.com,rsa-sha2-256-cert-v01@openssh.com,ssh-rsa-cert-v01@openssh.com,sk-ssh-ed25519@openssh.com,sk-ecdsa-sha2-nistp256@openssh.com,ssh-ed25519,ecdsa-sha2-nistp521,ecdsa-sha2-nistp384,ecdsa-sha2-nistp256,rsa-sha2-512,rsa-sha2-256,ssh-rsa>
+debug1: kex_ext_info_check_ver: publickey-hostbound@openssh.com=<0>
+debug2: service_accept: ssh-userauth
+debug1: SSH2_MSG_SERVICE_ACCEPT received
+debug1: Authentications that can continue: publickey
+debug1: Next authentication method: publickey
+[GITHUB HOSTED PUSH FAIL] step=ssh-preflight rc=124
+qemu-system-loongarch64: terminating on signal 2 from pid 1 (tini)

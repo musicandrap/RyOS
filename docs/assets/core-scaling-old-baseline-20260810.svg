@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:"Noto Sans CJK SC","PingFang SC",Arial,sans-serif;fill:#202020}.title{font-size:27px;font-weight:600}.subtitle{font-size:15px;fill:#555}.axis{font-size:14px;fill:#4b4b4b}.value{font-size:13px;font-weight:500}.legend{font-size:15px}.grid{stroke:#d8d8d8;stroke-width:1}.frame{stroke:#222;stroke-width:1.4;fill:none}.rvline{stroke:#202020;stroke-width:2.5;fill:none}.laline{stroke:#777;stroke-width:2.5;stroke-dasharray:9 7;fill:none}.rv{stroke:#202020;stroke-width:2.2;fill:#fff}.la{stroke:#777;stroke-width:2.2;fill:#fff}</style>
+<text class="title" x="640" y="42" text-anchor="middle">RyOS 双架构 Phase2 核数伸缩</text>
+<text class="subtitle" x="640" y="72" text-anchor="middle">8 GiB · 静默生产内核 · 全新官方镜像副本</text>
+<line class="grid" x1="130" y1="500.0" x2="1150" y2="500.0"/>
+<text class="axis" x="118" y="505.0" text-anchor="end">1000</text>
+<line class="grid" x1="130" y1="428.0" x2="1150" y2="428.0"/>
+<text class="axis" x="118" y="433.0" text-anchor="end">1300</text>
+<line class="grid" x1="130" y1="356.0" x2="1150" y2="356.0"/>
+<text class="axis" x="118" y="361.0" text-anchor="end">1600</text>
+<line class="grid" x1="130" y1="284.0" x2="1150" y2="284.0"/>
+<text class="axis" x="118" y="289.0" text-anchor="end">1900</text>
+<line class="grid" x1="130" y1="212.0" x2="1150" y2="212.0"/>
+<text class="axis" x="118" y="217.0" text-anchor="end">2200</text>
+<line class="grid" x1="130" y1="140.0" x2="1150" y2="140.0"/>
+<text class="axis" x="118" y="145.0" text-anchor="end">2500</text>
+<path class="frame" d="M130,140 V500 H1150"/>
+<line class="frame" x1="130.0" y1="500" x2="130.0" y2="506"/>
+<text class="axis" x="130.0" y="528" text-anchor="middle">1</text>
+<line class="frame" x1="275.7" y1="500" x2="275.7" y2="506"/>
+<text class="axis" x="275.7" y="528" text-anchor="middle">2</text>
+<line class="frame" x1="567.1" y1="500" x2="567.1" y2="506"/>
+<text class="axis" x="567.1" y="528" text-anchor="middle">4</text>
+<line class="frame" x1="1150.0" y1="500" x2="1150.0" y2="506"/>
+<text class="axis" x="1150.0" y="528" text-anchor="middle">8</text>
+<text class="axis" x="640.0" y="562" text-anchor="middle">处理器核心数</text>
+<text class="axis" transform="translate(37,320.0) rotate(-90)" text-anchor="middle">运行时间（秒，越低越好）</text>
+<polyline class="rvline" points="130.0,182.8 275.7,308.5 567.1,374.5 1150.0,405.9"/>
+<circle class="rv" cx="130.0" cy="182.8" r="6"/>
+<text class="value" x="160.0" y="169.8" text-anchor="middle">2321.54</text>
+<circle class="rv" cx="275.7" cy="308.5" r="6"/>
+<text class="value" x="275.7" y="295.5" text-anchor="middle">1798.00</text>
+<circle class="rv" cx="567.1" cy="374.5" r="6"/>
+<text class="value" x="567.1" y="361.5" text-anchor="middle">1522.74</text>
+<circle class="rv" cx="1150.0" cy="405.9" r="6"/>
+<text class="value" x="1150.0" y="392.9" text-anchor="middle">1391.88</text>
+<polyline class="laline" points="130.0,270.8 275.7,383.5 567.1,429.1 1150.0,460.6"/>
+<rect class="la" x="124.0" y="264.8" width="12" height="12"/>
+<text class="value" x="160.0" y="292.8" text-anchor="middle">1954.94</text>
+<rect class="la" x="269.7" y="377.5" width="12" height="12"/>
+<text class="value" x="275.7" y="405.5" text-anchor="middle">1485.55</text>
+<rect class="la" x="561.1" y="423.1" width="12" height="12"/>
+<text class="value" x="567.1" y="451.1" text-anchor="middle">1295.41</text>
+<rect class="la" x="1144.0" y="454.6" width="12" height="12"/>
+<text class="value" x="1150.0" y="482.6" text-anchor="middle">1164.15</text>
+<line class="rvline" x1="405" y1="590" x2="455" y2="590"/><circle class="rv" cx="430" cy="590" r="6"/><text class="legend" x="470" y="595">RISC-V64</text>
+<line class="laline" x1="660" y1="590" x2="710" y2="590"/><rect class="la" x="679" y="584" width="12" height="12"/><text class="legend" x="725" y="595">LoongArch64</text>
+</svg>

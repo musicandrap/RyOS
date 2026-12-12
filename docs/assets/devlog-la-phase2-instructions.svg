@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">LoongArch Phase2 候选批次的动态成本变化</title>
+  <desc id="desc">相同暖盘和插件边界下，候选批次降低内核指令、BTree 范围下降、TLB 同步、mailbox、IPI 和 INVTLB。</desc>
+  <rect width="1200" height="700" fill="#fff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans CJK SC',sans-serif">
+    <text x="72" y="70" font-size="34" font-weight="700" fill="#111">LoongArch Phase2：候选批次的动态成本变化</text>
+    <text x="72" y="108" font-size="18" fill="#5b5b5b">基线归一为 100% · 同暖盘、同插件、同阶段边界 · 越短越好</text>
+    <g stroke="#d7d7d7" stroke-width="1">
+      <line x1="336" y1="148" x2="336" y2="620"/>
+      <line x1="540" y1="148" x2="540" y2="620"/>
+      <line x1="744" y1="148" x2="744" y2="620"/>
+      <line x1="948" y1="148" x2="948" y2="620"/>
+    </g>
+    <g font-size="15" fill="#777" text-anchor="middle">
+      <text x="336" y="139">0%</text><text x="540" y="139">25%</text>
+      <text x="744" y="139">50%</text><text x="948" y="139">75%</text>
+      <text x="1132" y="139">100%</text>
+    </g>
+    <g font-size="18" fill="#111">
+      <text x="72" y="201">内核动态指令</text>
+      <text x="72" y="273">BTree range descent</text>
+      <text x="72" y="345">TLB sync</text>
+      <text x="72" y="417">mailbox drain</text>
+      <text x="72" y="489">IPI</text>
+      <text x="72" y="561">全内核 INVTLB</text>
+    </g>
+    <g>
+      <rect x="336" y="169" width="666.3" height="42" fill="#111"/>
+      <text x="982" y="196" text-anchor="end" font-size="17" font-weight="700" fill="#fff">81.66%</text>
+      <text x="1017" y="196" font-size="17" font-weight="700">-18.34%</text>
+      <rect x="336" y="241" width="147.3" height="42" fill="#111"/><text x="498" y="268" font-size="17" font-weight="700">18.06% · -81.94%</text>
+      <rect x="336" y="313" width="263.4" height="42" fill="#111"/><text x="614" y="340" font-size="17" font-weight="700">32.28% · -67.72%</text>
+      <rect x="336" y="385" width="296.1" height="42" fill="#111"/><text x="647" y="412" font-size="17" font-weight="700">36.28% · -63.72%</text>
+      <rect x="336" y="457" width="216.4" height="42" fill="#111"/><text x="567" y="484" font-size="17" font-weight="700">26.52% · -73.48%</text>
+      <rect x="336" y="529" width="498.3" height="42" fill="#111"/><text x="849" y="556" font-size="17" font-weight="700">61.08% · -38.92%</text>
+    </g>
+    <line x1="1132" y1="148" x2="1132" y2="620" stroke="#111" stroke-width="2"/>
+    <text x="1128" y="660" text-anchor="end" font-size="14" fill="#777">原始机器表：log/la-phase2-candidate/baseline-vs-candidate.md</text>
+  </g>
+</svg>

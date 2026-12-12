@@ -1,0 +1,31 @@
+[package]
+name = "hal"
+version = "0.1.0"
+edition = "2024"
+license = "GPLv3"
+
+[dependencies]
+bitflags.workspace = true
+buddy_system_allocator.workspace = true
+log.workspace = true
+lazy_static.workspace = true
+virtio-drivers.workspace = true
+fdt.workspace = true
+paste.workspace = true
+
+hal-marco = { path = "./hal-marco" }
+
+[features]
+# [异步控制台] smp：SMP 下启用异步控制台（_print 入内存 ring + flusher 异步落 UART）。
+#   由 os 的 smp feature 通过 `smp = ["hal/smp"]` 转发开启。默认关、单核零侵入。
+smp = []
+# vf2：VisionFive2 上板变体（board/riscv64.rs 用 #[cfg(feature="vf2")] 选板级参数）。声明以消除 unexpected_cfgs 警告。
+vf2 = []
+
+[target.'cfg(target_arch = "riscv64")'.dependencies]
+riscv.workspace = true
+sbi-rt.workspace = true
+plic.workspace = true
+
+[target.'cfg(target_arch = "loongarch64")'.dependencies]
+loongArch64 = "0.2.4"

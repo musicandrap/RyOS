@@ -1,0 +1,22 @@
+run_id=rv-phase2-plugin-0ccb8a1-20260728-0649
+mode=plugin
+master=/Users/chen/Desktop/工作空间/测试日志/rv-phase2-current/rv-phase2-warm-valid-20260728-0154/sdcard-rv-DIRECT-PHASE2-CURRENT.img
+master_sha256=c1970d615da7a0d265ef6349ba351627f5eae38c331145aaffa6f89f2d7197be
+kernel_sha256=623a9405a5de29ffb4e7517ccb66936e63939e64f6c983c2366d318b3a400eb5
+elf_sha256=a07ad376387a18b279e880c2e58652613e4b824fead8676469312c5cc32698ba
+diagnostics=off
+plugin=struct2+struct4
+plugin_symbols=tu:0xffffffc080425100 tr:0xffffffc08042517c tk:0xffffffc080425210 memcpy:0xffffffc08041b0ea memset:0xffffffc08041b288 memmove:0xffffffc08042de2e
+cap_seconds=10800
+report_seconds=300
+second_disk=none
+qemu_command=qemu-system-riscv64 -machine virt -kernel /work/kernel-rv -m 16G -nographic -smp 8 -bios default -drive file=/work/sdcard-rv-phase2.img,if=none,format=raw,id=x0 -device virtio-blk-device,drive=x0,bus=virtio-mmio-bus.0 -no-reboot -device virtio-net-device,netdev=net -netdev user,id=net -rtc base=utc
+end_epoch=1785199250
+end_iso=2026-07-28T08:40:50+0800
+wall_seconds=7465
+result=exited
+container_exit_code=0
+cagent_skipped=1
+warm_reuse=1
+host_rebuild_lines=0
+build_result=BUILDSTORM_COMPILE mode=multi ok=true elapsed_s=5749.33 cores=8 bytes=1681000 arch=riscv64

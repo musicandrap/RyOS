@@ -1,0 +1,27 @@
+run_id=la-phase2-plugin-batch1-candidate-20260730-0348
+purpose=LA Phase2 official-entry plugin baseline plus incremental control
+master=/Users/chen/Desktop/工作空间/测试日志/la-phase1-warm/la-phase1-quiet-warm-ca50b4b-20260730-0931/sdcard-la-PHASE1-WARM.img
+master_sha256=989f322fb66910fef208ef8b5394596bff3a63c316b5c9eb45a990f6c7d55def
+source_image_sha256=cc175200c62f1c6a8b5084c02bf1de6d2b40431ce5c0138fddfe4c71714b23fd
+kernel_sha256=41d23b74a045e86a5e6a38c65f1d5217a46919495aa514a85356a09527d7936a
+warm_producer_kernel_sha256=a270e4c85257a32c624112be191373d64330daa51b7d07e2ccb10ba9f52ad5cc
+allow_warm_kernel_mismatch=1
+ab_candidate_id=batch1-vma-faultaround-cow-schedule
+elf_sha256=41d23b74a045e86a5e6a38c65f1d5217a46919495aa514a85356a09527d7936a
+plugin_source_sha256=8714b970c0f8070d6c7233c4364e3030f3671b2e31d53432a859494e179b70c8
+plugin_binary_sha256=74ef74cd87cfc297f6c66d294823e9c1d59ae853bf789e7f5cd06dfe888f1c9c
+analyzer_sha256=00394a627dc6c99927cc14cd24dc18b7004b48c5464c3a56b1cc89d6932cde6a
+command_patcher_sha256=8971966ca8b18796f411450279c99ecc3fcabb47715b3f17255b27d73df08d75
+incremental_patcher_sha256=2dc098471c3a43e4a720aa243a01b32e62d3140be623c11b6d50bfe1468d34fa
+fault_around_disasm_sha256=b183bfc97289324254eaa41b71f8fa9f5ab9c30e4ff43afcbc88fdabd5661d09
+fault_around_static_sha256=a361ef766bd219345e0efdcc62811bb8aa97db80deb2c6bd10074f73de89661d
+docker_image_id=sha256:85dec949df7cef41fd03d30c6ad69f952204540e18d2c62bced9d2e262fef12d
+topology=loongarch64 16G 8-vCPU no-second-disk
+entry=cargo xtask
+fault_around_expect=none
+phase_boundary=guest write(64),fd=1,exact-line-prefix
+pre_phase_cap_seconds=1200
+phase_cap_seconds=15000
+boot_timeout_seconds=300
+report_seconds=300
+qemu_command=qemu-system-loongarch64 -kernel /work/kernel-la -m 16G -nographic -smp 8 -plugin /work/la_phase.so,... -d plugin -drive file=...,if=none,format=raw,id=x0 -device virtio-blk-pci,drive=x0 -no-reboot -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -rtc base=utc

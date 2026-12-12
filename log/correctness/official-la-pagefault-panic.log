@@ -1,0 +1,527 @@
+qemu-system-loongarch64 -kernel kernel-la -m 36G -nographic -smp 12 -drive file=sdcard-la.img,if=none,format=raw,id=x0 -device virtio-blk-pci,drive=x0 -no-reboot -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -rtc base=utc 
+[36m
+ ________  ___  ________   ________  ___  ___  ________  ___          
+|\   ____\|\  \|\   ___  \|\   __  \|\  \|\  \|\   __  \|\  \         
+\ \  \___|\ \  \ \  \\ \  \ \  \|\  \ \  \\\  \ \  \|\  \ \  \        
+ \ \  \    \ \  \ \  \\ \  \ \   ____\ \   __  \ \   __  \ \  \       
+  \ \  \____\ \  \ \  \\ \  \ \  \___|\ \  \ \  \ \  \ \  \ \  \____  
+   \ \_______\ \__\ \__\\ \__\ \__\    \ \__\ \__\ \__\ \__\ \_______\
+    \|_______|\|__|\|__| \|__|\|__|     \|__|\|__|\|__|\|__|\|_______|[0m
+[CINPHAL] IOCSR Support: true
+[CINPHAL] PA_LEN: 48
+[CINPHAL] VA_LEN: 48
+[CINPHAL] Frequency: 100000000 Hz
+[CINPHAL] start address: 0x9000000080000000
+
+[boot] fdt @ 0x100000: mem_end_pa=0x970000000, cpus=12
+[1;95;5m
+ ____         ___  ____
+|  _ \ _   _ / _ \/ ___|
+| |_) | | | | | | \___ \
+|  _ <| |_| | |_| |___) |
+|_| \_\\__, |\___/|____/
+       |___/
+[0m
+[HB n=0] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+0 c6=+0 c7=+0 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=6)
+[INIT] official mode: busybox driving /glibc/{cagent,buildstorm}_testcode.sh
+[31m[ERROR] [DIAG wait4 SLEEP] tid=1 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=2 path=./busybox[0m
+[31m[ERROR] [DIAG exit] tid=2 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=1[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=1 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=65 path=./busybox[0m
+[31m[ERROR] [DIAG exit] tid=65 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=1[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=1 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=3 path=./busybox[0m
+[31m[ERROR] [DIAG exit] tid=3 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=1[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=1 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=129 path=./busybox[0m
+[31m[ERROR] [DIAG exit] tid=4 code=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=129 want=-1 children=1 zombie=1 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=129[0m
+[31m[ERROR] [DIAG exec] tid=129 path=./busybox[0m
+==== DIAG 主流程60s ====
+[31m[ERROR] [DIAG wait4 SLEEP] tid=129 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=5 path=./busybox[0m
+[31m[ERROR] [DIAG exit] tid=5 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=129[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=129 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=257 path=./busybox[0m
+total 13968
+drwxr-xr-x    3 1000     1000          4096 Jul 22  2026 [1;34m.[m
+drwxr-xr-x   21 root     root          4096 Jul 17 02:10 [1;34m..[m
+-rwxr-xr-x    1 1000     1000       4942992 Jul 19  2026 [1;32magent_lite[m
+-rwxr-xr-x    1 root     root          7548 Jul 19  2026 [1;32mbuildstorm_testcode.sh[m
+-rwxr-xr-x    1 1000     1000       3303008 Jul 16 05:44 [1;32mbusybox[m
+-rwxr-xr-x    1 1000     1000          3319 Jul 21  2026 [1;32mcagent_testcode.sh[m
+drwxr-xr-x    2 1000     1000          4096 Jul 16 05:44 [1;34mlib[m
+-rwxr-xr-x    1 1000     1000       5027640 Jul 19  2026 [1;32msimple_llm_server[m
+-rwxr-xr-x    1 1000     1000       1400216 Jul 22  2026 [1;32mss[m
+[31m[ERROR] [DIAG exit] tid=257 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=129[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=129 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=321 path=./busybox[0m
+5370e52a0cc7d325aa222fdeacf3c493  /glibc/cagent_testcode.sh
+d692cd898f46bbfe3561edb368e197f4  /glibc/buildstorm_testcode.sh
+==== DIAG 题一 ====
+[31m[ERROR] [DIAG exit] tid=321 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=129[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=129 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=194 path=./busybox[0m
+[31m[ERROR] [DIAG exit] tid=194 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=129[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=129 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=258 path=/bin/bash[0m
+#### OS COMP TEST GROUP START cagent-glibc ####
+[31m[ERROR] [DIAG exec] tid=6 path=./busybox[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=258 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exit] tid=6 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=258[0m
+[31m[ERROR] [DIAG exec] tid=7 path=./simple_llm_server[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=258 want=-1 children=2 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=8 path=/usr/bin/sleep[0m
+Simple LLM Server listening on http://127.0.0.1:8080
+API endpoint: http://127.0.0.1:8080/v1/chat/completions
+Press Ctrl+C to stop
+
+[31m[ERROR] [net_retry·PROBE] handle=1 Accept retry=3 last_op=EAGAIN poll(r=false,w=false,hup=false) ready_but_eagain(=try_lock争用)=false timeout_streak=2[0m
+[HB n=1600] c0=+568 c1=+4 c2=+6 c3=+3 c4=+3 c5=+5 c6=+6 c7=+3 c8=+6 c9=+9 c10=+2 c11=+9 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=9)
+[31m[ERROR] [net_retry·PROBE·TIMEOUT] handle=1 Accept 连续 5 次 park 超时(budget=100ms) retry=5 poll(r=false,w=false,hup=false) — 疑似唤醒事件在 register 前已被消费[0m
+[31m[ERROR] [DIAG exit] tid=8 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=258[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=258 want=-1 children=11 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=14 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=259 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=385 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=577 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=71 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=513 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=449 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=322 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=195 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=130 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exit] tid=71 code=0[0m
+[31m[ERROR] [DIAG exit] tid=130 code=0[0m
+[31m[ERROR] [DIAG exit] tid=195 code=0[0m
+[31m[ERROR] [DIAG exit] tid=259 code=0[0m
+[31m[ERROR] [DIAG exit] tid=449 code=0[0m
+[31m[ERROR] [DIAG exit] tid=14 code=0[0m
+[31m[ERROR] [DIAG exit] tid=322 code=0[0m
+[31m[ERROR] [DIAG exit] tid=513 code=0[0m
+[31m[ERROR] [DIAG exit] tid=577 code=0[0m
+[31m[ERROR] [DIAG exit] tid=385 code=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=68 want=-1 children=1 zombie=1 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=68[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=11 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=12 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=13 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=66 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=67 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=70 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=69 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=68 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=10 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=9 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=131 path=/usr/bin/timeout[0m
+[31m[ERROR] [DIAG exec] tid=72 path=/usr/bin/timeout[0m
+[31m[ERROR] [DIAG exec] tid=578 path=/usr/bin/timeout[0m
+[31m[ERROR] [DIAG exec] tid=641 path=/usr/bin/timeout[0m
+[31m[ERROR] [DIAG exec] tid=196 path=/usr/bin/timeout[0m
+[31m[ERROR] [DIAG exec] tid=450 path=/usr/bin/timeout[0m
+[31m[ERROR] [DIAG exec] tid=514 path=/usr/bin/timeout[0m
+[31m[ERROR] [DIAG exec] tid=15 path=/usr/bin/timeout[0m
+[31m[ERROR] [DIAG exec] tid=260 path=/usr/bin/timeout[0m
+[31m[ERROR] [DIAG exec] tid=386 path=/usr/bin/timeout[0m
+[31m[ERROR] [DIAG exec] tid=197 path=./agent_lite[0m
+[31m[ERROR] [DIAG exec] tid=323 path=./agent_lite[0m
+[31m[ERROR] [DIAG exec] tid=387 path=./agent_lite[0m
+[31m[ERROR] [DIAG exec] tid=579 path=./agent_lite[0m
+[31m[ERROR] [DIAG exec] tid=515 path=./agent_lite[0m
+[31m[ERROR] [DIAG exec] tid=642 path=./agent_lite[0m
+[31m[ERROR] [DIAG exec] tid=73 path=./agent_lite[0m
+[31m[ERROR] [DIAG exec] tid=132 path=./agent_lite[0m
+[31m[ERROR] [DIAG exec] tid=451 path=./agent_lite[0m
+[31m[ERROR] [DIAG exec] tid=705 path=./agent_lite[0m
+Request: POST /v1/chat/completions HTTP/1.1
+  [Neural Inference]
+    Template 0 (factorial calculation): score=0.000
+    Template 1 (date calculation): score=0.000
+    Template 2 (network connections): score=1.768
+    Template 3 (cpu cores): score=0.000
+    Template 4 (disk usage): score=1.414
+    Template 5 (system uptime): score=0.000
+    Template 6 (username): score=0.000
+    Template 7 (listening ports): score=0.000
+    Template 8 (kernel version): score=3.182
+    => Selected: kernel version (score=3.182)
+Request: POST /v1/chat/completions HTTP/1.1
+Request: POST /v1/chat/completions HTTP/1.1
+  [Neural Inference]
+    Template 0 (factorial calculation): score=0.566
+    Template 1 (date calculation): score=2.687
+    Template 2 (network connections): score=0.000
+    Template 3 (cpu cores): score=0.000
+    Template 4 (disk usage): score=0.000
+    Template 5 (system uptime): score=0.000
+    Template 6 (username): score=0.000
+    Template 7 (listening ports): score=0.000
+    Template 8 (kernel version): score=0.000
+    => Selected: date calculation (score=2.687)
+Request: POST /v1/chat/completions HTTP/1.1
+  [Neural Inference]
+    Template 0 (factorial calculation): score=2.475
+    Template 1 (date calculation): score=0.000
+    Template 2 (network connections): score=0.000
+    Template 3 (cpu cores): score=0.000
+    Template 4 (disk usage): score=0.000
+    Template 5 (system uptime): score=0.000
+    Template 6 (username): score=0.000
+    Template 7 (listening ports): score=0.000
+    Template 8 (kernel version): score=0.000
+    => Selected: factorial calculation (score=2.475)
+Request: POST /v1/chat/completions HTTP/1.1
+Request: POST /v1/chat/completions HTTP/1.1
+  [Neural Inference]
+    Template 0 (factorial calculation): score=0.000
+    Template 1 (date calculation): score=0.000
+    Template 2 (network connections): score=0.000
+    Template 3 (cpu cores): score=3.182
+    Template 4 (disk usage): score=0.000
+    Template 5 (system uptime): score=3.182
+    Template 6 (username): score=0.000
+    Template 7 (listening ports): score=0.000
+    Template 8 (kernel version): score=0.000
+    => Selected: cpu cores (score=3.182)
+Request: POST /v1/chat/completions HTTP/1.1
+Request: POST /v1/chat/completions HTTP/1.1
+  [Neural Inference]
+    Template 0 (factorial calculation): score=0.000
+    Template 1 (date calculation): score=0.000
+    Template 2 (network connections): score=3.464
+    Template 3 (cpu cores): score=0.000
+    Template 4 (disk usage): score=0.000
+    Template 5 (system uptime): score=0.000
+    Template 6 (username): score=0.000
+    Template 7 (listening ports): score=1.155
+    Template 8 (kernel version): score=1.155
+    => Selected: network connections (score=3.464)
+Request: POST /v1/chat/completions HTTP/1.1
+  [Neural Inference]
+    Template 0 (factorial calculation): score=0.000
+    Template 1 (date calculation): score=0.000
+    Template 2 (network connections): score=0.000
+    Template 3 (cpu cores): score=0.000
+    Template 4 (disk usage): score=2.000
+    Template 5 (system uptime): score=0.000
+    Template 6 (username): score=0.000
+    Template 7 (listening ports): score=0.000
+    Template 8 (kernel version): score=2.500
+    => Selected: kernel version (score=2.500)
+Request: POST /v1/chat/completions HTTP/1.1
+[31m[ERROR] [DIAG exit] tid=197 code=65280[0m
+[31m[ERROR] [DIAG exec] tid=644 path=/bin/sh[0m
+[31m[ERROR] [DIAG exec] tid=261 path=/bin/sh[0m
+[31m[ERROR] [DIAG exec] tid=16 path=/bin/sh[0m
+[31m[ERROR] [DIAG exec] tid=452 path=/bin/sh[0m
+[31m[ERROR] [DIAG exec] tid=643 path=/bin/sh[0m
+[31m[ERROR] [DIAG exec] tid=133 path=/bin/sh[0m
+[31m[ERROR] [DIAG exec] tid=388 path=/bin/sh[0m
+[31m[ERROR] [DIAG exec] tid=580 path=/bin/sh[0m
+[31m[ERROR] [DIAG exec] tid=324 path=/bin/sh[0m
+[31m[ERROR] [DIAG exit] tid=260 code=65280[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=12[0m
+[31m[ERROR] [DIAG exec] tid=645 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exit] tid=645 code=0[0m
+testcase cagent cpu fail 508
+[31m[ER[HROR] [DB n=3200IA] c0=+164G c1=+109 c2=+119 c3 =+1exec07 ] tic4=d=17 p+110 c5=+123 c6=+ath=109 c/us7=+119 r/binc8=/rm[0+1m
+08 
+c9=[3+1m[ERROR] [DIAG 91 c10=+127 cwait11=+14 S2LEEP] 9 c1t2=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=3)
+id=12 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=18 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exit] tid=580 code=0[0m
+[31m[ERROR] [DIAG exec] tid=198 path=/usr/bin/find[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=16 want=-1 children=2 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=75 path=/usr/bin/grep[0m
+[31m[ERROR] [DIAG exec] tid=453 path=/usr/bin/uname[0m
+[31m[ERROR] [DIAG exec] tid=74 path=/usr/bin/ss[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=388 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=133 want=-1 children=3 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=134 path=/usr/bin/uname[0m
+[31m[ERROR] [DIAG exec] tid=199 path=/usr/bin/wc[0m
+[31m[ERROR] [DIAG exec] tid=76 path=/usr/bin/wc[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=261 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=643 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+Request: POST /v1/chat/completions HTTP/1.1
+Request: POST /v1/chat/comple[31m[EtRioRns HORTT] [DIAGP/1.1
+ exit] tid=453 code=0[0m
+[31m[ERROR] [DIAG exit] tid=134 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=261[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=643[0m
+[31m[ERROR] [DIAG exit] tid=18 code=0[0m
+[31m[ERROR] [DIAG eRequxit]est:  tid=643 coPOSTd /v1e=0/c[0hmat/
+[31m[ERROR] completion[DIAG exis HTTP/t] 1tid=2.1
+61 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=388[0m
+[31m[ERROR] [DIAG exit] tid=388 code=0[0m
+[31m[ERROR] [DIAG exit] tid=17 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=12[0m
+[31m[ERROR] [DIAG exit] tid=12 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=258[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=258 want=-1 children=10 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exit] tid=324 code=0[0m
+[31m[ERROR] [DIAG exec] tid=706 path=/usr/bin/awk[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=452 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=325 path=/usr/bin/mkdir[0m
+[31m[ERROR] [DIAG exit] tid=451Requ escodt: POSTe= /0v[01/m
+[3c1ham[ERt/ROR]completio [DIAGns HTTP/1.1
+ exit
+] tid=515 code=0[0m
+[31m[ERROR] [DIAG exit] tid=323 code=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=644 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+Request: POST /v1/chat/completions HTTP/1.1
+[31m[ERROR] [DIAG exit] tid=72 code=0[0m
+[31m[ERROR] [DIAG exit] tid=15 code=0[0m
+[31m[ERROR] [DIAG exit] tid=514 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=10[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=9[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=66[0m
+[31m[ERROR] [DIAG exit] tid=73 code=0[0m
+[31m[ERROR] [DIAG exit] tid=196 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=13[0m
+[31m[ERROR] [DIAG exit] tid=705 code=0[0m
+[31m[ERROR] [DIAG exit] tid=131 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=70[0m
+[31m[ERROR] [DIAG exec] tid=135 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=707 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=516 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=200 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exec] tid=389 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exit] tid=135 code=0[0m
+[31m[ERROR] [DIAG exit] tid=707 code=0[0m
+[31m[ERROR] [DIAG exit] tid=389 code=0[0m
+[31m[ERROR] [DIAG exit] tid=200 code=0[0m
+[31m[ERROR] [DIAG exit] tid=516 code=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=13 want=-1 children=1 zombie=1 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=13[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=9 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=10 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=136 path=/usr/bin/grep[0m
+[31m[ERROR] [DIAG exec] tid=326 path=/usr/bin/grep[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=70 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=646 path=/usr/bin/grep[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=66 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=77 path=/usr/bin/grep[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=13 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exit] tid=325 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=644[0m
+[31m[ERROR] [DIAG exec] tid=327 path=/usr/bin/touch[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=644 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=390 path=/usr/bin/grep[0m
+[31m[ERROR] [net_retry·PROBE] handle=1 Accept retry=3 last_op=EAGAIN poll(r=false,w=false,hup=false) ready_but_eagain(=try_lock争用)=false timeout_streak=1[0m
+[31m[ERROR] [net_retry·PROBE·TIMEOUT] handle=1 Accept 连续 5 次 park 超时(budget=100ms) retry=6 poll(r=false,w=false,hup=false) — 疑似唤醒事件在 register 前已被消费[0m
+[HB n=4800] c0=+41 c1=+38 c2=+23 c3=+35 c4=+31 c5=+29 c6=+30 c7=+37 c8=+50 c9=+27 c10=+32 c11=+34 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=11)
+[DIAG watchdog] 5s / 120s
+[HB n=6400] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+0 c6=+1 c7=+0 c8=+0 c9=+1 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=6)
+[HB n=8000] c0=+0 c1=+0 c2=+0 c3=+0 c4=+1 c5=+1 c6=+1 c7=+1 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=0)
+[HB n=9600] c0=+0 c1=+0 c2=+0 c3=+0 c4=+1 c5=+0 c6=+1 c7=+0 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=1)
+[HB n=11200] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+0 c6=+1 c7=+0 c8=+0 c9=+0 c10=+0 c11=+1 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=4)
+[MEM] frames 13/35887 MiB (0%)  free 35873 MiB  cache 4 MiB  heap 6/703 MiB
+[DIAG watchdog] 10s / 120s
+[DIAG census wd] 各核(R=有当前任务,数字=就绪队列长): c0=-0 c1=-0 c2=-0 c3=-0 c4=-0 c5=-0 c6=-0 c7=-0 c8=-0 c9=-0 c10=-0 c11=-0
+[DIAG census wd] 1:SleepI/wait4#40 7:SleepI/accept#197 9:SleepI/wait4#142 10:SleepI/wait4#142 11:SleepI/wait4#78 13:SleepI/wait4#142 16:SleepI/wait4#64 66:SleepI/wait4#143 67:SleepI/wait4#78 68:SleepI/wait4#78 69:SleepI/wait4#78 70:SleepI/wait4#142 74:Run/read#159
+[DIAG census wd] 75:Run/?#59 76:SleepI/read#36 77:Run/sigaction#61 129:SleepI/wait4#53 132:SleepI/read#37 133:SleepI/wait4#72 136:Run/sigaction#61 193:SleepI/?#25 198:Run/openat#79 199:SleepI/read#36 258:SleepI/wait4#349 326:Run/sigaction#61 327:Run/brk#31 386:SleepI/?#65
+[DIAG census wd] 387:SleepI/read#37 390:Run/sigaction#61 450:SleepI/?#65 452:SleepI/wait4#64 578:SleepI/?#65 579:SleepI/read#37 641:SleepI/?#65 642:SleepI/read#37 644:SleepI/wait4#63 646:Run/sigaction#61 706:Run/clock_gettime#43
+[DIAG census wd] 任务总数=38 僵尸=0 (格式 tid:状态/最近syscall#累计次数)
+[DIAG net wd] loopback入队=0 出队=0 accept阻塞=0 connect阻塞=0 socket唤醒=0
+[HB n=12800] c0=+0 c1=+0 c2=+1 c3=+0 c4=+0 c5=+1 c6=+1 c7=+0 c8=+0 c9=+1 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=11)
+[HB n=14400] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+2 c6=+0 c7=+0 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=1)
+[HB n=16000] c0=+0 c1=+0 c2=+0 c3=+1 c4=+0 c5=+0 c6=+0 c7=+0 c8=+0 c9=+1 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=10)
+[HB n=17600] c0=+0 c1=+0 c2=+1 c3=+0 c4=+0 c5=+0 c6=+0 c7=+1 c8=+0 c9=+0 c10=+1 c11=+1 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=10)
+[DIAG watchdog] 15s / 120s
+[HB n=19200] c0=+0 c1=+0 c2=+1 c3=+0 c4=+0 c5=+0 c6=+0 c7=+0 c8=+1 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=10)
+[HB n=20800] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+0 c6=+0 c7=+1 c8=+1 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=7)
+[HB n=22400] c0=+0 c1=+2 c2=+0 c3=+0 c4=+0 c5=+0 c6=+0 c7=+0 c8=+2 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=2)
+[MEM] frames 13/35887 MiB (0%)  free 35873 MiB  cache 4 MiB  heap 6/703 MiB
+[DIAG watchdog] 20s / 120s
+[DIAG census wd] 各核(R=有当前任务,数字=就绪队列长): c0=-0 c1=-0 c2=-0 c3=-0 c4=-0 c5=-0 c6=-0 c7=-0 c8=-0 c9=-0 c10=-0 c11=-0
+[DIAG census wd] 1:SleepI/wait4#40 7:SleepI/accept#197 9:SleepI/wait4#142 10:SleepI/wait4#142 11:SleepI/wait4#78 13:SleepI/wait4#142 16:SleepI/wait4#64 66:SleepI/wait4#143 67:SleepI/wait4#78 68:SleepI/wait4#78 69:SleepI/wait4#78 70:SleepI/wait4#142 74:Run/read#159
+[DIAG census wd] 75:Run/?#59 76:SleepI/read#36 77:Run/sigaction#61 129:SleepI/wait4#53 132:SleepI/read#37 133:SleepI/wait4#72 136:Run/sigaction#61 193:SleepI/?#45 198:Run/openat#79 199:SleepI/read#36 258:SleepI/wait4#349 326:Run/sigaction#61 327:Run/brk#31 386:SleepI/?#65
+[DIAG census wd] 387:SleepI/read#37 390:Run/sigaction#61 450:SleepI/?#65 452:SleepI/wait4#64 578:SleepI/?#65 579:SleepI/read#37 641:SleepI/?#65 642:SleepI/read#37 644:SleepI/wait4#63 646:Run/sigaction#61 706:Run/clock_gettime#43
+[DIAG census wd] 任务总数=38 僵尸=0 (格式 tid:状态/最近syscall#累计次数)
+[DIAG net wd] loopback入队=0 出队=0 accept阻塞=0 connect阻塞=0 socket唤醒=0
+[HB n=24000] c0=+0 c1=+0 c2=+0 c3=+1 c4=+0 c5=+0 c6=+0 c7=+0 c8=+0 c9=+0 c10=+1 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=0)
+[HB n=25600] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+1 c6=+0 c7=+0 c8=+1 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=1)
+[HB n=27200] c0=+0 c1=+0 c2=+2 c3=+0 c4=+0 c5=+1 c6=+0 c7=+0 c8=+0 c9=+0 c10=+1 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=10)
+[HB n=28800] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+1 c6=+1 c7=+0 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=1)
+[DIAG watchdog] 25s / 120s
+[HB n=30400] c0=+0 c1=+0 c2=+1 c3=+0 c4=+0 c5=+1 c6=+0 c7=+0 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=1)
+[HB n=32000] c0=+0 c1=+0 c2=+2 c3=+0 c4=+0 c5=+0 c6=+2 c7=+0 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=1)
+[31m[ERROR] [DIAG wait4 WAKE] tid=133[0m
+[31m[ERROR] [DIAG exit] tid=76 code=15[0m
+[31m[ERROR] [DIAG exit] tid=387 code=15[0m
+[31m[ERROR] [DIAG exit] tid=133 code=15[0m
+testcase cagent network fail 25158
+[31m[ERROR] [DIAG wait4 WAKE] tid=1[0m
+[31m[ERROR] [DIAG exit] tid=641 code=31744[0m
+[31m[ERROR] [signal] tid=133 signo=17 信号帧压栈失败 sp=0x7fffffffe4b0 on_alt=false frames_free=9183605 — force-kill 进程[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=11[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=1 want=-1 children=4 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=454 path=/usr/bin/date[0m
+[31m[ERROR] [DIAG exit] tid=454 code=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=11 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=137 path=/usr/bin/rm[0m
+[31m[ERROR] [DIAG exit] tid=137 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=11[0m
+[31m[ERROR] [DIAG exit] tid=11 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=258[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=258 want=-1 children=9 zombie=0 zombie_but_group_alive=0[0m
+[HB n=33600] c0=+1 c1=+2 c2=+4 c3=+2 c4=+0 c5=+1 c6=+1 c7=+1 c8=+1 c9=+0 c10=+1 c11=+2 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=5)
+[HB n=35200] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+0 c6=+2 c7=+0 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=8)
+[MEM] frames 13/35887 MiB (0%)  free 35873 MiB  cache 4 MiB  heap 5/703 MiB
+[DIAG watchdog] 30s / 120s
+[DIAG census wd] 各核(R=有当前任务,数字=就绪队列长): c0=-0 c1=-0 c2=-0 c3=-0 c4=-0 c5=-0 c6=-0 c7=-0 c8=-0 c9=-0 c10=-0 c11=-0
+[DIAG census wd] 1:SleepI/wait4#43 7:SleepI/accept#197 9:SleepI/wait4#142 10:SleepI/wait4#142 13:SleepI/wait4#142 16:SleepI/wait4#64 66:SleepI/wait4#143 67:SleepI/wait4#78 68:SleepI/wait4#78 69:SleepI/wait4#78 70:SleepI/wait4#142 74:Run/read#159 75:Run/?#59
+[DIAG census wd] 77:Run/sigaction#61 129:SleepI/wait4#53 132:SleepI/read#37 136:Run/sigaction#61 193:SleepI/?#65 198:Run/openat#79 199:SleepI/read#36 258:SleepI/wait4#350 326:Run/sigaction#61 327:Run/brk#31 386:SleepI/?#65 390:Run/sigaction#61 450:SleepI/?#65
+[DIAG census wd] 452:SleepI/wait4#64 578:SleepI/?#65 579:SleepI/read#37 642:SleepI/read#37 644:SleepI/wait4#63 646:Run/sigaction#61 706:Run/clock_gettime#43
+[DIAG census wd] 任务总数=33 僵尸=0 (格式 tid:状态/最近syscall#累计次数)
+[DIAG net wd] loopback入队=0 出队=0 accept阻塞=0 connect阻塞=0 socket唤醒=0
+[HB n=36800] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+0 c6=+2 c7=+0 c8=+0 c9=+0 c10=+0 c11=+2 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=2)
+[HB n=38400] c0=+0 c1=+1 c2=+0 c3=+0 c4=+0 c5=+0 c6=+0 c7=+0 c8=+0 c9=+0 c10=+0 c11=+1 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=9)
+[31m[ERROR] [DIAG exit] tid=132 code=15[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=452[0m
+[31m[ERROR] [DIAG exit] tid=452 code=15[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=1[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=1 want=-1 children=5 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=644[0m
+[31m[ERROR] [DIAG exit] tid=579 code=15[0m
+[31m[ERROR] [DIAG exit] tid=644 code=15[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=1[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=1 want=-1 children=6 zombie=0 zombie_but_group_alive=0[0m
+[HB n=40000] c0=+0 c1=+2 c2=+1 c3=+1 c4=+3 c5=+1 c6=+0 c7=+0 c8=+2 c9=+1 c10=+2 c11=+3 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=0)
+[HB n=41600] c0=+1 c1=+0 c2=+1 c3=+0 c4=+0 c5=+1 c6=+2 c7=+0 c8=+0 c9=+0 c10=+0 c11=+1 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=4)
+[DIAG watchdog] 35s / 120s
+[HB n=43200] c0=+0 c1=+1 c2=+0 c3=+0 c4=+0 c5=+1 c6=+0 c7=+0 c8=+0 c9=+0 c10=+0 c11=+1 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=6)
+[31m[ERROR] [DIAG exit] tid=642 code=15[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=16[0m
+[31m[ERROR] [DIAG exit] tid=16 code=15[0m
+[31m[ERROR] [DIAG exit] tid=199 code=15[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=1[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=1 want=-1 children=8 zombie=1 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=1[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=1 want=-1 children=7 zombie=0 zombie_but_group_alive=0[0m
+[HB n=44800] c0=+1 c1=+3 c2=+1 c3=+0 c4=+0 c5=+2 c6=+2 c7=+1 c8=+1 c9=+0 c10=+1 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=2)
+[HB n=46400] c0=+1 c1=+1 c2=+1 c3=+0 c4=+0 c5=+0 c6=+1 c7=+2 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=8)
+[MEM] frames 13/35887 MiB (0%)  free 35873 MiB  cache 4 MiB  heap 5/703 MiB
+[DIAG watchdog] 40s / 120s
+[DIAG census wd] 各核(R=有当前任务,数字=就绪队列长): c0=-0 c1=-0 c2=-0 c3=-0 c4=R0 c5=-0 c6=-0 c7=-0 c8=-0 c9=-0 c10=-0 c11=-0
+[DIAG census wd] 1:SleepI/wait4#50 7:SleepI/accept#197 9:SleepI/wait4#142 10:SleepI/wait4#142 13:SleepI/wait4#142 66:SleepI/wait4#143 67:SleepI/wait4#78 68:SleepI/wait4#78 69:SleepI/wait4#78 70:SleepI/wait4#142 74:Run/read#159 75:Run/?#59 77:Run/sigaction#61
+[DIAG census wd] 129:SleepI/wait4#53 136:Run/sigaction#61 193:SleepI/?#85 198:Run/openat#79 258:SleepI/wait4#350 326:Run/sigaction#61 327:Run/brk#31 386:SleepI/?#79 390:Run/sigaction#61 450:Run/sigreturn#1305750 578:SleepI/?#79 646:Run/sigaction#61 706:Run/clock_gettime#43
+[DIAG census wd] 任务总数=29 僵尸=3 (格式 tid:状态/最近syscall#累计次数)
+[DIAG net wd] loopback入队=0 出队=0 accept阻塞=0 connect阻塞=0 socket唤醒=0
+[HB n=48000] c0=+1 c1=+0 c2=+0 c3=+0 c4=+2 c5=+0 c6=+0 c7=+1 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=8)
+[HB n=49600] c0=+0 c1=+1 c2=+0 c3=+0 c4=+0 c5=+0 c6=+0 c7=+1 c8=+0 c9=+0 c10=+1 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=11)
+[HB n=51200] c0=+0 c1=+0 c2=+0 c3=+0 c4=+1 c5=+2 c6=+2 c7=+1 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=6)
+[HB n=52800] c0=+0 c1=+0 c2=+2 c3=+0 c4=+0 c5=+1 c6=+0 c7=+0 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=1)
+[DIAG watchdog] 45s / 120s
+[HB n=54400] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+0 c6=+0 c7=+0 c8=+1 c9=+2 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=3)
+[HB n=56000] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+0 c6=+1 c7=+1 c8=+0 c9=+2 c10=+1 c11=+1 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=0)
+[HB n=57600] c0=+0 c1=+0 c2=+0 c3=+0 c4=+0 c5=+1 c6=+0 c7=+0 c8=+1 c9=+0 c10=+1 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=6)
+[HB n=59200] c0=+0 c1=+0 c2=+0 c3=+1 c4=+0 c5=+1 c6=+0 c7=+0 c8=+0 c9=+0 c10=+1 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=4)
+[MEM] frames 13/35887 MiB (0%)  free 35873 MiB  cache 4 MiB  heap 5/703 MiB
+[DIAG watchdog] 50s / 120s
+[DIAG census wd] 各核(R=有当前任务,数字=就绪队列长): c0=-0 c1=-0 c2=-0 c3=-0 c4=-0 c5=-0 c6=-0 c7=-0 c8=-0 c9=-0 c10=-0 c11=R0
+[DIAG census wd] 1:SleepI/wait4#50 7:SleepI/accept#197 9:SleepI/wait4#142 10:SleepI/wait4#142 13:SleepI/wait4#142 66:SleepI/wait4#143 67:SleepI/wait4#78 68:SleepI/wait4#78 69:SleepI/wait4#78 70:SleepI/wait4#142 74:Run/read#159 75:Run/?#59 77:Run/sigaction#61
+[DIAG census wd] 129:SleepI/wait4#53 136:Run/sigaction#61 193:SleepI/?#105 198:Run/openat#79 258:SleepI/wait4#350 326:Run/sigaction#61 327:Run/brk#31 386:SleepI/?#79 390:Run/sigaction#61 450:Run/sigreturn#2902838 578:SleepI/?#79 646:Run/sigaction#61 706:Run/clock_gettime#43
+[DIAG census wd] 任务总数=29 僵尸=3 (格式 tid:状态/最近syscall#累计次数)
+[DIAG net wd] loopback入队=0 出队=0 accept阻塞=0 connect阻塞=0 socket唤醒=0
+[HB n=60800] c0=+0 c1=+2 c2=+1 c3=+0 c4=+0 c5=+0 c6=+1 c7=+1 c8=+0 c9=+0 c10=+0 c11=+1 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=4)
+[HB n=62400] c0=+0 c1=+1 c2=+0 c3=+0 c4=+0 c5=+0 c6=+1 c7=+0 c8=+0 c9=+0 c10=+0 c11=+1 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=4)
+[HB n=64000] c0=+0 c1=+0 c2=+1 c3=+1 c4=+0 c5=+1 c6=+0 c7=+0 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=2)
+[HB n=65600] c0=+1 c1=+0 c2=+1 c3=+1 c4=+0 c5=+1 c6=+1 c7=+0 c8=+1 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=11)
+[DIAG watchdog] 55s / 120s
+[HB n=67200] c0=+2 c1=+0 c2=+1 c3=+0 c4=+0 c5=+0 c6=+1 c7=+0 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=2)
+[HB n=68800] c0=+0 c1=+0 c2=+1 c3=+1 c4=+0 c5=+0 c6=+0 c7=+1 c8=+0 c9=+0 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=10)
+[31m[ERROR] [net_retry·PROBE] handle=1 Accept retry=64 last_op=EAGAIN poll(r=false,w=false,hup=false) ready_but_eagain(=try_lock争用)=false timeout_streak=62[0m
+[HB n=70400] c0=+0 c1=+0 c2=+1 c3=+0 c4=+0 c5=+1 c6=+0 c7=+0 c8=+0 c9=+3 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=11)
+[MEM] frames 13/35887 MiB (0%)  free 35873 MiB  cache 4 MiB  heap 5/703 MiB
+[DIAG watchdog] 60s / 120s
+[DIAG census wd] 各核(R=有当前任务,数字=就绪队列长): c0=-0 c1=R0 c2=-0 c3=-0 c4=-0 c5=-0 c6=-0 c7=-0 c8=-0 c9=-0 c10=-0 c11=-0
+[DIAG census wd] 1:SleepI/wait4#50 7:SleepI/accept#197 9:SleepI/wait4#142 10:SleepI/wait4#142 13:SleepI/wait4#142 66:SleepI/wait4#143 67:SleepI/wait4#78 68:SleepI/wait4#78 69:SleepI/wait4#78 70:SleepI/wait4#142 74:Run/read#159 75:Run/?#59 77:Run/sigaction#61
+[DIAG census wd] 129:SleepI/wait4#53 136:Run/sigaction#61 193:SleepI/?#125 198:Run/openat#79 258:SleepI/wait4#350 326:Run/sigaction#61 327:Run/brk#31 386:SleepI/?#79 390:Run/sigaction#61 450:Run/sigreturn#4638984 578:SleepI/?#79 646:Run/sigaction#61 706:Run/clock_gettime#43
+[DIAG census wd] 任务总数=29 僵尸=3 (格式 tid:状态/最近syscall#累计次数)
+[DIAG net wd] loopback入队=0 出队=0 accept阻塞=0 connect阻塞=0 socket唤醒=0
+[HB n=72000] c0=+0 c1=+1 c2=+0 c3=+1 c4=+0 c5=+0 c6=+0 c7=+0 c8=+0 c9=+2 c10=+0 c11=+0 c12=+0 c13=+0 c14=+0 c15=+0 (hb-cpu=0)
+Killed
+[31m[ERROR] [DIAG wait4 WAKE] tid=129[0m
+[31m[ERROR] [DIAG exit] tid=129 code=9[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=1[0m
+[31m[ERROR] [DIAG exit] tid=193 code=0[0m
+[31m[ERROR] [DIAG exit] tid=198 code=15[0m
+[31m[ERROR] [DIAG exit] tid=327 code=15[0m
+[31m[ERROR] [DIAG exit] tid=706 code=15[0m
+[31m[ERROR] [DIAG exit] tid=75 code=15[0m
+[31m[ERROR] [DIAG exit] tid=74 code=15[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=1 want=-1 children=2 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=138 path=./busybox[0m
+DIAG_MAIN_RC=137
+testcase cagent date success 694
+testcase cagent factorial success 700
+testcase cagent fs-usage success 698
+testcase cagent kernel success 701
+[31m[ERROR] [DIAG exit] tid=326 code=0[0m
+[31m[ERROR] [DIAG exit] tid=77 code=0[0m
+[31m[ERROR] [DIAG exit] tid=390 code=0[0m
+[31m[ERROR] [DIAG exit] tid=136 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=70[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=10[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=13[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=9[0m
+[31m[ERROR] [DIAG exit] tid=138 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=1[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=1 want=-1 children=2 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=517 path=./busybox[0m
+[31m[ERROR] [DIAG exit] tid=19 code=0[0m
+[31m[ERROR] [DIAG exec] tid=517 path=./busybox[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=13 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=70 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=262 path=/usr/bin/rm[0m
+[31m[ERROR] [DIAG exec] tid=581 path=/usr/bin/rm[0m
+[31m[ERROR] [DIAG exec] tid=391 path=/usr/bin/rm[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=10 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+[31m[ERROR] [DIAG exec] tid=647 path=/usr/bin/rm[0m
+[31m[ERROR] [DIAG wait4 SLEEP] tid=9 want=-1 children=1 zombie=0 zombie_but_group_alive=0[0m
+testcase cagent fs-create success 694
+[31m[ERROR] [DIAG wait[314 SLEm[EEP] RROR] tid=66 want=[DIAG exit] tid=646 code-1 c=0[hildren=1 zombi0m
+[3e=1m[ER0 zombie_RORbut_grou] [p_aDIAG wlivait4 WAKE] tie=0d=66[0m
+[0m
+[31m[ERROR] [DIAG exit] tid=262 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=70[0m
+[31m[ERROR] [DIAG exit] tid=647 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=9[0m
+[31m[ERROR] [DIAG exit] tid=391 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=10[0m
+[31m[ERROR] [DIAG exit] tid=581 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=13[0m
+[31m[ERROR] [DIAG exit] tid=70 code=0[0m
+[31m[ERROR] [DIAG exit] tid=9 code=0[0m
+[31m[ERROR] [DIAG wait4 WAKE] tid=258[0m
+[31m[ERROR] [DIAG exit] tid=13 code=0[0m
+[31m[ERROR] [DIAG exit] tid=10 code=0[0m
+[31m[ERROR] [DIAG SEGV] tid=258 badaddr=0x464c457f4 pc=0x624cc access=WRITE[0m
+[31m[ERROR] [DIAG SEGV.regs] tid=258 sp=0x7fffffffe250 ra=0x62a1c a0=0x0 a1=0x2000 a2=0x0 a3=0x0 a4=0x0 a5=0x17f2b0[0m
+[31m[ERROR] [DIAG exec] tid=263 path=/usr/bin/rm[0m
+backtrace:
+0x90000000802e991c
+0x90000000802f0364
+0x90000000802c0cc4
+0x90000000802e6068
+0x900000008005ac94
+0x9000000080095aec
+0x90000000802d51a0
+0x90000000802c6d50
+0x90000000802e93e0
+0x900000007ffffff8
+[31m[ERROR] [kernel] Panicked at os/src/trap/mod.rs:469 [kernel_trap_handler] cannot handle page fault, task 258, addr 0x7ffffffff000, access type: READ, epc: 0x900000008005ad40[0m
+[CINPHAL] system shutdown, failure: true

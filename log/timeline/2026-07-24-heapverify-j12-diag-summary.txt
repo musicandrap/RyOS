@@ -1,0 +1,27 @@
+tag=heapverify-j12 mode=diag stop_at=400
+elapsed_s=2633
+final_progress=Building [=====================>   ] 404/446
+--- 进度时间线（每 25 个 crate）---
+0/446
+25/446
+50/446
+75/446
+100/446
+125/446
+150/446
+175/446
+200/446
+225/446
+250/446
+275/446
+300/446
+325/446
+350/446
+375/446
+400/446
+--- 关键标记 ---
+#### OS COMP TEST GROUP START cagent-glibc ####
+#### OS COMP TEST GROUP END cagent-glibc ####
+#### OS COMP TEST GROUP START buildstorm-glibc ####
+BUILDSTORM_TOOLCHAIN ok
+BUILDSTORM_MINIBUILD ok

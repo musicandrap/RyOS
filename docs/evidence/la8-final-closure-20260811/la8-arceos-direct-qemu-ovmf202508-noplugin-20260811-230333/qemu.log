@@ -1,0 +1,314 @@
+[36m
+ ________  ___  ________   ________  ___  ___  ________  ___
+|\   ____\|\  \|\   ___  \|\   __  \|\  \|\  \|\   __  \|\  \
+\ \  \___|\ \  \ \  \\ \  \ \  \|\  \ \  \\\  \ \  \|\  \ \  \
+ \ \  \    \ \  \ \  \\ \  \ \   ____\ \   __  \ \   __  \ \  \
+  \ \  \____\ \  \ \  \\ \  \ \  \___|\ \  \ \  \ \  \ \  \ \  \____
+   \ \_______\ \__\ \__\\ \__\ \__\    \ \__\ \__\ \__\ \__\ \_______\
+    \|_______|\|__|\|__| \|__|\|__|     \|__|\|__|\|__|\|__|\|_______|[0m
+[CINPHAL] IOCSR Support: true
+[CINPHAL] PA_LEN: 48
+[CINPHAL] VA_LEN: 48
+[CINPHAL] Frequency: 100000000 Hz
+[CINPHAL] start address: 0x9000000080000000
+
+[boot] fdt @ 0x100000: mem_end_pa=0x270000000, cpus=8
+[1;95;5m
+ ____         ___  ____
+|  _ \ _   _ / _ \/ ___|
+| |_) | | | | | | \___ \
+|  _ <| |_| | |_| |___) |
+|_| \_\\__, |\___/|____/
+       |___/
+[0m
+[FIELD_PROBE] begin name=guest-category-run.sh bytes=96919 shell=/bin/bash
+RYOS_PLUGIN_WINDOW_BEGIN
+[RYOS-OBS BEGIN] id=p1:arceos-hello-qemu mode=multi cpus=8 jobs=8
+[RYOS-CASE BEGIN] arceos-hello-qemu
+[ARCEOS-QEMU INPUT] elf=/work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld elf_bytes=1714568 elf_sha256=a1c98cc27742e96c0ef699085ec21f77c5f42c80187e7fe171c07fad1a9e6b52 bin=/work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld.bin bin_bytes=1060896 bin_sha256=66873c94a63d67f8f5593dd6d1f4deeb105c7004145489b0f3c11d3781b79a1d
+[ARCEOS-QEMU DATA] path=/opt/qemu-la64/share/qemu rom=efi-virtio.rom firmware=/opt/ryos-tests/firmware/edk2-stable202508-r1/code.fd vars=/var/tmp/ryos-observe/p1-arceos-hello-qemu-1/arceos-helloworld.vars.fd esp=/work/tgoskits/target/loongarch64-unknown-linux-musl/release/arceos-helloworld.esp rootfs=/work/tgoskits/tmp/axbuild/rootfs/arceos-loongarch64-fat32.img
+[ARCEOS-QEMU COMMAND] arch=loongarch64 launcher=direct-qemu package=arceos-helloworld timeout_s=120
+InitializeExceptions,IrqEnabled = 0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03040002 I0
+PROGRESS CODE: V03040003 I0
+PROGRESS CODE: V03041001 I0
+PROGRESS CODE: V03051005 I0
+PROGRESS CODE: V02010000 I0
+PROGRESS CODE: V02011000 I0
+PROGRESS CODE: V02011001 I0
+PROGRESS CODE: V02010004 I0
+PROGRESS CODE: V02010004 I0
+PROGRESS CODE: V02010004 I0
+PROGRESS CODE: V02010004 I0
+[2J[01;01H[=3h[2J[01;01HPROGRESS CODE: V01040001 I0
+PROGRESS CODE: V02010000 I0
+PROGRESS CODE: V03051007 I0
+PROGRESS CODE: V03051001 I0
+ERROR: C40000002:V03051002 I0 6D33944A-EC75-4855-A54D-809C75241F6C F2719C0
+BdsDxe: failed to load Boot0001 "UEFI Non-Block Boot Device" from PciRoot(0x0)/Pci(0x1,0x0): Not Found
+PROGRESS CODE: V03051001 I0
+PROGRESS CODE: V03058000 I0
+BdsDxe: loading Boot0002 "UEFI Misc Device" from PciRoot(0x0)/Pci(0x3,0x0)
+PROGRESS CODE: V03058001 I0
+BdsDxe: starting Boot0002 "UEFI Misc Device" from PciRoot(0x0)/Pci(0x3,0x0)
+UEFI application started.
+UEFI console ok.
+No FDT found in UEFI config tables.
+Found ACPI 1.0 RSDP at address: 0xdf7f000
+Found ACPI 2.0 RSDP at address: 0xdf7f014
+Using ACPI 2 RSDP at address: 0xdf7f014
+UEFI setup.
+Kernel LMA: 0xc98f000
+Found Full16550
+  Base address: 0x1fe001e0
+  Baud rate: Some(115200)
+  Clock frequency: None
+Early console initialized at vaddr 0x800000001fe001e0
+Early console setup complete.
+Exiting UEFI boot services...
+PROGRESS CODE: V03101019 I0
+Exited boot services, memory map obtained.
+VM Load @0xc98f000
+VM Load Offset: 0x8c98f000
+Memory Map:
+  Free   0x00000000000000 - 0x0000000c98f000 (201.56 MiB)
+  KImg   0x0000000c98f000 - 0x0000000cc00000 (2.44 MiB)
+  Free   0x0000000cc00000 - 0x0000000d410000 (8.06 MiB)
+  Rsv    0x0000000d410000 - 0x0000000d420000 (64 KiB)
+  Free   0x0000000d420000 - 0x0000000d990000 (5.44 MiB)
+  Rsv    0x0000000d990000 - 0x0000000dba0000 (2.06 MiB)
+  Free   0x0000000dba0000 - 0x0000000dc00000 (384 KiB)
+  Rsv    0x0000000dc00000 - 0x0000000dd20000 (1.12 MiB)
+  Free   0x0000000dd20000 - 0x0000000dde0000 (768 KiB)
+  Rsv    0x0000000dde0000 - 0x0000000df70000 (1.56 MiB)
+  Free   0x0000000df70000 - 0x0000000df76000 (24 KiB)
+  Rsv    0x0000000df76000 - 0x0000000e160000 (1.91 MiB)
+  Free   0x0000000e160000 - 0x0000000f1e0000 (16.5 MiB)
+  Rsv    0x0000000f1e0000 - 0x0000000f230000 (320 KiB)
+  Free   0x0000000f230000 - 0x00000010000000 (13.81 MiB)
+  MMIO   0x000000100d0000 - 0x000000100d1000 (4 KiB)
+  MMIO   0x000000100e0000 - 0x000000100e1000 (4 KiB)
+  MMIO   0x0000001d000000 - 0x0000001d0c0000 (768 KiB)
+  Free   0x00000080000000 - 0x000000f0000000 (1.75 GiB)
+Initialize RAM allocator: 0x0..0xc98f000
+Initializing per-CPU data
+Per-CPU data one cpu size: 0x41000 bytes
+Total per-CPU data size for secondary CPUs: 0x41000 bytes (1 CPUs)
+Flushed RAM used range to memory map: 0x0..0x1000, current: 0x1000
+Flushed RAM used range to memory map: 0x1000..0x42000, current: 0x42000
+Per-CPU data allocated at 0x1000 - 0x42000
+Initializing per-CPU RAM for CPU0 - hard id 0x0 @ 0x1000
+CPU0 - hard id 0x0, stack top @0x42000, stack top virt @0x9000000000042000, entry virt @0xffffffff80027000
+Setting EENTRY to 0x900000000ca4f000
+EENTRY set to 0x900000000ca4f000
+Setting TLBRENTRY to 0xca59000
+Page table entry flags: PteConfig { paddr: 0x0000000000000000, valid: true, read: true, writable: true, executable: true, lower: false, dirty: false, global: false, is_dir: false, huge: false, mem_attr: Normal }
+KImage              : [0xffffffff80000000, 0xffffffff80400000) -> [0x000000000c98f000, 0x000000000cd8f000) (4 MiB)
+Mapping: vaddr=0xffffffff80000000, paddr=0xc98f000, size=0x400000
+Boot page table at physical address: 0x42000
+MMU Entry point at physical address: 0xc9b34e0
+MMU Entry virtual address: 0xffffffff800244e0
+Setting up page table...
+Enabling MMU...
+MMU enabled, jumping to 0xffffffff800244e0, sp=0x900000000cb0e000
+Early console initialized at vaddr 0x800000001fe001e0
+Early console setup complete.
+Trap vector at 0x900000000ca4f000
+Memory Map:
+  Rsv    0x00000000000000 - 0x00000000001000 (4 KiB)
+  PerCPU 0x00000000001000 - 0x00000000042000 (260 KiB)
+  Rsv    0x00000000042000 - 0x00000000047000 (20 KiB)
+  Free   0x00000000047000 - 0x0000000c98f000 (201.28 MiB)
+  KImg   0x0000000c98f000 - 0x0000000cc00000 (2.44 MiB)
+  Free   0x0000000cc00000 - 0x0000000d410000 (8.06 MiB)
+  Rsv    0x0000000d410000 - 0x0000000d420000 (64 KiB)
+  Free   0x0000000d420000 - 0x0000000d990000 (5.44 MiB)
+  Rsv    0x0000000d990000 - 0x0000000dba0000 (2.06 MiB)
+  Free   0x0000000dba0000 - 0x0000000dc00000 (384 KiB)
+  Rsv    0x0000000dc00000 - 0x0000000dd20000 (1.12 MiB)
+  Free   0x0000000dd20000 - 0x0000000dde0000 (768 KiB)
+  Rsv    0x0000000dde0000 - 0x0000000df70000 (1.56 MiB)
+  Free   0x0000000df70000 - 0x0000000df76000 (24 KiB)
+  Rsv    0x0000000df76000 - 0x0000000e160000 (1.91 MiB)
+  Free   0x0000000e160000 - 0x0000000f1e0000 (16.5 MiB)
+  Rsv    0x0000000f1e0000 - 0x0000000f230000 (320 KiB)
+  Free   0x0000000f230000 - 0x00000010000000 (13.81 MiB)
+  MMIO   0x000000100d0000 - 0x000000100d1000 (4 KiB)
+  MMIO   0x000000100e0000 - 0x000000100e1000 (4 KiB)
+  MMIO   0x0000001d000000 - 0x0000001d0c0000 (768 KiB)
+  MMIO   0x0000001fe00000 - 0x0000001fe01000 (4 KiB)
+  Free   0x00000080000000 - 0x000000f0000000 (1.75 GiB)
+Jumping to main entry point at 0xffffffff80016b40 with SP 0x9000000000042000
+
+       d8888                            .d88888b.   .d8888b.
+      d88888                           d88P" "Y88b d88P  Y88b
+     d88P888                           888     888 Y88b.
+    d88P 888 888d888  .d8888b  .d88b.  888     888  "Y888b.
+   d88P  888 888P"   d88P"    d8P  Y8b 888     888     "Y88b.
+  d88P   888 888     888      88888888 888     888       "888
+ d8888888888 888     Y88b.    Y8b.     Y88b. .d88P Y88b  d88P
+d88P     888 888      "Y8888P  "Y8888   "Y88888P"   "Y8888P"
+
+arch = loongarch64
+platform = acpi
+target = loongarch64-unknown-none-softfloat
+build_mode =
+log_level = info
+backtrace = false
+smp = 1
+
+[37m[ 48.644667 ax_runtime:211] [32mLogging is enabled.[m
+[m[37m[ 48.671607 ax_runtime:212] [32mPrimary CPU 0 started, arg = 0x0.[m
+[m[37m[ 48.681656 ax_runtime:214] [32mFound physcial memory regions:[m
+[m[37m[ 48.774432 ax_runtime:216] [32m  [PA:0x0, PA:0x1000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.786954 ax_runtime:216] [32m  [PA:0x1000, PA:0x42000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.792644 ax_runtime:216] [32m  [PA:0x42000, PA:0x47000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.797041 ax_runtime:216] [32m  [PA:0x47000, PA:0xc98f000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.800987 ax_runtime:216] [32m  [PA:0xc98f000, PA:0xcc00000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.804881 ax_runtime:216] [32m  [PA:0xcc00000, PA:0xd410000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.808647 ax_runtime:216] [32m  [PA:0xd410000, PA:0xd420000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.812436 ax_runtime:216] [32m  [PA:0xd420000, PA:0xd990000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.816236 ax_runtime:216] [32m  [PA:0xd990000, PA:0xdba0000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.819985 ax_runtime:216] [32m  [PA:0xdba0000, PA:0xdc00000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.823730 ax_runtime:216] [32m  [PA:0xdc00000, PA:0xdd20000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.827461 ax_runtime:216] [32m  [PA:0xdd20000, PA:0xdde0000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.831322 ax_runtime:216] [32m  [PA:0xdde0000, PA:0xdf70000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.835097 ax_runtime:216] [32m  [PA:0xdf70000, PA:0xdf76000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.839357 ax_runtime:216] [32m  [PA:0xdf76000, PA:0xe160000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.844791 ax_runtime:216] [32m  [PA:0xe160000, PA:0xf1e0000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.848962 ax_runtime:216] [32m  [PA:0xf1e0000, PA:0xf230000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.853179 ax_runtime:216] [32m  [PA:0xf230000, PA:0x10000000) reserved (READ | WRITE | EXECUTE | RESERVED)[m
+[m[37m[ 48.857203 ax_runtime:216] [32m  [PA:0x100d0000, PA:0x100d1000) mmio (READ | WRITE | DEVICE | RESERVED)[m
+[m[37m[ 48.861295 ax_runtime:216] [32m  [PA:0x100e0000, PA:0x100e1000) mmio (READ | WRITE | DEVICE | RESERVED)[m
+[m[37m[ 48.865039 ax_runtime:216] [32m  [PA:0x1d000000, PA:0x1d0c0000) mmio (READ | WRITE | DEVICE | RESERVED)[m
+[m[37m[ 48.868720 ax_runtime:216] [32m  [PA:0x1fe00000, PA:0x1fe01000) mmio (READ | WRITE | DEVICE | RESERVED)[m
+[m[37m[ 48.872689 ax_runtime:216] [32m  [PA:0x80000000, PA:0xf0000000) free memory (READ | WRITE | FREE)[m
+[m[37m[ 48.878659 ax_runtime:358] [32mInitialize global memory allocator...[m
+[m[37m[ 48.883233 ax_runtime:359] [32m  use buddy-slab-allocator allocator.[m
+[m[37m[ 48.894005 ax_alloc::buddy_slab:150] [32mInitialize global memory allocator, start_vaddr: 0x9000000080000000, size: 0x70000000[m
+[m[37m[ 48.948427 ax_alloc::buddy_slab:399] [32mglobal allocator initialized[m
+[m[37m[ 48.961774 ax_runtime:251] [32mkernel aspace: [VA:0x9000000000000000, VA:0xffffffffffffffff)[m
+[m[37m[ 48.968733 ax_mm:92] [32mInitialize virtual memory management...[m
+[m[37m[ 51.894708 ax_runtime:263] [32mInitialize platform devices...[m
+[m[37m[ 51.918729 somehal::driver:11] [32mInitializing rdrive with ACPI RSDP at 0xdf7f014[m
+[m[37m[ 52.250156 acpi::aml:106] [32mInitializing AML interpreter v6.1.1[m
+[m[37m[ 54.376642 acpi::aml:289] [32mInitialized 17 devices[m
+[m[37m[ 54.910117 rdrive::probe::acpi:903] [32mACPI initialized: 1 PCI ECAM region(s), 0 IOAPIC(s), 1 PCH-PIC(s)[m
+[m[37m[ 55.149479 ax_runtime:289] [32mInitialize interrupt handlers...[m
+[m[37m[ 55.275514 ax_runtime::devices:2] [32mProbe platform devices...[m
+[m[37m[ 55.394699 ax_runtime:328] [32mInitialize thread local storage...[m
+[m[37m[ 55.407002 ax_runtime:334] [32mPrimary CPU 0 init OK.[m
+[mHello, world!
+[37m[ 55.581833 0 someboot::efi_stub:395] [32mResetting system via UEFI...[m
+[m[ARCEOS-QEMU RESULT] rc=0 hello_count=1
+[RYOS-CASE PASS] arceos-hello-qemu
+[RYOS-OBS END] id=p1:arceos-hello-qemu mode=multi rc=0
+RYOS_PLUGIN_WINDOW_END_OK
+[CINPHAL] system shutdown, failure: false

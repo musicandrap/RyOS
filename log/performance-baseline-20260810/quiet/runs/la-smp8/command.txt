@@ -1,0 +1,1 @@
+qemu-system-loongarch64 -kernel /run/kernel-la-smp8 -m 8G -nographic -smp 8 -drive file=/run/sdcard.img,if=none,format=raw,id=x0 -device virtio-blk-pci,drive=x0 -no-reboot -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -rtc base=utc

@@ -1,0 +1,1 @@
+qemu-system-riscv64 -machine virt -kernel /run/kernel-rv-smp1 -m 12G -nographic -smp 1 -bios default -drive file=/run/sdcard.img,if=none,format=raw,id=x0 -device virtio-blk-device,drive=x0,bus=virtio-mmio-bus.0 -no-reboot -device virtio-net-device,netdev=net -netdev user,id=net -rtc base=utc

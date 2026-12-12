@@ -1,0 +1,1206 @@
+rank	insns	kernel_share_pct	blocks	address	function
+1	4985923839	16.894435	27	0xffffffc08043cc8a	memcpy
+2	1769773817	5.996748	18	0xffffffc08043ce28	memset
+3	1750283873	5.930708	16	0xffffffc0802f7776	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+4	1043419162	3.535549	200	0xffffffc08025f108	<os::task::schedule::UserTaskFut<F> as core::future::future::Future>::poll
+5	889171101	3.012891	84	0xffffffc080399e20	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::fault_around_cached_file
+6	885253367	2.999616	35	0xffffffc0804508ea	compiler_builtins::mem::memmove
+7	699727895	2.370976	124	0xffffffc0803e624c	<os::mm::allocator::heap_allocator::HeapAllocator as core::alloc::global::GlobalAlloc>::dealloc
+8	695349186	2.356139	125	0xffffffc0803e466c	<os::mm::allocator::heap_allocator::HeapAllocator as core::alloc::global::GlobalAlloc>::alloc
+9	572233737	1.938972	31	0xffffffc08043dd8c	buddy_system_allocator::Heap::dealloc
+10	511738955	1.733990	23	0xffffffc08043dbaa	buddy_system_allocator::Heap::alloc
+11	492775049	1.669732	19	0xffffffc080428064	<hal::component::pagetable::riscv64::PageTable<A> as hal::component::pagetable::PageTableHal<hal::component::pagetable::riscv64::PageTableEntry,A>>::find_pte
+12	449209685	1.522114	77	0xffffffc080200f80	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+13	365189119	1.237416	40	0xffffffc0802de18a	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::clean_cached_budget
+14	359448717	1.217965	17	0xffffffc0803f8114	<bitmap_allocator::BitAllocCascade16<T> as bitmap_allocator::BitAlloc>::alloc
+15	358355459	1.214261	152	0xffffffc08027b5d2	os::task::signal::<impl os::task::task::TaskBlock>::check_and_handle
+16	343973669	1.165529	51	0xffffffc080269836	os::task::task::TaskBlock::with_mut_vm_space_tag
+17	314244877	1.064796	17	0xffffffc080228c44	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::upper_bound
+18	305953356	1.036700	18	0xffffffc08027dabe	os::task::task::TaskBlock::with_mut_time_recorder
+19	305827727	1.036275	18	0xffffffc08027e75c	os::task::task::TaskBlock::with_mut_time_recorder
+20	301446307	1.021429	17	0xffffffc080228b62	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::upper_bound
+21	300394587	1.017865	90	0xffffffc0802c39fa	os::mm::vm::uvm::UserAddrSpace::handle_page_fault_or_defer
+22	286026090	0.969178	13	0xffffffc08022a2d8	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Dying,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>>::deallocating_next_unchecked
+23	284558684	0.964206	5	0xffffffc080446ba0	<hal::component::pagetable::riscv64::PageTableEntry as hal::component::pagetable::PageTableEntryHal>::is_leaf
+24	281083407	0.952430	54	0xffffffc0802ed876	os::fs::ext4_native::native::extent::parse_leaf_entries_checked
+25	276495000	0.936883	2	0xffffffc080446c02	<hal::component::pagetable::riscv64::PageTableEntry as hal::component::pagetable::PageTableEntryHal>::is_valid
+26	272451842	0.923183	58	0xffffffc0803c323a	<os::mm::allocator::frame_allocator::FrameAllocator as hal::interface::allocator::FrameAllocatorHal>::dealloc
+27	257481016	0.872455	6	0xffffffc08045089c	memcmp
+28	251945842	0.853700	39	0xffffffc08042819a	hal::component::pagetable::riscv64::PageTable<A>::find_pte_create
+29	249780722	0.846364	48	0xffffffc0803d7bd2	os::fs::page::cache::FilePageCache::get_page
+30	248199784	0.841007	6	0xffffffc080446d00	__trap_from_user
+31	239335506	0.810971	4	0xffffffc080446d7c	__restore
+32	237688931	0.805391	53	0xffffffc0803d7e44	os::fs::page::cache::FilePageCache::get_ready_pages_into
+33	235294205	0.797277	36	0xffffffc0802662c6	os::processor::processor::check_preempt::{{closure}}
+34	231280388	0.783677	169	0xffffffc080386a7e	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::get_child
+35	222209387	0.752940	824	0xffffffc08024fc1c	os::syscall::syscall::{{closure}}
+36	205902890	0.697687	64	0xffffffc0803c18b8	<os::mm::allocator::frame_allocator::FrameAllocator as hal::interface::allocator::FrameAllocatorHal>::alloc_with_align
+37	195729205	0.663214	82	0xffffffc0802c6424	<os::mm::vm::uvm::UserAddrSpace as core::ops::drop::Drop>::drop
+38	186207681	0.630951	1	0xffffffc08044817e	hal::component::addr::riscv64::<impl hal::component::addr::common::VirtPageNumHal for hal::component::addr::common::VirtPageNum>::indexes
+39	176025253	0.596449	45	0xffffffc080398d00	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::map
+40	168520607	0.571020	54	0xffffffc08022948e	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::find_leaf_edges_spanning_range
+41	164093780	0.556020	20	0xffffffc08044e84a	core::slice::memchr::memchr_aligned
+42	161550126	0.547401	1	0xffffffc080446b22	<hal::component::pagetable::riscv64::PageTableEntry as hal::component::pagetable::PageTableEntryHal>::new
+43	154004481	0.521833	492	0xffffffc080261f7c	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+44	146865752	0.497644	27	0xffffffc0802c7442	os::mm::vm::uvm::PageMapper::map_zero_page
+45	139314846	0.472058	154	0xffffffc080417392	os::smp::tlb::tlb_sync_mask
+46	131535399	0.445698	202	0xffffffc08032c7f8	os::fs::ext4_native::native::block_cache::BlockCache::insert
+47	120676654	0.408904	19	0xffffffc080427f42	<hal::component::pagetable::riscv64::PageTable<A> as hal::component::pagetable::PageTableHal<hal::component::pagetable::riscv64::PageTableEntry,A>>::find_pte_copy
+48	119051841	0.403398	120	0xffffffc0802c2056	os::mm::vm::uvm::UserAddrSpace::discard_resident_pages
+49	114805321	0.389009	69	0xffffffc080399866	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::handle_page_fault
+50	114771069	0.388893	92	0xffffffc08031df10	os::fs::ext4_native::native::block_cache::BlockCache::read_block_shared
+51	113650408	0.385096	33	0xffffffc0803b810e	core::iter::traits::iterator::Iterator::try_fold
+52	108948948	0.369165	10	0xffffffc0802690f4	os::task::task::TaskBlock::get_vm_space_arc
+53	105300982	0.356805	68	0xffffffc0803b8848	<dyn os::fs::vfs::dentry::Dentry>::walk_with_depth
+54	104628871	0.354527	21	0xffffffc0802fa7e4	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::clone::Clone>::clone::clone_subtree
+55	103779963	0.351651	1	0xffffffc0804508d4	memmove
+56	102784447	0.348278	42	0xffffffc0803994c0	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::clone_cow
+57	101923807	0.345361	11	0xffffffc080422a14	os::signal::manager::SignalState::dequeue_one
+58	96774488	0.327913	32	0xffffffc08042b99e	range_map::RangeMap<U,V,A>::extend_back
+59	96143278	0.325774	118	0xffffffc08038ad76	os::syscall::futex::with_readable_futex_word
+60	95513225	0.323640	70	0xffffffc08026b16a	os::task::task::TaskBlock::with_mut_vm_space_tag
+61	93806189	0.317855	11	0xffffffc080447138	hal::component::trap::riscv64::get_trap_type
+62	92804262	0.314460	26	0xffffffc080415d30	<core::str::iter::Split<P> as core::iter::traits::iterator::Iterator>::next
+63	91020634	0.308417	87	0xffffffc0802c4c1c	os::mm::vm::uvm::UserAddrSpace::ensure_access_in_lock
+64	85338436	0.289163	3	0xffffffc0804489ee	hal::component::trap::riscv64::<impl hal::component::trap::TrapTypeHal for hal::component::trap::TrapType>::get_debug
+65	84210641	0.285342	1	0xffffffc080447106	<hal::component::trap::riscv64::TrapContext as hal::component::trap::TrapContextHal>::mark_fx_save
+66	82534679	0.279663	12	0xffffffc0802ee500	os::fs::ext4_native::native::extent::rewrite_leaf_node
+67	82057820	0.278047	111	0xffffffc080384e2c	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::inode
+68	79782554	0.270337	66	0xffffffc0802c40de	os::mm::vm::uvm::UserAddrSpace::access_metadata_ready
+69	78983629	0.267630	39	0xffffffc080228d26	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::find_leaf_edges_spanning_range
+70	78609595	0.266363	81	0xffffffc0802c18f8	os::mm::vm::uvm::UserAddrSpace::protect_range
+71	72642617	0.246144	17	0xffffffc0802f5d80	alloc::collections::btree::map::BTreeMap<K,V,A>::try_insert
+72	70669248	0.239458	4	0xffffffc08043e104	<bitmap_allocator::BitAlloc16 as bitmap_allocator::BitAlloc>::alloc
+73	68702245	0.232792	25	0xffffffc08022a184	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::find_leaf_edges_spanning_range
+74	68192496	0.231065	53	0xffffffc0802c51fa	os::mm::vm::uvm::UserAddrSpace::with_readable_user_range
+75	67622933	0.229135	56	0xffffffc080268c14	os::task::task::TaskBlock::switch_page_table
+76	66747465	0.226169	40	0xffffffc080432d60	os::smp::tlb::sync_free::free_frames_after_shootdown
+77	66311440	0.224691	31	0xffffffc0803aec9c	os::timer::timer::TimerWheelMgr::check
+78	66143293	0.224122	15	0xffffffc0803e3a48	os::mm::allocator::heap_allocator::magazine_refill
+79	61217593	0.207431	49	0xffffffc0802e61f4	os::fs::ext4_native::native::extent::find_in_leaf_stable
+80	60552094	0.205176	15	0xffffffc08042c140	range_map::RangeMap<U,V,A>::force_remove_one
+81	58379556	0.197815	20	0xffffffc08038a7e0	hashbrown::raw::RawTable<T,A>::find
+82	58002605	0.196538	75	0xffffffc0804376e0	os::executor::run_until_shutdown
+83	56699939	0.192124	43	0xffffffc080329764	os::fs::ext4_native::native::block_cache::BlockCache::prepare_allocated_block
+84	56074755	0.190005	26	0xffffffc08022a6dc	core::str::iter::SplitInternal<P>::next
+85	56030431	0.189855	27	0xffffffc080229c4c	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::find_leaf_edges_spanning_range
+86	54552102	0.184846	23	0xffffffc0804181f2	os::smp::tlb::TlbBatch::add
+87	53982434	0.182915	35	0xffffffc0802ec788	os::fs::ext4_native::native::extent::updated_leaf_entries
+88	53215126	0.180316	75	0xffffffc08038c886	os::syscall::futex::futex_wake_key
+89	52622076	0.178306	75	0xffffffc0803d87bc	os::fs::page::cache::FilePageCache::get_or_insert_placeholder
+90	52008425	0.176227	46	0xffffffc0802c79f0	os::mm::vm::uvm::PageMapper::map_private_file_page
+91	50581453	0.171392	2	0xffffffc0803c9f10	os::processor::processor::current_task
+92	49241854	0.166852	25	0xffffffc0802c829a	<os::mm::vm::uvm::MmapFiller as os::mm::vm::uvm::LazyRegionFiller>::handle_lazy_page_fault
+93	46362440	0.157096	19	0xffffffc0803eb3a0	os::fs::vfs::inode::InodeInner::mode
+94	46342024	0.157027	166	0xffffffc0803265b2	os::fs::ext4_native::native::block_cache::BlockCache::modify_two_resident
+95	43130250	0.146144	24	0xffffffc08039912c	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::unmap_into
+96	42761916	0.144896	36	0xffffffc080429b76	kernel_trap_handler
+97	42624877	0.144431	40	0xffffffc0802fd11e	<alloc::collections::btree::map::IntoIter<K,V,A> as core::ops::drop::Drop>::drop
+98	41220756	0.139673	2	0xffffffc080446f46	<hal::component::trap::riscv64::TrapContext as hal::component::trap::TrapContextHal>::syscall_arg_nth
+99	40354365	0.136738	16	0xffffffc0802f631c	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+100	39889251	0.135162	1	0xffffffc0804471a8	hal::component::trap::riscv64::restore
+101	39285588	0.133116	125	0xffffffc08032fe08	os::drivers::block::multiflight::Engine<T>::progress
+102	37276358	0.126308	96	0xffffffc080204b02	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+103	36534603	0.123795	23	0xffffffc08031ccde	os::fs::ext4_native::native::bitmap::try_alloc_in_group::{{closure}}
+104	34831967	0.118026	20	0xffffffc0803ca478	os::processor::processor::HartCpu::unwrap_with_task_queue
+105	34638638	0.117370	19	0xffffffc0802c329c	os::mm::vm::uvm::UserAddrSpace::for_each_area_in
+106	33691916	0.114163	34	0xffffffc0803cb340	os::processor::processor::HartCpu::unwrap_with_mut_task_queue
+107	33589023	0.113814	54	0xffffffc080223728	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+108	31512042	0.106776	30	0xffffffc0802e5f9c	os::fs::ext4_native::native::extent::map_block_stable
+109	31281390	0.105995	1	0xffffffc0802cf8aa	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_once::{{closure}}
+110	31185930	0.105671	153	0xffffffc0802d45f2	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async::{{closure}}
+111	30811344	0.104402	2	0xffffffc080446b4c	<hal::component::pagetable::riscv64::PageTableEntry as hal::component::pagetable::PageTableEntryHal>::flags
+112	30070721	0.101892	13	0xffffffc0802f9fe2	alloc::collections::btree::map::BTreeMap<K,V,A>::get_mut
+113	29133262	0.098716	15	0xffffffc0803d13b4	os::mm::user::UserMutPtr<u8>::cstr_slice
+114	28677578	0.097172	16	0xffffffc08042b886	range_map::RangeMap<U,V,A>::try_insert
+115	28212912	0.095597	6	0xffffffc080446e10	__trap_from_kernel
+116	28060920	0.095082	14	0xffffffc08037491a	os::syscall::mm::sys_mprotect
+117	27970941	0.094777	78	0xffffffc0802614f6	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+118	27532812	0.093293	37	0xffffffc0802e97ba	os::fs::ext4_native::native::extent::ensure_block_mapped
+119	27010545	0.091523	24	0xffffffc08044eb42	core::str::converts::from_utf8
+120	26693909	0.090450	64	0xffffffc0802ea0aa	os::fs::ext4_native::native::extent::ensure_with_block
+121	26592834	0.090108	2	0xffffffc0804470a6	<hal::component::trap::riscv64::TrapContext as hal::component::trap::TrapContextHal>::ret_nth
+122	25985071	0.088048	40	0xffffffc080247436	os::syscall::fs::resolve_at_path
+123	25801912	0.087428	10	0xffffffc0802d4302	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache
+124	25110755	0.085086	58	0xffffffc08038a2de	os::fs::vfs::dentry::Dentry::path
+125	23978583	0.081250	15	0xffffffc0802e6ada	os::fs::ext4_native::native::extent::read_extent_node_checked_shared
+126	23947615	0.081145	9	0xffffffc0803ffcbc	os::syscall::SyscallNum::from_repr
+127	23842591	0.080789	12	0xffffffc0803ed8f0	alloc::raw_vec::finish_grow
+128	23785809	0.080596	49	0xffffffc0802c5e02	os::mm::vm::uvm::UserAddrSpace::with_readable_user_range
+129	23539806	0.079763	2	0xffffffc080446ade	<hal::component::pagetable::riscv64::PageLevel as core::convert::From<usize>>::from
+130	23397500	0.079281	88	0xffffffc08031d598	<os::fs::ext4_native::native::block_cache::BatchContinuation as core::future::future::Future>::poll
+131	22358602	0.075760	82	0xffffffc0802d1c38	os::fs::ext4_native::native::inode::Ext4NativeInode::write_data_locked
+132	22335435	0.075682	59	0xffffffc08030fea8	core::slice::sort::shared::smallsort::small_sort_general
+133	22259820	0.075426	1	0xffffffc08038a2c0	os::fs::vfs::dentry::Dentry::is_negative
+134	20247890	0.068608	43	0xffffffc080246e3c	os::syscall::fs::prepare_at_walk
+135	20014791	0.067819	50	0xffffffc08021f110	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+136	19871818	0.067334	41	0xffffffc08041604e	os::utils::path::user_path_to_string_with_lock
+137	18804467	0.063718	2	0xffffffc08043e176	<bitmap_allocator::BitAlloc16 as bitmap_allocator::BitAlloc>::dealloc
+138	18611048	0.063062	39	0xffffffc080410d3e	os::fs::ext4_native::native::bitmap::try_alloc_in_group
+139	18531180	0.062792	2	0xffffffc080446bda	<hal::component::pagetable::riscv64::PageTableEntry as hal::component::pagetable::PageTableEntryHal>::is_dirty
+140	17665120	0.059857	42	0xffffffc08032b92e	os::fs::ext4_native::native::block_cache::BlockCache::mark_writeback_submitted
+141	17633645	0.059750	51	0xffffffc080232adc	os::syscall::fs::sys_statx
+142	17265774	0.058504	98	0xffffffc080328afe	os::fs::ext4_native::native::block_cache::BlockCache::claim_block_free
+143	16903536	0.057276	2	0xffffffc08040e714	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::inode
+144	16771793	0.056830	91	0xffffffc080236e0e	os::syscall::fs::sys_readlinkat
+145	16502681	0.055918	2	0xffffffc0802deeae	os::fs::vfs::inode::Inode::inode_type
+146	16212612	0.054935	79	0xffffffc0802cc5ec	os::fs::ext4_native::native::block_cache::BlockCache::read_file_block_into_async::{{closure}}
+147	15949406	0.054043	22	0xffffffc080395a0c	core::slice::sort::unstable::quicksort::quicksort
+148	15609523	0.052892	32	0xffffffc0802ecb76	os::fs::ext4_native::native::extent::prepare_insertion
+149	15382519	0.052123	99	0xffffffc080232f44	os::syscall::fs::sys_getdents64
+150	15166649	0.051391	9	0xffffffc08038acba	os::syscall::futex::resolve_key
+151	14820581	0.050218	13	0xffffffc0802113cc	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+152	14593221	0.049448	8	0xffffffc08039c0e6	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+153	14228814	0.048213	17	0xffffffc080227086	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+154	14159010	0.047977	19	0xffffffc0804165be	os::fs::page::page::Page::try_new
+155	13983304	0.047381	12	0xffffffc0803bcf18	core::slice::sort::unstable::ipnsort
+156	13423238	0.045484	13	0xffffffc0802f9f00	alloc::collections::btree::map::BTreeMap<K,V,A>::remove
+157	13161271	0.044596	49	0xffffffc08030f1b6	core::slice::sort::shared::smallsort::sort8_stable
+158	12658750	0.042893	7	0xffffffc08044c6e6	<alloc::string::String as core::clone::Clone>::clone
+159	12611417	0.042733	42	0xffffffc08042c340	<async_task::runnable::WithInfo<F> as async_task::runnable::Schedule<M>>::schedule
+160	12327650	0.041771	86	0xffffffc080206634	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+161	11878986	0.040251	10	0xffffffc0802f5b86	alloc::collections::btree::map::Cursor<K,V>::prev
+162	11653041	0.039485	27	0xffffffc0803b8f08	<dyn os::fs::vfs::dentry::Dentry>::follow
+163	11565918	0.039190	15	0xffffffc0802ed4d0	os::fs::ext4_native::native::extent::parse_indexes_checked
+164	11475180	0.038883	74	0xffffffc0802c45ac	os::mm::vm::uvm::UserAddrSpace::ensure_access_inner
+165	11416279	0.038683	161	0xffffffc08022dfe4	os::syscall::fs::sys_openat
+166	11124806	0.037696	9	0xffffffc080417fae	os::smp::tlb::tlb_shootdown_scope_addr_cause
+167	10789182	0.036558	30	0xffffffc0803c9f4c	os::processor::processor::switch_out_current_task
+168	10717349	0.036315	51	0xffffffc0802247d8	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+169	10632468	0.036027	27	0xffffffc0802d83ae	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::getattr
+170	10528700	0.035676	54	0xffffffc0804350b8	os::fs::ext4_native::native::inode_table::Ext4InodeDisk::from_bytes
+171	10485965	0.035531	27	0xffffffc0803f9db8	virtio_drivers::queue::VirtQueue<H,_>::add
+172	10424922	0.035324	30	0xffffffc080399246	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::protect_into
+173	9940956	0.033684	9	0xffffffc0803b959e	os::fs::vfs::dentry::global_find_dentry
+174	9258812	0.031373	7	0xffffffc0802e65ac	os::fs::ext4_native::native::extent::search_node_stable
+175	9217340	0.031232	10	0xffffffc0802e6964	os::fs::ext4_native::native::extent::read_extent_node_checked
+176	9132507	0.030945	1	0xffffffc0802d37ec	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::inode_inner
+177	9091280	0.030805	8	0xffffffc0804345c2	os::drivers::dma::riscv64::<impl virtio_drivers::hal::Hal for os::drivers::dma::VirtioHal>::share
+178	9078660	0.030762	10	0xffffffc080247ca8	os::task::task::TaskBlock::get_vm_space_arc
+179	9027590	0.030589	1	0xffffffc0804481a4	<hal::component::addr::common::PhysAddr as core::iter::range::Step>::forward_checked
+180	8911946	0.030197	26	0xffffffc0803faec0	virtio_drivers::queue::VirtQueue<H,_>::pop_used
+181	8688407	0.029440	9	0xffffffc0802ca766	alloc::collections::vec_deque::VecDeque<T,A>::insert
+182	8587308	0.029097	18	0xffffffc0803ee506	alloc::raw_vec::RawVecInner<A>::reserve::do_reserve_and_handle
+183	8565135	0.029022	19	0xffffffc0803d8fa8	os::fs::page::cache::FilePageCache::get_or_fill_with_status
+184	8360375	0.028329	18	0xffffffc08031c9c8	alloc::sync::Arc<T,A>::make_mut
+185	8193235	0.027762	29	0xffffffc08032f3c8	<os::drivers::block::multiflight::RequestWait as core::future::future::Future>::poll
+186	8004826	0.027124	24	0xffffffc08027e102	os::task::task::TaskBlock::with_mut_time_recorder
+187	7984861	0.027056	80	0xffffffc0803ab60a	os::fs::ext4_native::native::block_cache::BlockCache::read_file_block_into_async::{{closure}}
+188	7962864	0.026982	2	0xffffffc08024a07c	core::ptr::drop_in_place<os::syscall::futex::sys_futex::{{closure}}>
+189	7944760	0.026920	1	0xffffffc080446b72	<hal::component::pagetable::riscv64::PageTableEntry as hal::component::pagetable::PageTableEntryHal>::set_flags
+190	7908961	0.026799	68	0xffffffc0802cfffe	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::{{closure}}
+191	7834170	0.026546	20	0xffffffc080415ed4	os::utils::path::user_path_to_string
+192	7471144	0.025315	6	0xffffffc0802bb960	core::option::Option<T>::filter
+193	7415414	0.025127	23	0xffffffc0802d885a	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::getxattr
+194	7386358	0.025028	37	0xffffffc0802a40a2	async_task::raw::RawTask<F,T,S,M>::run
+195	7244010	0.024546	39	0xffffffc0802d5690	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache_write_at
+196	7242753	0.024542	27	0xffffffc0803cd948	os::fs::ext4_native::native::Ext4FileSystem::lock_group
+197	7199966	0.024397	62	0xffffffc0803f13e4	os::fs::ext4_native::native::directory::remove_entry_impl
+198	7199134	0.024394	58	0xffffffc0802d336c	os::fs::ext4_native::native::inode::Ext4NativeInode::cache_read_at_if_ready
+199	7159632	0.024260	55	0xffffffc08032bdca	os::fs::ext4_native::native::block_cache::BlockCache::needs_background_above
+200	7018301	0.023781	71	0xffffffc08037e1d2	os::syscall::time::sys_clock_gettime
+201	6972860	0.023627	57	0xffffffc0803cb642	os::processor::processor::HartCpu::unwrap_with_mut_task_queue
+202	6891012	0.023350	2	0xffffffc0804470d6	<hal::component::trap::riscv64::TrapContext as hal::component::trap::TrapContextHal>::set_ret_nth
+203	6827944	0.023136	24	0xffffffc08033429a	os::drivers::block::multiflight::SmpVirtIOBlock<T>::read_blocks_async::{{closure}}
+204	6710720	0.022739	6	0xffffffc08039c74c	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+205	6651922	0.022540	3	0xffffffc0803b921a	os::fs::vfs::dentry::cached_root_dentry
+206	6622226	0.022439	35	0xffffffc0803f09ee	os::fs::ext4_native::native::directory::find_entry
+207	6521800	0.022099	22	0xffffffc0802c96f2	alloc::collections::vec_deque::VecDeque<T,A>::retain_mut
+208	6519062	0.022089	19	0xffffffc0802f4eea	<alloc::collections::btree::map::Keys<K,V> as core::iter::traits::iterator::Iterator>::next
+209	6415452	0.021738	11	0xffffffc0802e9f90	os::fs::ext4_native::native::extent::alloc_tracked_block
+210	6306826	0.021370	16	0xffffffc080416754	os::fs::page::page::Page::publish_ready
+211	6296111	0.021334	32	0xffffffc0803c9cde	os::processor::processor::HartCpu::try_unwrap_with_mut_task_queue
+212	6035136	0.020450	7	0xffffffc0802e9f38	os::fs::ext4_native::native::extent::checked_i_blocks_add
+213	6031164	0.020436	24	0xffffffc080398684	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::mark_detached_shared_file_frames_dirty
+214	5983177	0.020274	11	0xffffffc080246a6c	os::syscall::fs::rewrite_proc_pid_abs
+215	5962419	0.020203	140	0xffffffc0802d6004	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache_read_at_async::{{closure}}
+216	5919781	0.020059	37	0xffffffc0802cd598	os::fs::ext4_native::native::inode::Ext4NativeInode::extent_snapshot
+217	5918664	0.020055	18	0xffffffc080411092	os::fs::ext4_native::native::bitmap::alloc_block_goal
+218	5867346	0.019881	26	0xffffffc08027eab6	os::task::task::TaskBlock::with_fd_table
+219	5837580	0.019780	13	0xffffffc080226874	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+220	5766644	0.019540	20	0xffffffc0802a42ce	async_task::raw::RawTask<F,T,S,M>::run
+221	5663115	0.019189	13	0xffffffc0802ee920	os::fs::ext4_native::native::extent::rewrite_index_node
+222	5578740	0.018903	8	0xffffffc0804347a6	os::drivers::dma::riscv64::<impl virtio_drivers::hal::Hal for os::drivers::dma::VirtioHal>::unshare
+223	5547902	0.018799	77	0xffffffc0803216f0	os::fs::ext4_native::native::block_cache::BlockCache::modify_block
+224	5458535	0.018496	29	0xffffffc0803c9b74	os::processor::processor::SmpRunQueue::push_back
+225	5407424	0.018323	16	0xffffffc0802149b8	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+226	5400968	0.018301	10	0xffffffc080247726	os::syscall::fs::copy_at_path
+227	5340960	0.018097	23	0xffffffc0803d0486	os::devices::manager::DeviceRegistry::handle_irq
+228	5240726	0.017758	6	0xffffffc08044c7c6	<alloc::string::String as core::fmt::Write>::write_char
+229	5212806	0.017663	75	0xffffffc08024bc14	os::syscall::fs::read_file_to_user::{{closure}}
+230	5203979	0.017633	19	0xffffffc08043a04e	hashbrown::map::HashMap<K,V,S,A>::retain
+231	5038527	0.017073	7	0xffffffc0802e650e	os::fs::ext4_native::native::extent::index_predecessor
+232	5018165	0.017004	39	0xffffffc0803cde68	os::fs::ext4_native::native::Ext4FileSystem::get_inode
+233	4982676	0.016883	19	0xffffffc0802ec16c	os::fs::ext4_native::native::extent::try_root_leaf_insert
+234	4885237	0.016553	12	0xffffffc0803ede1a	alloc::raw_vec::RawVec<T,A>::grow_one
+235	4751946	0.016102	17	0xffffffc08021a866	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+236	4551421	0.015422	9	0xffffffc0803eabfc	os::fs::vfs::inode::InodeInner::ctime
+237	4551421	0.015422	9	0xffffffc0803ea4e2	os::fs::vfs::inode::InodeInner::mtime
+238	4551421	0.015422	9	0xffffffc0803e9dc8	os::fs::vfs::inode::InodeInner::atime
+239	4544854	0.015400	12	0xffffffc0803edb32	alloc::raw_vec::RawVec<T,A>::grow_one
+240	4525553	0.015335	29	0xffffffc08044d964	core::fmt::write
+241	4521755	0.015322	1	0xffffffc0802e5f3a	os::fs::ext4_native::native::extent::Ext4ExtentIdx::parse
+242	4360122	0.014774	36	0xffffffc0802f5338	<alloc::collections::btree::map::IntoIter<K,V,A> as core::iter::traits::iterator::Iterator>::next
+243	4293367	0.014548	35	0xffffffc0802e501a	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+244	4275743	0.014488	67	0xffffffc0803ac1c2	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_async::{{closure}}
+245	4196633	0.014220	15	0xffffffc080431622	<core::iter::adapters::cloned::Cloned<I> as core::iter::traits::iterator::Iterator>::next
+246	4148685	0.014058	5	0xffffffc08044c766	<alloc::string::String as core::fmt::Write>::write_str
+247	4128978	0.013991	20	0xffffffc08044db14	core::fmt::Formatter::pad_integral
+248	4114313	0.013941	26	0xffffffc080332b82	os::drivers::block::multiflight::SmpVirtIOBlock<T>::handle_irq
+249	4081771	0.013831	45	0xffffffc0803a9cfc	<core::future::poll_fn::PollFn<F> as core::future::future::Future>::poll
+250	4032092	0.013662	12	0xffffffc0802ec6a8	os::fs::ext4_native::native::extent::merge_adjacent_extents
+251	3941494	0.013355	8	0xffffffc08027e4d0	os::task::task::TaskBlock::with_mut_time_recorder
+252	3898524	0.013210	1	0xffffffc0803e75fa	__rust_alloc
+253	3824989	0.012961	15	0xffffffc08043cedc	alloc::collections::btree::merge_iter::MergeIterInner<I>::nexts
+254	3821468	0.012949	5	0xffffffc08031a6f6	alloc::sync::Arc<T,A>::drop_slow
+255	3805857	0.012896	9	0xffffffc0802cb662	alloc::collections::vec_deque::VecDeque<T,A>::wrap_copy
+256	3755923	0.012727	23	0xffffffc0803aab24	<core::future::poll_fn::PollFn<F> as core::future::future::Future>::poll
+257	3651469	0.012373	49	0xffffffc08026bf22	os::task::task::TaskBlock::with_mut_vm_space_tag
+258	3632732	0.012309	11	0xffffffc08038fbcc	os::task::task::TaskBlock::get_vm_space_arc
+259	3616236	0.012253	3	0xffffffc0802bbc26	<os::mm::vm::VmBacking as core::cmp::PartialEq>::eq
+260	3613794	0.012245	32	0xffffffc08022cea4	os::syscall::fs::try_io_bounce
+261	3610511	0.012234	296	0xffffffc0802722ce	os::task::task::TaskBlock::mm_release
+262	3589557	0.012163	24	0xffffffc080260ffa	<os::task::schedule::KernTaskFut<F> as core::future::future::Future>::poll
+263	3542376	0.012003	17	0xffffffc08043c7e6	os::mm::page_table::translate_uva_checked
+264	3521849	0.011934	19	0xffffffc0803895b2	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::new_neg_dentry
+265	3443522	0.011668	7	0xffffffc08044fda4	core::fmt::num::<impl core::fmt::LowerHex for i64>::fmt
+266	3415139	0.011572	62	0xffffffc080347094	os::syscall::process::collect_exec_args
+267	3388420	0.011481	13	0xffffffc080226474	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+268	3385404	0.011471	8	0xffffffc08039bee6	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+269	3367178	0.011409	20	0xffffffc0802a3862	async_task::raw::RawTask<F,T,S,M>::run
+270	3177317	0.010766	14	0xffffffc08021d140	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+271	3169439	0.010739	40	0xffffffc0802beb60	os::mm::vm::uvm::UserAddrSpace::detach_region
+272	3124797	0.010588	56	0xffffffc08026a02c	os::task::task::TaskBlock::with_mut_vm_space_tag
+273	3116588	0.010560	23	0xffffffc0802a4942	async_task::raw::RawTask<F,T,S,M>::wake
+274	3103407	0.010516	27	0xffffffc0802a4c4a	async_task::raw::RawTask<F,T,S,M>::wake
+275	3017820	0.010226	24	0xffffffc0802c5802	os::mm::vm::uvm::UserAddrSpace::with_readable_user_range
+276	3017532	0.010225	52	0xffffffc0803cd000	os::fs::ext4_native::native::Ext4FileSystem::snapshot_group
+277	2921981	0.009901	21	0xffffffc0803ca6f4	os::processor::processor::HartCpu::unwrap_with_mut_task_queue
+278	2916196	0.009881	31	0xffffffc080229da0	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::find_leaf_edges_spanning_range
+279	2901841	0.009833	27	0xffffffc0802cd180	os::fs::ext4_native::native::inode::Ext4NativeInode::new
+280	2855470	0.009676	55	0xffffffc0802bf9bc	os::mm::vm::uvm::UserAddrSpace::unmap_range
+281	2840529	0.009625	24	0xffffffc080229842	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::find_leaf_edges_spanning_range
+282	2837208	0.009614	17	0xffffffc080398522	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::shared_file_page_for_frame
+283	2742516	0.009293	8	0xffffffc08032e790	os::drivers::block::multiflight::IoRequest::read
+284	2642449	0.008954	19	0xffffffc08031ac46	alloc::sync::Arc<T,A>::drop_slow
+285	2631661	0.008917	26	0xffffffc08032f092	os::drivers::block::multiflight::IoRequest::finish
+286	2603560	0.008822	52	0xffffffc0802c33ea	os::mm::vm::uvm::UserAddrSpace::maps_string
+287	2600052	0.008810	3	0xffffffc08042815e	hal::component::pagetable::PageTableEntryHal::set_writable
+288	2587579	0.008768	21	0xffffffc08022c9fe	<os::syscall::fs::IoBounce as core::ops::drop::Drop>::drop
+289	2568388	0.008703	8	0xffffffc080411d9a	virtio_drivers::device::blk::VirtIOBlk<H,T>::read_blocks_nb
+290	2539216	0.008604	14	0xffffffc0802f67ba	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+291	2507680	0.008497	26	0xffffffc080287ca4	os::task::task::TaskBlock::with_sig_manager
+292	2504521	0.008486	25	0xffffffc0802e0fc8	alloc::vec::in_place_collect::<impl alloc::vec::spec_from_iter::SpecFromIter<T,I> for alloc::vec::Vec<T>>::from_iter
+293	2461780	0.008342	12	0xffffffc0802bd20a	os::mm::vm::uvm::UserAddrSpace::push_area
+294	2410302	0.008167	12	0xffffffc0803eda7c	alloc::raw_vec::RawVec<T,A>::grow_one
+295	2370306	0.008032	32	0xffffffc08040ecc0	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::read::{{closure}}
+296	2335922	0.007915	31	0xffffffc080439088	os::smp::ipi::drain_claimed_tlb_mailbox
+297	2316180	0.007848	15	0xffffffc080398b42	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::split_off
+298	2304335	0.007808	8	0xffffffc0802ed400	os::fs::ext4_native::native::extent::apply_preflight_leaf_insert
+299	2278451	0.007720	12	0xffffffc080311c94	core::slice::sort::shared::smallsort::insertion_sort_shift_left
+300	2261234	0.007662	70	0xffffffc08021d8ca	alloc::collections::btree::split::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Owned,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::split_off
+301	2253224	0.007635	14	0xffffffc0803f66c6	os::task::fs::FdTable::alloc_and_install
+302	2246418	0.007612	45	0xffffffc0803f0e18	os::fs::ext4_native::native::directory::try_add_entry_existing::{{closure}}
+303	2224756	0.007538	9	0xffffffc08044c310	alloc::raw_vec::finish_grow
+304	2222738	0.007532	4	0xffffffc080421c6a	<salsa20::SalsaCore<R> as cipher::stream_core::StreamCipherCore>::process_with_backend
+305	2190259	0.007422	16	0xffffffc080215ab0	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+306	2188563	0.007416	8	0xffffffc080319860	alloc::sync::Arc<T,A>::drop_slow
+307	2152275	0.007293	64	0xffffffc08024c0b4	os::syscall::fs::write_user_to_file::{{closure}}
+308	2128392	0.007212	4	0xffffffc0802cc20a	core::ptr::drop_in_place<[core::option::Option<os::fs::page::cache::FilePageCache::get_or_fill_async<os::fs::page::cache::FilePageCache::get_or_fill_ra_async<<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async::{{closure}}::{{closure}},<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async::{{closure}}::{{closure}}::{{closure}}>::{{closure}}::{{closure}}::{{closure}},<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async::{{closure}}::{{closure}}::{{closure}}>::{{closure}}>; 8]>
+309	2127897	0.007210	138	0xffffffc08040bb1a	os::task::utils::user_stack_init
+310	2120040	0.007184	3	0xffffffc08043c21e	hal::util::smart_point::StrongArc<T,A>::alloc_payload
+311	2049372	0.006944	3	0xffffffc0803c4032	os::mm::allocator::frame_allocator::frames_alloc
+312	2045042	0.006929	17	0xffffffc08022d7ca	os::syscall::fs::handle_blocks_on_peer
+313	2030283	0.006879	13	0xffffffc08038a9f8	hashbrown::raw::RawTable<T,A>::insert
+314	2018180	0.006838	3	0xffffffc08024b36e	alloc::sync::Arc<T>::new
+315	2010250	0.006812	19	0xffffffc080279668	os::task::signal::<impl os::task::task::TaskBlock>::set_wake_up_sigs
+316	2007357	0.006802	12	0xffffffc08040ba32	os::task::utils::StackWriter::push_bytes
+317	1997840	0.006770	12	0xffffffc08021b99c	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+318	1975763	0.006695	6	0xffffffc0803e7632	__rust_realloc
+319	1926261	0.006527	38	0xffffffc0803cafde	os::processor::processor::HartCpu::unwrap_with_mut_task_queue
+320	1921508	0.006511	3	0xffffffc08031ac0a	alloc::sync::Arc<T,A>::drop_slow
+321	1908385	0.006466	39	0xffffffc080374552	os::syscall::mm::sys_mmap
+322	1878360	0.006365	9	0xffffffc0802e21ec	<alloc::vec::Vec<T,A> as alloc::vec::spec_extend::SpecExtend<T,I>>::spec_extend
+323	1859028	0.006299	24	0xffffffc0802f83de	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+324	1843468	0.006246	4	0xffffffc080359d88	<alloc::vec::into_iter::IntoIter<T,A> as core::ops::drop::Drop>::drop
+325	1806619	0.006122	16	0xffffffc0802e5bd6	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+326	1728796	0.005858	21	0xffffffc080283826	os::task::task::TaskBlock::with_mut_fd_table
+327	1714631	0.005810	12	0xffffffc080311da0	core::slice::sort::shared::smallsort::insertion_sort_shift_left
+328	1675880	0.005679	1	0xffffffc0802e5ec6	os::fs::ext4_native::native::extent::Ext4Extent::parse
+329	1672407	0.005667	11	0xffffffc08044c278	alloc::raw_vec::RawVecInner<A>::reserve::do_reserve_and_handle
+330	1659660	0.005624	56	0xffffffc08031e84c	os::fs::ext4_native::native::block_cache::BlockCache::read_file_block_into
+331	1617035	0.005479	4	0xffffffc0802a5640	async_task::raw::RawTask<F,T,S,M>::schedule
+332	1611804	0.005461	242	0xffffffc08026f078	os::task::task::TaskBlock::fork
+333	1601866	0.005428	74	0xffffffc080316c9c	os::syscall::net::sys_socketpair
+334	1557780	0.005278	5	0xffffffc080425366	os::fs::procfs::interrupt::IrqCounter::add_irq
+335	1549650	0.005251	6	0xffffffc08031abaa	alloc::sync::Arc<T,A>::drop_slow
+336	1540505	0.005220	17	0xffffffc0804183a0	os::smp::tlb::TlbBatch::flush
+337	1495224	0.005066	4	0xffffffc08042a6da	<os::drivers::block::mmio_blk::VirtIOMMIOBlock as os::devices::BlockDevice>::read_block_async
+338	1479158	0.005012	34	0xffffffc080265ca2	os::task::signal::interruptible_await::{{closure}}
+339	1478266	0.005009	78	0xffffffc0802be700	os::mm::vm::uvm::UserAddrSpace::coalesce_range_boundaries
+340	1475504	0.005000	54	0xffffffc0803a7f94	os::syscall::signal::sys_rt_sigprocmask
+341	1454128	0.004927	19	0xffffffc08032f752	os::drivers::block::multiflight::PumpEvent::signal
+342	1451255	0.004917	38	0xffffffc0803f062e	os::fs::ext4_native::native::directory::read_dir
+343	1444698	0.004895	26	0xffffffc0803ca97e	os::processor::processor::HartCpu::unwrap_with_mut_task_queue
+344	1440893	0.004882	53	0xffffffc08038c376	os::syscall::futex::remove_waiter_everywhere
+345	1418824	0.004808	2	0xffffffc08043d6c2	<os::processor::context::SumGuard as core::ops::drop::Drop>::drop
+346	1417780	0.004804	9	0xffffffc08022d8bc	os::syscall::fs::sys_close
+347	1408330	0.004772	2	0xffffffc08038a25a	os::fs::vfs::dentry::Dentry::state
+348	1405752	0.004763	14	0xffffffc08044c3c6	alloc::fmt::format::format_inner
+349	1394689	0.004726	8	0xffffffc08032ebde	os::drivers::block::multiflight::IoRequest::is_cancelled
+350	1369899	0.004642	13	0xffffffc0802f6cfa	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+351	1369846	0.004642	10	0xffffffc08040ff2c	core::slice::sort::shared::pivot::median3_rec
+352	1359351	0.004606	40	0xffffffc08021dce8	alloc::collections::btree::append::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Owned,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::bulk_push
+353	1324486	0.004488	28	0xffffffc08038978e	os::fs::vfs::dentry::Dentry::parent
+354	1272288	0.004311	2	0xffffffc0803d6efc	<os::fs::page::cache::AsyncFillGuard as core::ops::drop::Drop>::drop
+355	1263448	0.004281	37	0xffffffc0803aa8d4	<core::future::poll_fn::PollFn<F> as core::future::future::Future>::poll
+356	1246036	0.004222	12	0xffffffc08025ee9e	os::task::task::TaskBlock::get_vm_space_arc
+357	1240435	0.004203	10	0xffffffc080388a28	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::open
+358	1232652	0.004177	15	0xffffffc08032ee32	os::drivers::block::multiflight::IoRequest::take_sync_result
+359	1226099	0.004155	16	0xffffffc080384d00	core::ptr::drop_in_place<os::fs::ext4_native::dentry::Ext4Dentry>
+360	1217886	0.004127	42	0xffffffc08032a662	os::fs::ext4_native::native::block_cache::BlockCache::pending_block_frees
+361	1213728	0.004113	12	0xffffffc08044f2a8	<core::str::lossy::Utf8Chunks as core::iter::traits::iterator::Iterator>::next
+362	1205247	0.004084	52	0xffffffc0803210d0	os::fs::ext4_native::native::block_cache::BlockCache::modify_block
+363	1195057	0.004049	20	0xffffffc080334c6c	os::drivers::block::multiflight::SmpVirtIOBlock<T>::write_blocks_owned_async::{{closure}}
+364	1187268	0.004023	19	0xffffffc080246c90	os::syscall::fs::at_lookup_base_dentry
+365	1176319	0.003986	11	0xffffffc0802a277c	async_task::raw::RawTask<F,T,S,M>::wake_by_ref
+366	1157020	0.003920	51	0xffffffc0802cf8ce	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data
+367	1147664	0.003889	10	0xffffffc08028117e	os::task::task::TaskBlock::with_mut_fd_table
+368	1133860	0.003842	9	0xffffffc0804358ea	os::fs::ext4_native::native::inode_table::Ext4InodeDisk::read
+369	1131138	0.003833	4	0xffffffc08043c274	<hal::util::smart_point::StrongArc<T,A> as core::ops::drop::Drop>::drop
+370	1130688	0.003831	2	0xffffffc08039aafe	os::mm::vm::uvm::charge_fault_page
+371	1105270	0.003745	44	0xffffffc0803aa2e8	<core::future::poll_fn::PollFn<F> as core::future::future::Future>::poll
+372	1090166	0.003694	19	0xffffffc08024b990	os::fs::ext4_native::native::block_cache::BlockCache::submit_runs_async::{{closure}}::{{closure}}
+373	1074785	0.003642	8	0xffffffc0802a1a74	async_task::raw::RawTask<F,T,S,M>::drop_waker
+374	1047714	0.003550	16	0xffffffc0804316de	core::iter::traits::iterator::Iterator::nth
+375	1044865	0.003540	72	0xffffffc080208834	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+376	1042048	0.003531	9	0xffffffc08040f34a	os::fs::vfs::file::File::flags
+377	1033596	0.003502	10	0xffffffc08038492e	os::task::task::TaskBlock::get_vm_space_arc
+378	1024991	0.003473	38	0xffffffc08026a502	os::task::task::TaskBlock::with_mut_vm_space_tag
+379	1024374	0.003471	25	0xffffffc080231d76	os::syscall::fs::sys_fstat
+380	1023684	0.003469	4	0xffffffc0804483a8	<hal::component::irq::riscv64::IrqCtrl as hal::component::irq::IrqCtrlHal>::complete_irq
+381	1012951	0.003432	4	0xffffffc08032e3ca	core::ptr::drop_in_place<os::drivers::block::multiflight::RequestWait>
+382	1011337	0.003427	13	0xffffffc08026eba0	os::task::task::TaskBlock::waker
+383	1004741	0.003404	44	0xffffffc0803cd506	os::fs::ext4_native::native::Ext4FileSystem::lock_group_desc_mut
+384	1001528	0.003394	4	0xffffffc0802d4526	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async
+385	1001424	0.003393	31	0xffffffc080266492	os::timer::timed_task::suspend_timeout::{{closure}}
+386	981361	0.003325	22	0xffffffc0802fcf50	<alloc::collections::btree::map::IntoIter<K,V,A> as core::ops::drop::Drop>::drop
+387	969100	0.003284	10	0xffffffc08044c1da	alloc::raw_vec::RawVec<T,A>::grow_one
+388	949660	0.003218	19	0xffffffc08042be8e	range_map::RangeMap<U,V,A>::find_free_range
+389	941640	0.003191	3	0xffffffc08044dd38	core::fmt::Formatter::pad_integral::write_prefix
+390	927836	0.003144	86	0xffffffc0803583ee	<os::fs::pipefs::PipeFileObj as os::fs::vfs::file::File>::write::{{closure}}
+391	923936	0.003131	19	0xffffffc0802878ac	os::task::task::TaskBlock::with_sig_manager
+392	914697	0.003099	64	0xffffffc0803a6f58	os::syscall::signal::sys_sigaltstack
+393	913961	0.003097	76	0xffffffc08020dbb8	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+394	913020	0.003094	35	0xffffffc0802fabf4	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+395	912861	0.003093	139	0xffffffc080327858	os::fs::ext4_native::native::block_cache::BlockCache::modify_two_resident
+396	880598	0.002984	71	0xffffffc080387bd8	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::add_child
+397	879837	0.002981	3	0xffffffc0802ecaa2	os::fs::ext4_native::native::extent::sort_indexes_strict
+398	876270	0.002969	76	0xffffffc08020b05c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+399	872960	0.002958	13	0xffffffc08031cff6	os::fs::ext4_native::native::bitmap::free_group_batch::{{closure}}
+400	866356	0.002936	39	0xffffffc0802fb648	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+401	862972	0.002924	20	0xffffffc0802be2ca	os::mm::vm::uvm::UserAddrSpace::alloc_mmap_area
+402	855245	0.002898	55	0xffffffc0803a77da	os::syscall::signal::sys_rt_sigaction
+403	847464	0.002872	2	0xffffffc0802a1e88	async_task::raw::RawTask<F,T,S,M>::clone_waker
+404	847368	0.002871	13	0xffffffc0802a26f0	async_task::raw::RawTask<F,T,S,M>::wake_by_ref
+405	846012	0.002867	38	0xffffffc080411668	os::fs::ext4_native::native::bitmap::free_group_batch
+406	842892	0.002856	4	0xffffffc08043e974	<virtio_drivers::transport::mmio::MmioTransport as virtio_drivers::transport::Transport>::ack_interrupt
+407	840976	0.002850	192	0xffffffc080274896	os::task::task::TaskBlock::do_exit
+408	826480	0.002800	2	0xffffffc08044f9e8	core::alloc::layout::Layout::is_size_align_valid
+409	813061	0.002755	15	0xffffffc08042bb88	range_map::RangeMap<U,V,A>::reduce_back
+410	807479	0.002736	20	0xffffffc0802be48c	os::mm::vm::uvm::UserAddrSpace::alloc_anon_area
+411	803200	0.002722	11	0xffffffc0803a99cc	os::task::task::TaskBlock::get_vm_space_arc
+412	794066	0.002691	105	0xffffffc080357682	<os::fs::pipefs::PipeFileObj as os::fs::vfs::file::File>::read::{{closure}}
+413	792917	0.002687	154	0xffffffc080233b0e	os::syscall::fs::sys_unlinkat
+414	790784	0.002680	63	0xffffffc0802d0cc4	os::fs::ext4_native::native::inode::Ext4NativeInode::create_impl
+415	767060	0.002599	6	0xffffffc080435b02	os::fs::ext4_native::native::inode_table::write_inode
+416	765706	0.002595	38	0xffffffc0802d9bae	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::readlink
+417	747612	0.002533	3	0xffffffc08032e1ec	core::ptr::drop_in_place<os::drivers::block::multiflight::SmpVirtIOBlock<virtio_drivers::transport::mmio::MmioTransport>::read_blocks_async::{{closure}}>
+418	733061	0.002484	33	0xffffffc0803d81d4	os::fs::page::cache::FilePageCache::snapshot_all_dirty
+419	733036	0.002484	19	0xffffffc08021756c	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+420	732810	0.002483	57	0xffffffc080388b42	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::load_child_dentry
+421	729159	0.002471	110	0xffffffc080322d06	os::fs::ext4_native::native::block_cache::BlockCache::modify_two_resident
+422	723142	0.002450	2	0xffffffc08043e790	<virtio_drivers::transport::mmio::MmioTransport as virtio_drivers::transport::Transport>::notify
+423	707226	0.002396	30	0xffffffc0802f284c	os::fs::ext4_native::native::extent::prune_leaf
+424	699782	0.002371	21	0xffffffc0802a3e5e	async_task::raw::RawTask<F,T,S,M>::run
+425	695704	0.002357	4	0xffffffc0802cc120	core::ptr::drop_in_place<os::fs::page::cache::FilePageCache::get_or_fill_async<os::fs::page::cache::FilePageCache::get_or_fill_ra_async<<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async::{{closure}}::{{closure}},<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async::{{closure}}::{{closure}}::{{closure}}>::{{closure}}::{{closure}},<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async::{{closure}}::{{closure}}::{{closure}}>::{{closure}}>
+426	689415	0.002336	21	0xffffffc0803ae94c	os::timer::timer::TimerWheelMgr::add_timer
+427	679011	0.002301	17	0xffffffc080387950	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::ordered_children_window
+428	670691	0.002273	76	0xffffffc0803ffd34	os::net::softirq::net_softirq
+429	660296	0.002237	2	0xffffffc0803987ae	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::harvest_shared_file_dirty
+430	653358	0.002214	10	0xffffffc0802e1bf8	<alloc::vec::Vec<T,A> as alloc::vec::spec_extend::SpecExtend<T,I>>::spec_extend
+431	651922	0.002209	74	0xffffffc08035924a	<os::fs::pipefs::PipeFileObj as os::fs::vfs::file::File>::base_poll::{{closure}}
+432	649345	0.002200	41	0xffffffc080230a6e	os::syscall::fs::sys_fstatat
+433	648864	0.002199	16	0xffffffc080331edc	os::drivers::block::multiflight::Engine<T>::wait_sync
+434	641536	0.002174	22	0xffffffc0803ea73a	os::fs::vfs::inode::InodeInner::set_ctime
+435	640503	0.002170	22	0xffffffc0803ea020	os::fs::vfs::inode::InodeInner::set_mtime
+436	626670	0.002123	1	0xffffffc0803ac19e	os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_once_async::{{closure}}::{{closure}}
+437	626520	0.002123	14	0xffffffc08037481a	os::syscall::mm::sys_munmap
+438	616187	0.002088	9	0xffffffc08040f5a0	os::fs::vfs::file::File::set_flags
+439	607530	0.002059	2	0xffffffc08044dd98	core::fmt::Formatter::pad
+440	601018	0.002037	20	0xffffffc0803b8d42	<dyn os::fs::vfs::dentry::Dentry>::resolve_walk_symlink
+441	599982	0.002033	24	0xffffffc0802f731a	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+442	599580	0.002032	52	0xffffffc08023e2b4	os::syscall::fs::sys_fnctl
+443	580693	0.001968	25	0xffffffc0802bbc84	os::mm::vm::uvm::UserAddrSpace::activate_and_satp
+444	579438	0.001963	24	0xffffffc08040884a	alloc::collections::binary_heap::BinaryHeap<T,A>::pop
+445	578604	0.001961	3	0xffffffc08044836a	<hal::component::irq::riscv64::IrqCtrl as hal::component::irq::IrqCtrlHal>::claim_irq
+446	575753	0.001951	26	0xffffffc0802e72b8	os::fs::ext4_native::native::extent::extent_tree_is_canonical
+447	568416	0.001926	3	0xffffffc08040ec5e	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::read
+448	558648	0.001893	1	0xffffffc08040e622	<T as core::any::Any>::type_id
+449	558267	0.001892	6	0xffffffc0802fca66	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+450	555968	0.001884	27	0xffffffc0802bdb5c	os::mm::vm::uvm::UserAddrSpace::cow_snapshot
+451	555168	0.001881	10	0xffffffc080389c5e	os::fs::vfs::dentry::Dentry::name
+452	544512	0.001845	12	0xffffffc08031d144	os::fs::ext4_native::native::block_cache::request_background_writeback
+453	544430	0.001845	37	0xffffffc080400e48	os::fs::page::reclaim::PageReclaim::register
+454	528572	0.001791	4	0xffffffc08024aed2	core::ptr::drop_in_place<os::syscall::fs::read_file_to_user::{{closure}}>
+455	518923	0.001758	38	0xffffffc08041067a	os::fs::ext4_native::native::bitmap::alloc_inode
+456	518211	0.001756	46	0xffffffc080411246	os::fs::ext4_native::native::bitmap::reap_pending_block_frees
+457	514000	0.001742	2	0xffffffc08044e77c	<char as core::fmt::Display>::fmt
+458	513636	0.001740	12	0xffffffc0803edbe8	alloc::raw_vec::RawVec<T,A>::grow_one
+459	506160	0.001715	2	0xffffffc08040f174	os::fs::vfs::file::File::dentry
+460	503971	0.001708	25	0xffffffc0802e6c2e	os::fs::ext4_native::native::extent::validate_canonical_leaf
+461	501900	0.001701	4	0xffffffc0802490b8	core::ptr::drop_in_place<os::syscall::fs::sys_read::{{closure}}>
+462	497700	0.001686	97	0xffffffc0802f33c0	os::fs::ext4_native::native::extent::shrink_extent_tree_checked
+463	492472	0.001669	7	0xffffffc08039b7e0	alloc::collections::btree::map::entry::VacantEntry<K,V,A>::insert
+464	490827	0.001663	3	0xffffffc0802cbd9c	core::ptr::drop_in_place<os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_once_async::{{closure}}>
+465	487374	0.001651	10	0xffffffc080411ffe	virtio_drivers::device::blk::VirtIOBlk<H,T>::write_blocks_nb
+466	484264	0.001641	1	0xffffffc080384e10	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::children_snapshot_complete
+467	480621	0.001629	51	0xffffffc0803465f4	os::syscall::process::clone_finalize::{{closure}}
+468	479648	0.001625	7	0xffffffc0802cdbae	os::fs::ext4_native::native::inode::Ext4NativeInode::ensure_canonical_extent_writer
+469	478821	0.001622	44	0xffffffc08041b45c	os::task::manager::TaskTable::remove_task
+470	478002	0.001620	3	0xffffffc0802cbe74	core::ptr::drop_in_place<<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at_async::{{closure}}>
+471	473822	0.001606	2	0xffffffc0802bf1ac	os::mm::vm::uvm::UserAddrSpace::prune_empty_shm_attachments
+472	472416	0.001601	9	0xffffffc080356944	os::fs::vfs::file::File::flags
+473	465540	0.001577	1	0xffffffc080384c6e	<T as downcast_rs::Downcast>::as_any
+474	459600	0.001557	12	0xffffffc0802e2cfc	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+475	458854	0.001555	59	0xffffffc08026935e	os::task::task::TaskBlock::with_mut_vm_space_tag
+476	458326	0.001553	27	0xffffffc08041b8f4	os::task::manager::TaskTable::get_task
+477	451578	0.001530	8	0xffffffc08042abda	alloc::vec::in_place_collect::from_iter_in_place
+478	447370	0.001516	3	0xffffffc080384c9e	core::ptr::drop_in_place<os::fs::ext4_native::file::Ext4File>
+479	446571	0.001513	17	0xffffffc0802f96d2	alloc::collections::btree::map::BTreeMap<K,V,A>::remove
+480	445080	0.001508	1	0xffffffc08042a8fc	<os::drivers::block::mmio_blk::VirtIOMMIOBlock as os::devices::Device>::handle_irq
+481	442506	0.001499	25	0xffffffc08023fac6	os::syscall::fs::check_path_lookup_access
+482	426789	0.001446	1	0xffffffc0803f061c	os::fs::ext4_native::native::directory::map_initialized_directory_block::{{closure}}
+483	417324	0.001414	144	0xffffffc080323f60	os::fs::ext4_native::native::block_cache::BlockCache::modify_two_resident
+484	411647	0.001395	13	0xffffffc08024f6ca	os::syscall::uaccess::read_val
+485	405693	0.001375	18	0xffffffc080333510	os::drivers::block::multiflight::SmpVirtIOBlock<T>::read_blocks
+486	404940	0.001372	39	0xffffffc080278c46	os::task::signal::<impl os::task::task::TaskBlock>::set_sigaction
+487	403848	0.001368	2	0xffffffc0802cbbf4	<alloc::collections::vec_deque::VecDeque<T,A> as core::ops::drop::Drop>::drop
+488	398970	0.001352	12	0xffffffc08040efbc	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::write::{{closure}}
+489	391503	0.001327	18	0xffffffc0803e95e8	os::fs::vfs::inode::InodeInner::update_modified_time
+490	385129	0.001305	17	0xffffffc0804294e8	<os::task::signal::SignalIntrFut as core::future::future::Future>::poll
+491	384578	0.001303	14	0xffffffc0802889de	os::task::task::TaskBlock::with_mut_sig_manager
+492	376479	0.001276	44	0xffffffc08032a0fe	os::fs::ext4_native::native::block_cache::BlockCache::try_discard_pending_block
+493	375744	0.001273	1	0xffffffc0802cbce6	<T as core::any::Any>::type_id
+494	375519	0.001272	9	0xffffffc0803e9b64	os::fs::vfs::inode::InodeInner::set_atime
+495	374930	0.001270	260	0xffffffc080240d5e	os::syscall::fs::sys_renameat2
+496	366762	0.001243	4	0xffffffc080416a0e	os::fs::page::page::Page::wait_ready
+497	361682	0.001226	86	0xffffffc08022feb2	os::syscall::fs::sys_mkdirat
+498	358287	0.001214	50	0xffffffc080403d26	os::fs::page::register_writeback_inode
+499	354972	0.001203	15	0xffffffc0803f6978	os::task::fs::FdTable::dup_with_bound
+500	354957	0.001203	21	0xffffffc0803cbf60	os::fs::ext4_native::native::mounted_needs_background_continue
+501	353605	0.001198	16	0xffffffc0802f8e00	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+502	352039	0.001193	31	0xffffffc0802e3a30	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+503	351453	0.001191	14	0xffffffc080212ee0	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+504	348999	0.001183	42	0xffffffc0802e53d8	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+505	339721	0.001151	13	0xffffffc0802f7a48	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+506	338063	0.001146	49	0xffffffc08022994a	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::find_leaf_edges_spanning_range
+507	334055	0.001132	44	0xffffffc0802d6fa8	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::truncate
+508	332316	0.001126	2	0xffffffc08040e642	core::ptr::drop_in_place<<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::read::{{closure}}>
+509	331266	0.001122	32	0xffffffc08026b67c	os::task::task::TaskBlock::with_mut_vm_space_tag
+510	325020	0.001101	6	0xffffffc08023f8e6	os::syscall::fs::check_inode_access_bits
+511	324618	0.001100	23	0xffffffc08042bd52	range_map::RangeMap<U,V,A>::is_range_free
+512	319592	0.001083	73	0xffffffc0802db1f8	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::remove
+513	317007	0.001074	10	0xffffffc080356868	os::fs::vfs::file::File::poll_with_waker::{{closure}}
+514	314314	0.001065	31	0xffffffc08028a6fc	os::task::task::TaskBlock::with_cwd
+515	313110	0.001061	1	0xffffffc0802cbd36	<T as downcast_rs::Downcast>::as_any
+516	308674	0.001046	4	0xffffffc08042a7ca	<os::drivers::block::mmio_blk::VirtIOMMIOBlock as os::devices::BlockDevice>::write_block_owned_async
+517	305597	0.001035	69	0xffffffc0802bd412	os::mm::vm::uvm::UserAddrSpace::reset_heap_break
+518	303651	0.001029	60	0xffffffc0803208d8	os::fs::ext4_native::native::block_cache::BlockCache::modify_block
+519	296548	0.001005	37	0xffffffc080355608	<os::fs::pipefs::PipeSendFut as core::future::future::Future>::poll
+520	293576	0.000995	45	0xffffffc080355a54	<os::fs::pipefs::PipeRecvFut as core::future::future::Future>::poll
+521	293376	0.000994	2	0xffffffc0802a1f84	async_task::raw::RawTask<F,T,S,M>::clone_waker
+522	289236	0.000980	18	0xffffffc08043c9be	xmas_elf::program::parse_program_header
+523	288477	0.000977	74	0xffffffc08035d052	os::syscall::misc::sys_prctl
+524	278290	0.000943	17	0xffffffc0803eae54	<dyn os::fs::vfs::inode::Inode>::access
+525	275714	0.000934	28	0xffffffc0803efaa2	os::fs::devfs::urandom::CsRng::fill_buf
+526	275060	0.000932	26	0xffffffc0803b6974	os::syscall::sche::sys_sched_getaffinity
+527	274560	0.000930	4	0xffffffc08044c4ba	alloc::string::String::from_utf8_lossy
+528	271562	0.000920	42	0xffffffc0802bc086	os::mm::vm::uvm::UserAddrSpace::map_elf
+529	270864	0.000918	8	0xffffffc0802cf44c	os::fs::ext4_native::native::inode::Ext4NativeInode::namespace_live
+530	270296	0.000916	27	0xffffffc0803bea50	os::fs::vfs::dentry::Dentry::get_child
+531	269900	0.000915	5	0xffffffc0802e3574	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+532	264594	0.000897	3	0xffffffc0803a9c5a	core::ptr::drop_in_place<os::fs::ext4_native::native::inode::Ext4NativeInode::read_data_once_async::{{closure}}>
+533	262807	0.000891	40	0xffffffc0803ab2ec	<core::future::poll_fn::PollFn<F> as core::future::future::Future>::poll
+534	259858	0.000881	7	0xffffffc08022ae18	<T as alloc::slice::hack::ConvertVec>::to_vec
+535	257811	0.000874	7	0xffffffc0802e18aa	<alloc::vec::Vec<T,A> as core::ops::drop::Drop>::drop
+536	255114	0.000864	34	0xffffffc0802ce632	os::fs::ext4_native::native::inode::Ext4NativeInode::add_directory_entry_locked
+537	252833	0.000857	14	0xffffffc08042c9da	<async_task::runnable::WithInfo<F> as async_task::runnable::Schedule<M>>::schedule
+538	252044	0.000854	4	0xffffffc0802cf84c	os::fs::ext4_native::native::inode::Ext4NativeInode::inode_from_dirent
+539	246184	0.000834	16	0xffffffc0802bddb6	os::mm::vm::uvm::UserAddrSpace::build_child_from_cow
+540	244853	0.000830	37	0xffffffc08024eef2	os::syscall::process::sys_clone::{{closure}}
+541	240211	0.000814	13	0xffffffc08034a722	os::net::core_net::CorePerCpuNet::process_rx_queue
+542	239330	0.000811	1	0xffffffc08044e6d4	<str as core::fmt::Display>::fmt
+543	237581	0.000805	22	0xffffffc08021d806	alloc::collections::btree::split::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Owned,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::calc_split_length
+544	237457	0.000805	20	0xffffffc0802f99ec	alloc::collections::btree::map::BTreeMap<K,V,A>::remove
+545	234905	0.000796	20	0xffffffc0802f95c8	alloc::collections::btree::map::BTreeMap<K,V,A>::remove
+546	233050	0.000790	13	0xffffffc0802a4880	async_task::raw::RawTask<F,T,S,M>::wake
+547	233002	0.000790	2	0xffffffc080356fd2	<os::fs::pipefs::PipeFileObj as os::fs::vfs::file::File>::inode
+548	232114	0.000787	9	0xffffffc08034d9c4	os::net::core_net::CorePerCpuNet::drain_events
+549	226730	0.000768	20	0xffffffc080434c94	os::utils::ring_buffer::RingBuffer::write
+550	220915	0.000749	19	0xffffffc0803f0cda	os::fs::ext4_native::native::directory::try_add_entry_existing
+551	218619	0.000741	13	0xffffffc08034ab02	os::net::core_net::CorePerCpuNet::process_loopback
+552	217158	0.000736	63	0xffffffc080413a94	os::fs::utils::ExecFileReader::new
+553	216096	0.000732	1	0xffffffc080350bc6	<T as core::any::Any>::type_id
+554	215862	0.000731	18	0xffffffc0802180f8	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+555	214535	0.000727	20	0xffffffc0803ce7de	os::fs::ext4_native::native::Ext4FileSystem::evict_inode
+556	212016	0.000718	158	0xffffffc08029ad72	os::task::task::TaskBlock::exec::{{closure}}
+557	211572	0.000717	3	0xffffffc0803ae810	<os::timer::timer::Timer::new_waker_timer::WakerData as os::timer::timer::TimerEvent>::callback
+558	210598	0.000714	59	0xffffffc0802c0c70	os::mm::vm::uvm::UserAddrSpace::move_mmap_area
+559	208730	0.000707	20	0xffffffc080434b2c	os::utils::ring_buffer::RingBuffer::read
+560	207537	0.000703	12	0xffffffc0803bde2a	os::fs::vfs::dentry::Dentry::inode
+561	206174	0.000699	171	0xffffffc08028f8c8	<core::pin::Pin<P> as core::future::future::Future>::poll
+562	205577	0.000697	33	0xffffffc080388354	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::remove_child
+563	205530	0.000696	10	0xffffffc080281fa2	os::task::task::TaskBlock::with_mut_fd_table
+564	204929	0.000694	48	0xffffffc08031b886	alloc::sync::Arc<T,A>::drop_slow
+565	203580	0.000690	16	0xffffffc08043096c	<os::timer::timed_task::TimedTaskFut<F> as core::future::future::Future>::poll
+566	203085	0.000688	13	0xffffffc08033ff1e	<os::syscall::io::PPollFuture as core::future::future::Future>::poll
+567	202100	0.000685	25	0xffffffc08041ae7e	os::task::manager::TaskTable::add_task
+568	201784	0.000684	5	0xffffffc08024af6a	core::ptr::drop_in_place<os::syscall::fs::write_user_to_file::{{closure}}>
+569	201256	0.000682	17	0xffffffc08022db54	os::syscall::fs::sys_lseek
+570	199560	0.000676	1	0xffffffc0802bbac0	<alloc::string::String as core::fmt::Display>::fmt
+571	193578	0.000656	4	0xffffffc080248ebc	core::ptr::drop_in_place<os::task::signal::interruptible_await<core::pin::Pin<alloc::boxed::Box<dyn core::future::future::Future+Output = core::result::Result<usize,os::syscall::sys_error::SysError>+core::marker::Send>>>::{{closure}}>
+572	193532	0.000656	9	0xffffffc080359e80	<alloc::vec::into_iter::IntoIter<T,A> as core::ops::drop::Drop>::drop
+573	191688	0.000650	4	0xffffffc08024936e	core::ptr::drop_in_place<os::syscall::fs::sys_write::{{closure}}>
+574	191181	0.000648	23	0xffffffc08022a080	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::find_leaf_edges_spanning_range
+575	190954	0.000647	25	0xffffffc0802f23ac	os::fs::ext4_native::native::extent::validate_leaf
+576	190510	0.000646	20	0xffffffc080267c0a	os::task::task::ThreadSet::push_admitted
+577	188930	0.000640	9	0xffffffc08034c2da	os::net::core_net::CorePerCpuNet::process_pending_egress
+578	184587	0.000625	18	0xffffffc0802829b6	os::task::task::TaskBlock::with_mut_fd_table
+579	183766	0.000623	8	0xffffffc08039b4dc	alloc::collections::btree::map::entry::Entry<K,V,A>::or_insert
+580	183182	0.000621	6	0xffffffc08023f9a8	os::syscall::fs::check_directory_search_access
+581	182584	0.000619	14	0xffffffc08031cb60	os::fs::ext4_native::native::bitmap::try_alloc_inode_in_group::{{closure}}
+582	181632	0.000615	9	0xffffffc0803ed9b2	alloc::raw_vec::RawVec<T,A>::grow_one
+583	180213	0.000611	20	0xffffffc0802f3208	os::fs::ext4_native::native::extent::release_ranges
+584	180080	0.000610	1	0xffffffc080350c7e	<T as downcast_rs::Downcast>::as_any
+585	172076	0.000583	130	0xffffffc0802dbfbe	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::rename
+586	171977	0.000583	2	0xffffffc080353f00	os::fs::vfs::inode::Inode::inode_type
+587	171931	0.000583	12	0xffffffc080435c3c	os::net::arp::cache::ArpCache::lookup
+588	170583	0.000578	4	0xffffffc080248a62	core::ptr::drop_in_place<os::fs::ext4_native::native::block_cache::BlockCache::submit_runs_async::{{closure}}::{{closure}}>
+589	168234	0.000570	4	0xffffffc0803779bc	os::syscall::uaccess::fd_file
+590	166211	0.000563	27	0xffffffc0802d5346	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache_read_at
+591	165213	0.000560	20	0xffffffc0802cee5c	os::fs::ext4_native::native::inode::Ext4NativeInode::adjust_directory_nlink
+592	164211	0.000556	15	0xffffffc0802f2e30	os::fs::ext4_native::native::extent::planned_leaf_removals
+593	163282	0.000553	61	0xffffffc080279fae	os::task::signal::<impl os::task::task::TaskBlock>::recv_sigs_process_level
+594	162947	0.000552	16	0xffffffc0802f93b6	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+595	158565	0.000537	3	0xffffffc08040ef5a	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::write
+596	156456	0.000530	3	0xffffffc08024871a	core::ptr::drop_in_place<os::fs::ext4_native::native::block_cache::BlockCache::flush_some_async_scoped::{{closure}}>
+597	155899	0.000528	3	0xffffffc080357620	<os::fs::pipefs::PipeFileObj as os::fs::vfs::file::File>::read
+598	153843	0.000521	12	0xffffffc08036fecc	os::net::conn_shard::ConnBucket::for_each_egress_pending
+599	152848	0.000518	4	0xffffffc08022a3f0	core::ptr::drop_in_place<core::option::Option<alloc::vec::Vec<alloc::sync::Arc<dyn os::fs::vfs::dentry::Dentry>>>>
+600	150501	0.000510	106	0xffffffc0802bc608	os::mm::vm::uvm::UserAddrSpace::from_elf
+601	145974	0.000495	17	0xffffffc0803464d4	os::syscall::process::clone_finalize
+602	145071	0.000492	3	0xffffffc080356810	os::fs::vfs::file::File::poll_with_waker
+603	143451	0.000486	14	0xffffffc0803860ae	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::set_inode
+604	141989	0.000481	28	0xffffffc0802fc928	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+605	140966	0.000478	15	0xffffffc08044e91c	core::slice::memchr::memrchr
+606	140954	0.000478	24	0xffffffc0802e2e34	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+607	140905	0.000477	55	0xffffffc08027ab0e	os::task::signal::<impl os::task::task::TaskBlock>::wake_process_waiters
+608	140583	0.000476	36	0xffffffc0803d91b0	os::fs::page::cache::FilePageCache::get_or_fill_ra
+609	138091	0.000468	4	0xffffffc08032e352	core::ptr::drop_in_place<os::drivers::block::multiflight::SmpVirtIOBlock<virtio_drivers::transport::mmio::MmioTransport>::write_blocks_owned_async::{{closure}}>
+610	137916	0.000467	6	0xffffffc0802e09a8	alloc::vec::Vec<T,A>::resize
+611	136422	0.000462	19	0xffffffc080410afa	os::fs::ext4_native::native::bitmap::free_inode
+612	136170	0.000461	32	0xffffffc0803bc49a	<os::fs::procfs::selfdir::proc_root::ProcRootDentry as os::fs::vfs::dentry::Dentry>::get_child
+613	131820	0.000447	4	0xffffffc0802d5f24	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache_read_at_async
+614	130940	0.000444	27	0xffffffc080277c7a	os::task::task::TaskBlock::finish_scheduler_exit
+615	130784	0.000443	44	0xffffffc08024066c	os::syscall::fs::sys_faccessat2
+616	129843	0.000440	12	0xffffffc080389a3e	os::fs::vfs::dentry::Dentry::children
+617	126419	0.000428	24	0xffffffc080414238	os::fs::utils::read_exact
+618	126394	0.000428	18	0xffffffc0802f505e	<alloc::collections::btree::map::Keys<K,V> as core::iter::traits::iterator::Iterator>::next
+619	124986	0.000424	28	0xffffffc08023df82	os::syscall::fs::sys_ioctl
+620	124576	0.000422	23	0xffffffc0802c9108	alloc::collections::vec_deque::VecDeque<T,A>::retain_mut
+621	124357	0.000421	16	0xffffffc0802f94c8	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+622	123630	0.000419	16	0xffffffc0802f9096	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+623	123225	0.000418	3	0xffffffc08035838c	<os::fs::pipefs::PipeFileObj as os::fs::vfs::file::File>::write
+624	120232	0.000407	46	0xffffffc080223148	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+625	119768	0.000406	9	0xffffffc08032e986	os::drivers::block::multiflight::IoRequest::set_sync_cpu
+626	119292	0.000404	20	0xffffffc080215d62	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+627	118296	0.000401	9	0xffffffc08031c856	core::ptr::drop_in_place<[core::option::Option<core::pin::Pin<alloc::boxed::Box<dyn core::future::future::Future+Output = core::result::Result<(),os::devices::DeviceErr>+core::marker::Send>>>; 8]>
+628	117921	0.000400	12	0xffffffc0802844e8	os::task::task::TaskBlock::with_mut_fd_table
+629	117090	0.000397	20	0xffffffc080265340	os::task::schedule::spawn_user_task
+630	116494	0.000395	9	0xffffffc08022dcf2	os::syscall::fs::sys_getcwd
+631	116270	0.000394	14	0xffffffc080446470	hal::component::console::console_write_bytes
+632	116057	0.000393	5	0xffffffc08034ae6c	os::net::core_net::CorePerCpuNet::process_timers
+633	116057	0.000393	4	0xffffffc08042889e	os::net::timer_wheel::TimingWheel::check_expired
+634	114960	0.000390	6	0xffffffc080348f74	os::syscall::process::sys_brk
+635	114266	0.000387	12	0xffffffc0803edee0	alloc::raw_vec::RawVec<T,A>::grow_one
+636	114116	0.000387	20	0xffffffc0803d73e8	<os::fs::page::cache::FilePageCache as core::ops::drop::Drop>::drop
+637	113063	0.000383	10	0xffffffc0802fa23a	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::clone::Clone>::clone::clone_subtree
+638	112024	0.000380	17	0xffffffc08043e404	xmas_elf::program::ProgramHeader::get_type
+639	111076	0.000376	4	0xffffffc0803514d2	core::ptr::drop_in_place<os::fs::pipefs::PipeSendFut>
+640	110838	0.000376	14	0xffffffc0802c7786	os::mm::vm::uvm::PageMapper::map_private_file
+641	110160	0.000373	14	0xffffffc08038f8de	os::syscall::futex::sys_set_robust_list
+642	109619	0.000371	14	0xffffffc08042caf8	<async_task::runnable::WithInfo<F> as async_task::runnable::Schedule<M>>::schedule
+643	108105	0.000366	16	0xffffffc08021355c	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+644	107058	0.000363	2	0xffffffc08040e73a	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::readable
+645	104441	0.000354	14	0xffffffc0803752e6	os::syscall::mm::sys_madvise
+646	102724	0.000348	11	0xffffffc0802f486e	os::fs::ext4_native::native::extent::truncate_to
+647	100133	0.000339	24	0xffffffc080220f00	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+648	98394	0.000333	7	0xffffffc08042c29e	range_map::RangeMap<U,V,A>::get_mut
+649	97656	0.000331	23	0xffffffc0803c0e6a	os::mm::allocator::frame_allocator::remaining_frames
+650	94467	0.000320	26	0xffffffc080356470	os::fs::pipefs::make_pipe
+651	94237	0.000319	88	0xffffffc080207e4e	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+652	92352	0.000313	25	0xffffffc080359fec	os::syscall::misc::write_user_struct
+653	91332	0.000309	10	0xffffffc08034a4b8	os::task::task::TaskBlock::get_vm_space_arc
+654	90891	0.000308	11	0xffffffc08040f81c	os::fs::vfs::file::File::seek
+655	90620	0.000307	7	0xffffffc0803d18a0	os::mm::user::UserMutSlice<T>::ensure_write_with_lock
+656	90522	0.000307	2	0xffffffc080350cc6	core::ptr::drop_in_place<<os::fs::pipefs::PipeFileObj as os::fs::vfs::file::File>::read::{{closure}}>
+657	89100	0.000302	10	0xffffffc08035f540	os::task::task::TaskBlock::get_vm_space_arc
+658	88320	0.000299	11	0xffffffc08039972e	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::relocate_frames
+659	87246	0.000296	1	0xffffffc080384dfe	<os::fs::ext4_native::dentry::Ext4Dentry as os::fs::vfs::dentry::Dentry>::dentry_inner
+660	86478	0.000293	11	0xffffffc0802d4392	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::read_page_at
+661	82044	0.000278	12	0xffffffc0802dea3c	<os::fs::ext4_native::native::inode::Ext4NativeInode as core::ops::drop::Drop>::drop
+662	81870	0.000277	3	0xffffffc0802b9cda	os::net::backend::tcp_ops::<impl os::net::backend::NetBackend for os::net::backend::net_impl::NetBackendImpl>::poll
+663	81042	0.000275	36	0xffffffc08035a652	os::syscall::misc::sys_getrandom
+664	80595	0.000273	2	0xffffffc080350ec2	core::ptr::drop_in_place<<os::fs::pipefs::PipeFileObj as os::fs::vfs::file::File>::poll_with_waker::{{closure}}>
+665	80484	0.000273	23	0xffffffc080279aa6	os::task::signal::<impl os::task::task::TaskBlock>::recv_sigs
+666	79890	0.000271	12	0xffffffc080434e1a	os::task::tid::tid_alloc
+667	79153	0.000268	13	0xffffffc0802a254c	async_task::raw::RawTask<F,T,S,M>::wake_by_ref
+668	79011	0.000268	49	0xffffffc08028573c	os::task::task::TaskBlock::with_thread_group
+669	78572	0.000266	9	0xffffffc0803d77d4	os::fs::page::cache::FilePageCache::lock_mmap_truncate
+670	77875	0.000264	5	0xffffffc08040d3b8	os::fs::vfs::file::File::inode
+671	76430	0.000259	8	0xffffffc08030331e	<os::utils::async_utils::DualSelect<T1,T2,F1,F2> as core::future::future::Future>::poll
+672	76320	0.000259	15	0xffffffc080415ba8	core::str::iter::SplitInternal<P>::next_back
+673	74403	0.000252	49	0xffffffc08023ffe4	os::syscall::fs::sys_faccessat
+674	74370	0.000252	28	0xffffffc0802319c2	os::syscall::fs::sys_pipe2
+675	73458	0.000249	13	0xffffffc0802d074e	os::fs::ext4_native::native::inode::Ext4NativeInode::flush_dirty_pages
+676	71550	0.000242	2	0xffffffc080350dc0	core::ptr::drop_in_place<<os::fs::pipefs::PipeFileObj as os::fs::vfs::file::File>::write::{{closure}}>
+677	71280	0.000242	11	0xffffffc0803b7ea4	os::task::task::TaskBlock::get_vm_space_arc
+678	71136	0.000241	18	0xffffffc0803f1d66	os::fs::ext4_native::native::directory::init_dir_block
+679	70587	0.000239	5	0xffffffc08042c22a	range_map::RangeMap<U,V,A>::get
+680	70133	0.000238	12	0xffffffc080268970	os::task::task::TaskBlock::enter_thread_clone
+681	69984	0.000237	5	0xffffffc0803cdd84	os::fs::ext4_native::native::Ext4FileSystem::find_entry
+682	68600	0.000232	5	0xffffffc0803d1618	os::mm::user::UserMutSlice<T>::ensure_read_with_lock
+683	68086	0.000231	60	0xffffffc0803a8a58	os::syscall::signal::sys_rt_sigreturn
+684	67698	0.000229	21	0xffffffc0803560f6	<os::fs::pipefs::PipeFileObj as core::ops::drop::Drop>::drop
+685	66780	0.000226	14	0xffffffc08041630e	os::utils::path::abs_path_to_name
+686	66399	0.000225	41	0xffffffc080224db2	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+687	66378	0.000225	5	0xffffffc0802cc442	alloc::fmt::format
+688	65880	0.000223	4	0xffffffc0802e303c	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+689	65088	0.000221	2	0xffffffc0802a1eb2	async_task::raw::RawTask<F,T,S,M>::clone_waker
+690	64890	0.000220	10	0xffffffc08026e92a	os::task::task::TaskBlock::set_waker
+691	63322	0.000215	6	0xffffffc0802a5b44	core::ptr::drop_in_place<os::task::schedule::UserTaskFut<os::task::schedule::run_tasks::{{closure}}>>
+692	63036	0.000214	9	0xffffffc08026ee16	os::task::task::TaskBlock::take_waker
+693	61587	0.000209	7	0xffffffc0803eb148	os::fs::vfs::inode::InodeInner::set_mode
+694	61258	0.000208	15	0xffffffc0802e0a40	alloc::vec::Vec<T,A>::dedup_by
+695	60259	0.000204	6	0xffffffc08039babe	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+696	59103	0.000200	2	0xffffffc080350e84	core::ptr::drop_in_place<<os::fs::pipefs::PipeFileObj as os::fs::vfs::file::File>::base_poll::{{closure}}>
+697	58152	0.000197	64	0xffffffc0803755a8	os::syscall::mm::sys_mremap
+698	58071	0.000197	6	0xffffffc08031c676	alloc::sync::Arc<T,A>::drop_slow
+699	58000	0.000197	30	0xffffffc08042d090	<os::fs::procfs::selfdir::maps::Maps as os::fs::tmpfs::inode::InodeContent>::serialize
+700	57884	0.000196	10	0xffffffc08028ad06	os::task::task::TaskBlock::with_cwd
+701	57425	0.000195	40	0xffffffc0803c0644	<os::fs::tmpfs::dentry::TmpDentry as os::fs::vfs::dentry::Dentry>::load_child_dentry
+702	57141	0.000194	1	0xffffffc08040f80a	os::fs::vfs::file::File::set_pos
+703	57141	0.000194	1	0xffffffc08040f7f8	os::fs::vfs::file::File::pos
+704	56897	0.000193	25	0xffffffc0802e1a54	<core::str::iter::Split<P> as core::iter::traits::iterator::Iterator>::next
+705	56369	0.000191	13	0xffffffc0803d8df8	os::fs::page::cache::FilePageCache::get_or_fill_with_status
+706	56160	0.000190	1	0xffffffc0802d1c26	os::fs::ext4_native::native::inode::Ext4NativeInode::create_impl::{{closure}}
+707	55454	0.000188	9	0xffffffc080267754	<os::task::task::CloneTicket as core::ops::drop::Drop>::drop
+708	55434	0.000188	6	0xffffffc08039c95a	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+709	55434	0.000188	6	0xffffffc08039bcd8	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+710	54672	0.000185	19	0xffffffc080351a36	os::fs::vfs::dentry::Dentry::set_inode
+711	54117	0.000183	1	0xffffffc0802deecc	os::fs::vfs::inode::Inode::magic_link_target
+712	53969	0.000183	16	0xffffffc0802f97e0	alloc::collections::btree::map::BTreeMap<K,V,A>::remove
+713	53850	0.000182	7	0xffffffc0802a4fdc	async_task::raw::RawTask<F,T,S,M>::wake
+714	53614	0.000182	26	0xffffffc0802f2266	os::fs::ext4_native::native::extent::claim_physical_range
+715	53235	0.000180	3	0xffffffc0802cbf6e	core::ptr::drop_in_place<<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::cache_read_at_async::{{closure}}>
+716	53026	0.000180	14	0xffffffc08023fe84	os::syscall::fs::check_dentry_access
+717	52928	0.000179	27	0xffffffc0802e04a8	alloc::vec::Vec<T,A>::retain_mut
+718	52681	0.000179	9	0xffffffc08042270e	os::signal::manager::SignalState::receive
+719	52172	0.000177	53	0xffffffc0803d9f1e	os::fs::page::cache::FilePageCache::truncate
+720	50046	0.000170	46	0xffffffc0803033c4	<os::utils::async_utils::DualSelect<T1,T2,F1,F2> as core::future::future::Future>::poll
+721	49240	0.000167	7	0xffffffc08022b030	alloc::raw_vec::RawVecInner<A>::with_capacity_in
+722	49166	0.000167	10	0xffffffc080311e98	core::slice::sort::shared::smallsort::insertion_sort_shift_left
+723	49033	0.000166	24	0xffffffc080222726	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+724	48516	0.000164	6	0xffffffc0803463aa	os::syscall::process::sys_exit
+725	48009	0.000163	6	0xffffffc080234cc2	os::syscall::fs::sys_unlinkat::{{closure}}
+726	46700	0.000158	20	0xffffffc08035aae0	os::syscall::misc::sys_prlimit64
+727	46651	0.000158	42	0xffffffc0803483d6	os::syscall::process::reap_waited_child
+728	46160	0.000156	3	0xffffffc0802ca576	alloc::collections::vec_deque::VecDeque<T,A>::grow
+729	45770	0.000155	7	0xffffffc0803d1690	os::mm::user::UserMutSlice<T>::ensure_read_with_lock
+730	45403	0.000154	40	0xffffffc08020ca18	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+731	45254	0.000153	13	0xffffffc0802f5114	<alloc::collections::btree::map::Values<K,V> as core::iter::traits::iterator::Iterator>::next
+732	45220	0.000153	4	0xffffffc080356ffe	<os::fs::pipefs::PipeFileObj as os::fs::vfs::file::File>::ioctl
+733	45054	0.000153	15	0xffffffc0803072ac	os::net::socket::Socket::new
+734	44837	0.000152	59	0xffffffc08023765a	os::syscall::fs::sys_utimensat
+735	44754	0.000152	44	0xffffffc080293d1e	<core::pin::Pin<P> as core::future::future::Future>::poll
+736	44469	0.000151	3	0xffffffc0802f54b4	<alloc::collections::btree::map::IntoValues<K,V,A> as core::iter::traits::iterator::Iterator>::next
+737	44184	0.000150	1	0xffffffc0803bfd7e	os::fs::vfs::dentry::Dentry::is_negative
+738	43354	0.000147	12	0xffffffc080436f8e	os::mm::vm::kvm::riscv64::user_space_from_kernel_snapshot
+739	43176	0.000146	6	0xffffffc08022ac78	core::iter::traits::iterator::Iterator::try_fold
+740	43013	0.000146	6	0xffffffc08039c232	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+741	42931	0.000145	14	0xffffffc080351204	core::ptr::drop_in_place<os::fs::pipefs::PipeRecvFut>
+742	42588	0.000144	45	0xffffffc080231038	os::syscall::fs::sys_chdir
+743	42549	0.000144	33	0xffffffc0804143b0	<os::net::socketpair::SocketPairReadFuture as core::future::future::Future>::poll
+744	41965	0.000142	10	0xffffffc08040df94	<os::fs::tmpfs::file::TmpFile as os::fs::vfs::file::File>::read::{{closure}}
+745	41840	0.000142	1	0xffffffc08042a6a6	<os::drivers::block::mmio_blk::VirtIOMMIOBlock as os::devices::BlockDevice>::direct_read_block
+746	41595	0.000141	29	0xffffffc08029ef3c	os::task::signal::interruptible_await::{{closure}}
+747	41520	0.000141	5	0xffffffc080438fc4	os::fs::ext4_native::native::group_desc::write_group_desc
+748	41272	0.000140	1	0xffffffc08040e6ba	core::ptr::drop_in_place<<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::write::{{closure}}>
+749	41220	0.000140	13	0xffffffc08022dea6	os::syscall::fs::sys_dup3
+750	39800	0.000135	6	0xffffffc08024b2ee	alloc::vec::Vec<T>::with_capacity
+751	39390	0.000133	10	0xffffffc0802840c2	os::task::task::TaskBlock::with_mut_fd_table
+752	39114	0.000133	5	0xffffffc0802f4762	os::fs::ext4_native::native::extent::free_all_extents
+753	38998	0.000132	18	0xffffffc0802292ba	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::find_leaf_edges_spanning_range
+754	38934	0.000132	2	0xffffffc0802fb1b4	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+755	38798	0.000131	26	0xffffffc0804153f2	os::net::socketpair::SocketPairConnection::close
+756	38590	0.000131	5	0xffffffc0802e1660	<alloc::vec::Vec<T,A> as core::ops::drop::Drop>::drop
+757	38295	0.000130	1	0xffffffc08043c65a	<&T as core::fmt::Display>::fmt
+758	38295	0.000130	1	0xffffffc0802cc558	<alloc::string::String as core::fmt::Display>::fmt
+759	37965	0.000129	23	0xffffffc080229038	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::find_leaf_edges_spanning_range
+760	37738	0.000128	11	0xffffffc0804502ae	core::fmt::num::imp::<impl u64>::_fmt
+761	37696	0.000128	9	0xffffffc080356b9a	os::fs::vfs::file::File::set_flags
+762	37414	0.000127	32	0xffffffc080277436	os::task::task::TaskBlock::do_group_exit
+763	37206	0.000126	8	0xffffffc0802cc068	core::ptr::drop_in_place<os::fs::ext4_native::native::inode::Ext4NativeInode>
+764	37088	0.000126	17	0xffffffc0802c80b4	<os::mm::vm::uvm::FileBackedFiller as os::mm::vm::uvm::LazyRegionFiller>::handle_lazy_page_fault
+765	36591	0.000124	12	0xffffffc0803edd54	alloc::raw_vec::RawVec<T,A>::grow_one
+766	36432	0.000123	16	0xffffffc0803f1c08	os::fs::ext4_native::native::directory::is_empty_dir
+767	36380	0.000123	3	0xffffffc0803457fa	os::syscall::process::sys_gettid
+768	36359	0.000123	15	0xffffffc08034c6de	os::net::core_net::CorePerCpuNet::reap_orphans
+769	36001	0.000122	5	0xffffffc0802e1460	<alloc::vec::Vec<T,A> as core::ops::drop::Drop>::drop
+770	35044	0.000119	36	0xffffffc080285d50	os::task::task::TaskBlock::with_thread_group
+771	34710	0.000118	2	0xffffffc0803a1d52	os::fs::vfs::inode::Inode::inode_type
+772	34580	0.000117	10	0xffffffc0803f6b5a	os::task::fs::FdTable::dup3
+773	32913	0.000112	5	0xffffffc08035545a	<os::fs::pipefs::PipeInode as os::fs::vfs::inode::Inode>::getattr
+774	32487	0.000110	2	0xffffffc0803a1d34	os::fs::vfs::inode::Inode::inode_type
+775	32436	0.000110	2	0xffffffc0802f60de	alloc::collections::btree::map::BTreeMap<K,V,A>::get
+776	32234	0.000109	15	0xffffffc08043d1ae	xmas_elf::header::parse_header
+777	31250	0.000106	2	0xffffffc08043d152	<os::timer::ffi::TimeSpec as core::convert::Into<core::time::Duration>>::into
+778	30872	0.000105	10	0xffffffc0802e0296	alloc::vec::Vec<T,A>::retain_mut
+779	30791	0.000104	26	0xffffffc0803a9758	os::syscall::signal::sys_tgkill
+780	30638	0.000104	27	0xffffffc08028158a	os::task::task::TaskBlock::with_mut_fd_table
+781	30113	0.000102	16	0xffffffc0803ff68a	<core::iter::adapters::map::Map<I,F> as core::iter::traits::iterator::Iterator>::try_fold
+782	30048	0.000102	10	0xffffffc080226b52	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+783	29975	0.000102	7	0xffffffc08040d0f8	os::fs::tmpfs::file::dispatch_read
+784	29964	0.000102	10	0xffffffc080227e08	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+785	29592	0.000100	12	0xffffffc0802c7fa0	os::mm::vm::uvm::PageMapper::map_shared_file_page
+786	29417	0.000100	8	0xffffffc0803a6780	<os::fs::tmpfs::inode::TmpSysInode as os::fs::vfs::inode::Inode>::read_at
+787	29400	0.000100	2	0xffffffc0802fbf9e	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+788	29076	0.000099	38	0xffffffc080347d1e	os::syscall::process::find_waitable_child
+789	28956	0.000098	10	0xffffffc0803ee068	alloc::raw_vec::RawVec<T,A>::grow_one
+790	28407	0.000096	2	0xffffffc08024a9b4	core::ptr::drop_in_place<os::syscall::process::sys_clone3::{{closure}}>
+791	28086	0.000095	12	0xffffffc08026c31c	os::task::task::TaskBlock::parent
+792	27666	0.000094	3	0xffffffc08039c7e4	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+793	27380	0.000093	11	0xffffffc0803b99d2	os::fs::vfs::dentry::Dentry::inode
+794	27126	0.000092	13	0xffffffc0803be830	os::fs::vfs::dentry::Dentry::children
+795	26888	0.000091	32	0xffffffc080201636	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+796	26880	0.000091	6	0xffffffc0802c390c	os::mm::vm::uvm::UserAddrSpace::handle_page_fault
+797	26865	0.000091	5	0xffffffc0802493ee	core::ptr::drop_in_place<os::syscall::io::sys_ppoll::{{closure}}>
+798	26370	0.000089	1	0xffffffc0802f485c	os::fs::ext4_native::native::extent::free_all_extents::{{closure}}
+799	26338	0.000089	20	0xffffffc0802c0960	os::mm::vm::uvm::UserAddrSpace::resize_mmap_in_place
+800	26310	0.000089	15	0xffffffc080350f42	core::ptr::drop_in_place<os::fs::pipefs::PipeInode>
+801	25728	0.000087	8	0xffffffc0803510da	core::ptr::drop_in_place<os::fs::pipefs::PipeDentry>
+802	25438	0.000086	18	0xffffffc08026cf66	os::task::task::TaskBlock::remove_child
+803	25434	0.000086	9	0xffffffc08028695a	os::task::task::TaskBlock::with_thread_group
+804	25152	0.000085	20	0xffffffc080389ec8	os::fs::vfs::dentry::Dentry::move_to
+805	25060	0.000085	15	0xffffffc08027f598	os::task::task::TaskBlock::with_fd_table
+806	25036	0.000085	2	0xffffffc0802d6f8e	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::create_known_absent
+807	24552	0.000083	1	0xffffffc08038a23e	os::fs::vfs::dentry::Dentry::is_disconnected
+808	24192	0.000082	9	0xffffffc080268188	os::task::task::TaskBlock::pgid
+809	24027	0.000081	6	0xffffffc080319b08	alloc::sync::Arc<T,A>::drop_slow
+810	23088	0.000078	7	0xffffffc0802e5e50	<u8 as alloc::vec::spec_from_elem::SpecFromElem>::from_elem
+811	22972	0.000078	5	0xffffffc0802e0000	os::timer::get_current_realtime
+812	22566	0.000076	14	0xffffffc08043065c	<os::timer::timed_task::TimedTaskFut<F> as core::future::future::Future>::poll
+813	22512	0.000076	4	0xffffffc08035119c	core::ptr::drop_in_place<os::fs::pipefs::PipeFileObj>
+814	22365	0.000076	22	0xffffffc08041c2ac	os::task::manager::PgrpTable::add_task_to_group
+815	22302	0.000076	10	0xffffffc0803a0f0e	os::fs::vfs::file::File::poll_with_waker::{{closure}}
+816	22233	0.000075	11	0xffffffc0802f5282	<alloc::collections::btree::map::Values<K,V> as core::iter::traits::iterator::Iterator>::next
+817	22137	0.000075	6	0xffffffc08043c91a	<os::fs::procfs::selfdir::statm::Statm as os::fs::tmpfs::inode::InodeContent>::serialize
+818	21888	0.000074	8	0xffffffc0803c036a	<os::fs::tmpfs::dentry::TmpDentry as os::fs::vfs::dentry::Dentry>::open
+819	21753	0.000074	15	0xffffffc0802fb024	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+820	21648	0.000073	13	0xffffffc080211580	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+821	21241	0.000072	37	0xffffffc08041c968	os::task::manager::PgrpTable::remove
+822	21120	0.000072	8	0xffffffc080415a6e	os::net::socketpair::make_socketpair::{{closure}}
+823	21076	0.000071	10	0xffffffc0802280b4	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+824	20789	0.000070	12	0xffffffc08031cea8	os::fs::ext4_native::native::bitmap::commit_pending_free_group::{{closure}}
+825	20640	0.000070	16	0xffffffc08041587e	os::net::socketpair::make_socketpair
+826	20638	0.000070	3	0xffffffc08044c8e6	alloc::sync::arcinner_layout_for_value_layout
+827	20474	0.000069	5	0xffffffc0803cd442	os::fs::ext4_native::native::Ext4FileSystem::snapshot_group_of_inode
+828	20450	0.000069	2	0xffffffc0802fb4ce	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+829	19985	0.000068	37	0xffffffc08024f230	os::syscall::process::wait_common::{{closure}}
+830	19800	0.000067	19	0xffffffc08040a05c	<os::fs::procfs::selfdir::exe::ExeInode as os::fs::vfs::inode::Inode>::readlink
+831	19775	0.000067	18	0xffffffc0802e3874	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+832	19769	0.000067	23	0xffffffc0803ff75c	<core::iter::adapters::map::Map<I,F> as core::iter::traits::iterator::Iterator>::try_fold
+833	19536	0.000066	6	0xffffffc080448008	<hal::component::signal::riscv64::UContext as hal::component::signal::UContextHal>::save_current_context
+834	18955	0.000064	18	0xffffffc08033a752	os::fs::devfs::loop_dev::cleanup_loop_device_on_task_exit
+835	18614	0.000063	7	0xffffffc0802bb99e	<T as alloc::slice::hack::ConvertVec>::to_vec
+836	17952	0.000061	8	0xffffffc0803a6826	<os::fs::tmpfs::inode::TmpSysInode as os::fs::vfs::inode::Inode>::getattr
+837	17544	0.000059	1	0xffffffc0803bb924	os::fs::vfs::dentry::Dentry::is_negative
+838	17479	0.000059	12	0xffffffc0802bbae2	<core::str::pattern::CharSearcher as core::str::pattern::ReverseSearcher>::next_match_back
+839	17461	0.000059	12	0xffffffc080347f96	os::syscall::process::find_waitable_child::{{closure}}
+840	17440	0.000059	9	0xffffffc08040d5ec	os::fs::vfs::file::File::flags
+841	17284	0.000059	14	0xffffffc0803126bc	core::ptr::drop_in_place<os::net::socket::Socket>
+842	17178	0.000058	12	0xffffffc08042e7c8	os::mm::asid::alloc_asid
+843	17178	0.000058	8	0xffffffc08031a894	alloc::sync::Arc<T,A>::drop_slow
+844	16895	0.000057	3	0xffffffc08040df32	<os::fs::tmpfs::file::TmpFile as os::fs::vfs::file::File>::read
+845	16861	0.000057	13	0xffffffc0802faa64	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+846	16767	0.000057	8	0xffffffc080345748	os::syscall::process::sys_getpid
+847	16758	0.000057	10	0xffffffc080227d3a	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+848	16730	0.000057	20	0xffffffc0802e5850	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+849	16483	0.000056	9	0xffffffc08026c738	os::task::task::TaskBlock::children
+850	16428	0.000056	8	0xffffffc0802f61fe	alloc::collections::btree::map::BTreeMap<K,V,A>::append
+851	16072	0.000054	6	0xffffffc08026673a	os::timer::get_current_realtime
+852	16023	0.000054	31	0xffffffc0802c2b76	os::mm::vm::uvm::UserAddrSpace::invalidate_file_mappings_after_truncate
+853	16014	0.000054	8	0xffffffc0803a691e	<os::fs::tmpfs::inode::TmpSysInode as os::fs::vfs::inode::Inode>::getxattr
+854	15762	0.000053	11	0xffffffc080364eca	os::fs::vfs::dentry::Dentry::inode
+855	15732	0.000053	18	0xffffffc08039d06a	os::fs::vfs::dentry::Dentry::inode
+856	15501	0.000053	31	0xffffffc08040e854	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::read_at::{{closure}}
+857	15475	0.000052	2	0xffffffc0803bfd18	os::fs::vfs::dentry::Dentry::state
+858	15436	0.000052	7	0xffffffc080446fd6	<hal::component::trap::riscv64::TrapContext as hal::component::trap::TrapContextHal>::app_init_context
+859	15022	0.000051	10	0xffffffc08028cc4c	os::task::task::TaskBlock::with_mut_posix_timers
+860	14796	0.000050	10	0xffffffc08029ab08	os::task::task::TaskBlock::get_vm_space_arc
+861	14360	0.000049	2	0xffffffc0802a1fae	async_task::raw::RawTask<F,T,S,M>::clone_waker
+862	14352	0.000049	18	0xffffffc0802ee6aa	os::fs::ext4_native::native::extent::make_leaf_node
+863	14300	0.000048	23	0xffffffc0802ec330	os::fs::ext4_native::native::extent::upgrade_to_depth1
+864	14105	0.000048	5	0xffffffc080368e52	os::fs::vfs::file::File::inode
+865	14074	0.000048	13	0xffffffc0803ff59e	<core::iter::adapters::map::Map<I,F> as core::iter::traits::iterator::Iterator>::try_fold
+866	13912	0.000047	4	0xffffffc0804480f8	<hal::component::signal::riscv64::UContext as hal::component::signal::UContextHal>::restore_old_context
+867	13680	0.000046	12	0xffffffc08036a284	<os::fs::devfs::tty::TtyFileObj as os::fs::vfs::file::File>::write::{{closure}}
+868	13566	0.000046	37	0xffffffc080280a5c	os::task::task::TaskBlock::with_fd_table
+869	13496	0.000046	40	0xffffffc0803478b0	os::syscall::process::parse_shebang
+870	13392	0.000045	7	0xffffffc0803058ec	<os::utils::async_utils::DualSelect<T1,T2,F1,F2> as core::future::future::Future>::poll
+871	13380	0.000045	11	0xffffffc08026cb38	os::task::task::TaskBlock::add_child
+872	13216	0.000045	9	0xffffffc080247bbe	os::syscall::uaccess::writer_slice
+873	13080	0.000044	1	0xffffffc08040d03c	<T as core::any::Any>::type_id
+874	13038	0.000044	10	0xffffffc08024780a	os::syscall::fs::at_helper
+875	12898	0.000044	12	0xffffffc08021b0ac	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+876	12432	0.000042	12	0xffffffc0802c31b2	os::mm::vm::uvm::UserAddrSpace::get_area_view
+877	12355	0.000042	3	0xffffffc0802e5202	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+878	12300	0.000042	3	0xffffffc0802ca19a	alloc::collections::vec_deque::VecDeque<T,A>::grow
+879	12218	0.000041	27	0xffffffc080281a96	os::task::task::TaskBlock::with_mut_fd_table
+880	12096	0.000041	9	0xffffffc080268578	os::task::task::TaskBlock::set_pgid
+881	12087	0.000041	17	0xffffffc08027de06	os::task::task::TaskBlock::with_mut_time_recorder
+882	11904	0.000040	9	0xffffffc08040d842	os::fs::vfs::file::File::set_flags
+883	11844	0.000040	6	0xffffffc080247946	os::syscall::fs::at_helper1
+884	11773	0.000040	11	0xffffffc0802f4b32	<alloc::collections::btree::map::Iter<K,V> as core::iter::traits::iterator::Iterator>::next
+885	11767	0.000040	8	0xffffffc0802c9df8	alloc::collections::vec_deque::VecDeque<T,A>::grow
+886	11649	0.000039	2	0xffffffc0802f5a3a	<alloc::collections::btree::map::ExtractIf<K,V,F,A> as core::iter::traits::iterator::Iterator>::next
+887	11596	0.000039	12	0xffffffc08027b480	os::task::signal::<impl os::task::task::TaskBlock>::notify_parent_with_pid
+888	11587	0.000039	12	0xffffffc08021ac58	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+889	11424	0.000039	13	0xffffffc0802118f8	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+890	11380	0.000039	52	0xffffffc080232010	os::syscall::fs::sys_statfs
+891	10900	0.000037	1	0xffffffc0803bdc7a	<T as downcast_rs::Downcast>::as_any
+892	10764	0.000036	3	0xffffffc08022ab5c	core::iter::traits::iterator::Iterator::try_fold
+893	10494	0.000036	1	0xffffffc08038a224	os::fs::vfs::dentry::Dentry::disconnect
+894	10450	0.000035	9	0xffffffc08027f9f4	os::task::task::TaskBlock::with_fd_table
+895	10400	0.000035	16	0xffffffc08031c33a	alloc::sync::Arc<T,A>::drop_slow
+896	10370	0.000035	10	0xffffffc08027881c	os::task::fs::<impl os::task::task::TaskBlock>::set_cwd
+897	10366	0.000035	10	0xffffffc08021c97c	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+898	10249	0.000035	7	0xffffffc0802cc4e6	alloc::raw_vec::RawVecInner<A>::with_capacity_in
+899	10206	0.000035	3	0xffffffc0803a0eb6	os::fs::vfs::file::File::poll_with_waker
+900	10106	0.000034	12	0xffffffc0803129d6	os::syscall::net::lookup_socket
+901	10000	0.000034	55	0xffffffc08034148c	<os::syscall::io::EPollFuture as core::future::future::Future>::poll
+902	9629	0.000033	17	0xffffffc0802781d0	os::task::task::TaskBlock::publish_scheduler_exit
+903	9307	0.000032	6	0xffffffc0802e46c8	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+904	9262	0.000031	5	0xffffffc08043d780	os::signal::action::KSignalAct::new
+905	8976	0.000030	90	0xffffffc080325358	os::fs::ext4_native::native::block_cache::BlockCache::modify_two_resident
+906	8853	0.000030	7	0xffffffc0802e13c6	<alloc::vec::Vec<T,A> as core::ops::drop::Drop>::drop
+907	8776	0.000030	13	0xffffffc08032b022	os::fs::ext4_native::native::block_cache::BlockCache::complete_block_frees
+908	8697	0.000029	6	0xffffffc0803495d4	os::syscall::process::sys_exit_group
+909	8686	0.000029	38	0xffffffc08040c6e8	hashbrown::raw::RawTable<T,A>::reserve_rehash
+910	8587	0.000029	4	0xffffffc08022acfc	core::iter::traits::iterator::Iterator::try_fold
+911	8586	0.000029	1	0xffffffc0802dff06	os::fs::vfs::inode::Inode::is_unlinkable
+912	8586	0.000029	1	0xffffffc0802de174	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::clean_cached
+913	8474	0.000029	9	0xffffffc08027cfac	os::task::task::TaskBlock::with_time_recorder
+914	8280	0.000028	10	0xffffffc080377a1a	os::task::task::TaskBlock::get_vm_space_arc
+915	8251	0.000028	11	0xffffffc080336286	os::fs::vfs::dentry::Dentry::inode
+916	8127	0.000028	1	0xffffffc08043b9d8	<os::fs::tmpfs::inode::TmpSysInode as os::fs::vfs::inode::Inode>::inode_inner
+917	8076	0.000027	1	0xffffffc080450292	core::fmt::num::imp::<impl core::fmt::Display for u64>::fmt
+918	7980	0.000027	5	0xffffffc0803a0d9a	os::fs::vfs::file::File::inode
+919	7887	0.000027	2	0xffffffc0804220f2	<salsa20::SalsaCore<R> as cipher::stream_core::StreamCipherCore>::process_with_backend
+920	7654	0.000026	9	0xffffffc0802e0b78	alloc::vec::Vec<T,A>::dedup_by
+921	7582	0.000026	5	0xffffffc08031bb66	alloc::sync::Arc<T,A>::drop_slow
+922	7534	0.000026	14	0xffffffc08032abc2	os::fs::ext4_native::native::block_cache::BlockCache::defer_claimed_block_frees
+923	7491	0.000025	9	0xffffffc08026727c	os::task::task::ExecGate::begin_exec
+924	7448	0.000025	5	0xffffffc0803a0734	<os::fs::devfs::null::NullDentryNode as os::fs::vfs::dentry::Dentry>::open
+925	7254	0.000025	13	0xffffffc080213322	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+926	7140	0.000024	49	0xffffffc08035b69a	os::syscall::misc::sys_uname
+927	7128	0.000024	6	0xffffffc08039a42a	os::mm::vm::uvm::<impl os::mm::vm::VmRegion>::push_back_unchecked
+928	7100	0.000024	6	0xffffffc08031c726	alloc::sync::Arc<T,A>::drop_slow
+929	7084	0.000024	7	0xffffffc08031a810	alloc::sync::Arc<T,A>::drop_slow
+930	7038	0.000024	3	0xffffffc0802fc71c	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+931	6970	0.000024	5	0xffffffc080267148	<alloc::string::String as core::fmt::Write>::write_str
+932	6913	0.000023	5	0xffffffc08031c600	alloc::sync::Arc<T,A>::drop_slow
+933	6810	0.000023	5	0xffffffc08034644a	os::syscall::process::sys_set_tid_address
+934	6734	0.000023	6	0xffffffc0803d1128	os::mm::user::UserMutPtr<T>::ensure_write
+935	6734	0.000023	3	0xffffffc0802e3c40	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+936	6690	0.000023	2	0xffffffc080446fa6	<hal::component::trap::riscv64::TrapContext as hal::component::trap::TrapContextHal>::set_arg_nth
+937	6676	0.000023	8	0xffffffc0802fcd9e	<alloc::collections::btree::map::IntoIter<K,V,A> as core::ops::drop::Drop>::drop
+938	6518	0.000022	12	0xffffffc08021aa62	alloc::collections::btree::node::BalancingContext<K,V>::do_merge
+939	6467	0.000022	4	0xffffffc08031adaa	alloc::sync::Arc<T,A>::drop_slow
+940	6396	0.000022	9	0xffffffc0802679b4	<os::task::task::ExecGateGuard as core::ops::drop::Drop>::drop
+941	6250	0.000021	1	0xffffffc08038a2a8	os::fs::vfs::dentry::Dentry::set_state
+942	6129	0.000021	7	0xffffffc080267504	os::task::task::ExecGate::clone_inflight
+943	6076	0.000021	9	0xffffffc0803a123c	os::fs::vfs::file::File::set_flags
+944	6048	0.000020	10	0xffffffc080319262	os::task::task::TaskBlock::get_vm_space_arc
+945	6048	0.000020	3	0xffffffc08024b666	alloc::boxed::Box<T>::try_new
+946	6021	0.000020	7	0xffffffc080267fd8	os::task::task::ThreadSet::clear
+947	5902	0.000020	5	0xffffffc0802bba1c	alloc::fmt::format
+948	5890	0.000020	3	0xffffffc0803feae6	<os::drivers::serial::Serial as os::devices::CharDevice>::write
+949	5890	0.000020	3	0xffffffc08036a222	<os::fs::devfs::tty::TtyFileObj as os::fs::vfs::file::File>::write
+950	5675	0.000019	4	0xffffffc08028e2a0	core::ptr::drop_in_place<os::task::task::TaskBlock::exec<os::fs::utils::ExecFileReader>::{{closure}}>
+951	5670	0.000019	2	0xffffffc08039cef8	core::ptr::drop_in_place<<os::fs::devfs::null::NullFileObj as os::fs::vfs::file::File>::poll_with_waker::{{closure}}>
+952	5575	0.000019	4	0xffffffc08031c1e6	alloc::sync::Arc<T,A>::drop_slow
+953	5575	0.000019	4	0xffffffc08031b6fa	alloc::sync::Arc<T,A>::drop_slow
+954	5544	0.000019	4	0xffffffc08024aa5e	core::ptr::drop_in_place<os::syscall::process::sys_execve::{{closure}}>
+955	5538	0.000019	2	0xffffffc080367608	os::fs::vfs::inode::Inode::inode_type
+956	5500	0.000019	3	0xffffffc0803090f6	<os::net::socket::Socket as core::ops::drop::Drop>::drop
+957	5472	0.000019	2	0xffffffc0802c317a	os::mm::vm::uvm::UserAddrSpace::check_free
+958	5460	0.000019	4	0xffffffc080359c92	<alloc::vec::into_iter::IntoIter<T,A> as core::ops::drop::Drop>::drop
+959	5373	0.000018	4	0xffffffc080430394	os::timer::timed_task::TimedTaskFut<F>::new
+960	5352	0.000018	1	0xffffffc080335ec6	<T as core::any::Any>::type_id
+961	5220	0.000018	5	0xffffffc080356ea8	os::fs::vfs::file::File::seek
+962	5201	0.000018	28	0xffffffc080200366	alloc::collections::btree::fix::<impl alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::fix_node_and_affected_ancestors
+963	5130	0.000017	4	0xffffffc0803feb48	<os::drivers::serial::Serial as os::devices::CharDevice>::write::{{closure}}
+964	5088	0.000017	3	0xffffffc080318726	os::syscall::net::sockaddr_writer
+965	5040	0.000017	5	0xffffffc0803d1828	os::mm::user::UserMutSlice<T>::ensure_write_with_lock
+966	5004	0.000017	2	0xffffffc08039f2ba	os::fs::vfs::inode::Inode::inode_type
+967	4992	0.000017	2	0xffffffc0803bdcc2	core::ptr::drop_in_place<os::fs::tmpfs::file::TmpFile>
+968	4883	0.000017	22	0xffffffc08042b086	<os::task::vfork::VforkWait as core::future::future::Future>::poll
+969	4788	0.000016	1	0xffffffc08043b502	os::fs::vfs::inode::Inode::cache
+970	4722	0.000016	5	0xffffffc08022adbc	core::option::Option<T>::filter
+971	4589	0.000016	3	0xffffffc0802f51cc	<alloc::collections::btree::map::Values<K,V> as core::iter::traits::iterator::Iterator>::next
+972	4560	0.000015	1	0xffffffc080364b1e	<T as core::any::Any>::type_id
+973	4410	0.000015	10	0xffffffc0802be668	os::mm::vm::uvm::UserAddrSpace::find_mremap_target
+974	4410	0.000015	3	0xffffffc08040e7e8	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::read_at
+975	4360	0.000015	1	0xffffffc08040d09e	core::ptr::drop_in_place<<os::fs::tmpfs::file::TmpFile as os::fs::vfs::file::File>::read::{{closure}}>
+976	4284	0.000015	2	0xffffffc080248990	core::ptr::drop_in_place<core::pin::Pin<alloc::boxed::Box<os::syscall::process::sys_execve::{{closure}}>>>
+977	4237	0.000014	3	0xffffffc08031c6e8	alloc::sync::Arc<T,A>::drop_slow
+978	4237	0.000014	3	0xffffffc08031a7d2	alloc::sync::Arc<T,A>::drop_slow
+979	4237	0.000014	3	0xffffffc080319aca	alloc::sync::Arc<T,A>::drop_slow
+980	4118	0.000014	35	0xffffffc08030923c	os::net::socketpair::SocketPairConnection::poll::{{closure}}
+981	4014	0.000014	2	0xffffffc08024a7ee	core::ptr::drop_in_place<os::syscall::process::sys_clone::{{closure}}>
+982	3958	0.000013	22	0xffffffc08021776a	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+983	3948	0.000013	1	0xffffffc08030599c	<T as core::any::Any>::type_id
+984	3816	0.000013	3	0xffffffc08024b410	alloc::boxed::Box<T>::try_new
+985	3800	0.000013	1	0xffffffc0803f6578	<T as downcast_rs::Downcast>::as_any
+986	3699	0.000013	1	0xffffffc0803becea	os::fs::vfs::dentry::Dentry::children_snapshot_complete
+987	3601	0.000012	3	0xffffffc0802f4d72	<alloc::collections::btree::map::Keys<K,V> as core::iter::traits::iterator::Iterator>::next
+988	3498	0.000012	5	0xffffffc08028ec98	core::ptr::drop_in_place<os::utils::async_utils::DualSelect<core::result::Result<(usize,os::net::wire_util::IpEndpoint),os::syscall::sys_error::SysError>,(),os::net::socket::Sock::recv::{{closure}},os::task::signal::SignalIntrFut>>
+989	3485	0.000012	4	0xffffffc080319fbe	alloc::sync::Arc<T,A>::drop_slow
+990	3456	0.000012	13	0xffffffc080213752	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Internal>,alloc::collections::btree::node::marker::KV>::split
+991	3420	0.000012	2	0xffffffc080364c2c	core::ptr::drop_in_place<<os::fs::devfs::tty::TtyFileObj as os::fs::vfs::file::File>::write::{{closure}}>
+992	3415	0.000012	2	0xffffffc08039ed02	os::fs::vfs::dentry::Dentry::state
+993	3112	0.000011	1	0xffffffc0803a1616	os::fs::vfs::file::File::on_close
+994	3036	0.000010	10	0xffffffc08040eb16	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::write_at::{{closure}}
+995	3024	0.000010	2	0xffffffc0803a0e88	os::fs::vfs::file::File::base_poll::{{closure}}
+996	2862	0.000010	2	0xffffffc0804148d8	<os::net::socketpair::SocketPairReadFuture as core::ops::drop::Drop>::drop
+997	2862	0.000010	2	0xffffffc08024a6fc	core::ptr::drop_in_place<os::syscall::net::sys_recvfrom::{{closure}}>
+998	2745	0.000009	1	0xffffffc08041efbc	<os::fs::tmpfs::inode::TmpInode as os::fs::vfs::inode::Inode>::inode_inner
+999	2720	0.000009	19	0xffffffc0803be09e	os::fs::vfs::dentry::Dentry::set_inode
+1000	2703	0.000009	2	0xffffffc080248696	core::ptr::drop_in_place<core::pin::Pin<alloc::boxed::Box<os::syscall::net::sys_recvfrom::{{closure}}>>>
+1001	2684	0.000009	14	0xffffffc080430d98	os::net::waker::WakerCell::register
+1002	2679	0.000009	20	0xffffffc0803cba9e	os::fs::ext4_native::native::mounted_needs_background_start
+1003	2676	0.000009	1	0xffffffc080337f84	os::fs::vfs::dentry::Dentry::is_negative
+1004	2662	0.000009	2	0xffffffc08024a884	core::ptr::drop_in_place<os::syscall::process::sys_wait4::{{closure}}>
+1005	2646	0.000009	11	0xffffffc080364528	<os::syscall::fd::EventFd as os::fs::vfs::file::File>::poll_with_waker::{{closure}}
+1006	2548	0.000009	2	0xffffffc08039cf78	core::ptr::drop_in_place<os::fs::devfs::null::NullFileObj>
+1007	2544	0.000009	4	0xffffffc08028e9c8	core::ptr::drop_in_place<os::task::signal::interruptible_await<os::net::socket::Sock::recv::{{closure}}>::{{closure}}>
+1008	2445	0.000008	11	0xffffffc080216e90	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+1009	2436	0.000008	1	0xffffffc08039ed68	os::fs::vfs::dentry::Dentry::is_negative
+1010	2430	0.000008	30	0xffffffc080418cda	<os::fs::procfs::sysinfo::ProcStat as os::fs::tmpfs::inode::InodeContent>::serialize
+1011	2400	0.000008	2	0xffffffc080408ad8	os::fs::vfs::inode::Inode::inode_type
+1012	2364	0.000008	11	0xffffffc0803bdd68	core::ptr::drop_in_place<os::fs::tmpfs::dentry::TmpDentry>
+1013	2355	0.000008	2	0xffffffc08040d394	os::fs::vfs::file::File::dentry
+1014	2300	0.000008	2	0xffffffc0803741f4	core::ptr::drop_in_place<os::mm::vm::VmRegionView>
+1015	2268	0.000008	2	0xffffffc080249262	core::ptr::drop_in_place<os::syscall::fs::sys_pread::{{closure}}>
+1016	2230	0.000008	1	0xffffffc0803e01dc	<T as downcast_rs::Downcast>::as_any
+1017	2230	0.000008	1	0xffffffc0803e011c	<T as downcast_rs::Downcast>::into_any_rc
+1018	2204	0.000007	8	0xffffffc080219652	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+1019	2147	0.000007	36	0xffffffc0804034cc	os::fs::page::unique_user_vm_spaces
+1020	2118	0.000007	51	0xffffffc08034101c	os::syscall::io::sys_epoll_ctl
+1021	2002	0.000007	17	0xffffffc0803aade8	<core::future::poll_fn::PollFn<F> as core::future::future::Future>::poll
+1022	1926	0.000007	10	0xffffffc08021526c	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+1023	1890	0.000006	10	0xffffffc080215038	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+1024	1816	0.000006	6	0xffffffc0803e950c	os::fs::vfs::inode::InodeInner::new
+1025	1815	0.000006	9	0xffffffc0802881e8	os::task::task::TaskBlock::with_sig_manager
+1026	1790	0.000006	11	0xffffffc08042ae1a	os::task::vfork::VforkDone::complete
+1027	1776	0.000006	2	0xffffffc080446f76	<hal::component::trap::riscv64::TrapContext as hal::component::trap::TrapContextHal>::arg_nth
+1028	1776	0.000006	1	0xffffffc0803e063e	<os::fs::devfs::rtc::RtcInodeObj as os::fs::vfs::inode::Inode>::inode_inner
+1029	1728	0.000006	24	0xffffffc0803c0bd0	<os::fs::tmpfs::dentry::TmpDentry as os::fs::vfs::dentry::Dentry>::new_neg_dentry
+1030	1702	0.000006	11	0xffffffc080390014	os::fs::vfs::dentry::Dentry::inode
+1031	1696	0.000006	22	0xffffffc0802823c8	os::task::task::TaskBlock::with_mut_fd_table
+1032	1660	0.000006	1	0xffffffc0803124ae	<T as downcast_rs::Downcast>::as_any
+1033	1651	0.000006	23	0xffffffc08036a392	<os::fs::devfs::tty::TtyFileObj as os::fs::vfs::file::File>::ioctl
+1034	1650	0.000006	2	0xffffffc080367050	os::fs::vfs::dentry::Dentry::state
+1035	1630	0.000006	1	0xffffffc080312496	<T as downcast_rs::Downcast>::into_any_rc
+1036	1610	0.000005	10	0xffffffc080219802	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+1037	1584	0.000005	1	0xffffffc08042cdd4	os::signal::handler::ign_sig_handler
+1038	1560	0.000005	7	0xffffffc0802a545a	async_task::raw::RawTask<F,T,S,M>::schedule
+1039	1550	0.000005	9	0xffffffc0802e07de	alloc::vec::Vec<T,A>::resize
+1040	1544	0.000005	23	0xffffffc08040397e	os::fs::page::invalidate_file_mappings_after_truncate
+1041	1540	0.000005	3	0xffffffc08040eaaa	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::write_at
+1042	1520	0.000005	1	0xffffffc0803fd9f4	core::ptr::drop_in_place<<os::drivers::serial::Serial as os::devices::CharDevice>::write::{{closure}}>
+1043	1453	0.000005	30	0xffffffc08041bb44	os::task::manager::TaskTable::tasks_group
+1044	1428	0.000005	8	0xffffffc0802f2602	os::fs::ext4_native::native::extent::validate_extent_node
+1045	1428	0.000005	4	0xffffffc080394290	<os::fs::procfs::selfdir::fd::FdChildInode as os::fs::vfs::inode::Inode>::readlink
+1046	1420	0.000005	2	0xffffffc08037a052	os::fs::vfs::dentry::Dentry::state
+1047	1420	0.000005	2	0xffffffc080337f1e	os::fs::vfs::dentry::Dentry::state
+1048	1404	0.000005	4	0xffffffc0802fcbd4	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+1049	1357	0.000005	5	0xffffffc080368c5a	<os::fs::devfs::tty::TtyDentryNode as os::fs::vfs::dentry::Dentry>::open
+1050	1330	0.000005	15	0xffffffc080361ef8	os::syscall::fd::sys_eventfd
+1051	1302	0.000004	3	0xffffffc0803644c6	<os::syscall::fd::EventFd as os::fs::vfs::file::File>::poll_with_waker
+1052	1260	0.000004	5	0xffffffc0803496f8	os::syscall::process::sys_geteuid
+1053	1230	0.000004	10	0xffffffc0802183b8	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_right
+1054	1218	0.000004	7	0xffffffc0803636cc	<os::syscall::fd::EventFd as os::fs::vfs::file::File>::readable
+1055	1190	0.000004	6	0xffffffc080393cfe	<os::fs::procfs::selfdir::fd::FdDentry as os::fs::vfs::dentry::Dentry>::get_child
+1056	1176	0.000004	5	0xffffffc080349674	os::syscall::process::sys_getuid
+1057	1148	0.000004	16	0xffffffc0803f1270	os::fs::ext4_native::native::directory::make_entry_block
+1058	1143	0.000004	1	0xffffffc08043b9c6	<os::fs::tmpfs::inode::TmpInode as os::fs::vfs::inode::Inode>::inode_inner
+1059	1125	0.000004	2	0xffffffc08028ee0a	core::ptr::drop_in_place<core::option::Option<os::syscall::process::ShebangCommand>>
+1060	1092	0.000004	4	0xffffffc080364474	<os::syscall::fd::EventFd as os::fs::vfs::file::File>::base_poll::{{closure}}
+1061	1056	0.000004	6	0xffffffc08030ddf2	<os::net::socket::Socket as os::fs::vfs::file::File>::poll_with_waker::{{closure}}
+1062	1052	0.000004	56	0xffffffc08031773e	os::syscall::net::sockaddr_reader
+1063	1015	0.000003	10	0xffffffc0803a661e	os::fs::tmpfs::inode::TmpSysInode::new
+1064	984	0.000003	4	0xffffffc08031c002	alloc::sync::Arc<T,A>::drop_slow
+1065	971	0.000003	20	0xffffffc08034019a	os::syscall::io::EPollInstance::add
+1066	969	0.000003	8	0xffffffc08031de54	os::fs::ext4_native::native::block_cache::BlockCache::read_block
+1067	952	0.000003	27	0xffffffc080290dfc	<core::pin::Pin<P> as core::future::future::Future>::poll
+1068	952	0.000003	12	0xffffffc080311fa6	core::slice::sort::shared::smallsort::insertion_sort_shift_left
+1069	948	0.000003	19	0xffffffc080418a80	<os::fs::procfs::sysinfo::Filesystems as os::fs::tmpfs::inode::InodeContent>::serialize
+1070	919	0.000003	5	0xffffffc08030338e	<os::utils::async_utils::DualSelect<T1,T2,F1,F2> as core::future::future::Future>::poll
+1071	912	0.000003	1	0xffffffc0803921ac	os::fs::vfs::dentry::Dentry::is_negative
+1072	853	0.000003	24	0xffffffc0802d7d54	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::set_mode
+1073	826	0.000003	10	0xffffffc080368f2c	os::fs::vfs::file::File::poll_with_waker::{{closure}}
+1074	792	0.000003	2	0xffffffc0802499d2	core::ptr::drop_in_place<os::syscall::fs::sys_pwrite::{{closure}}>
+1075	780	0.000003	2	0xffffffc0803ee69a	os::fs::vfs::inode::Inode::inode_type
+1076	779	0.000003	18	0xffffffc080340b92	os::syscall::io::EPollInstance::take_ready
+1077	770	0.000003	8	0xffffffc08036a07c	<os::fs::devfs::tty::TtyFileObj as os::fs::vfs::file::File>::base_poll::{{closure}}
+1078	744	0.000003	3	0xffffffc08030dd90	<os::net::socket::Socket as os::fs::vfs::file::File>::poll_with_waker
+1079	714	0.000002	4	0xffffffc080266f5a	core::ptr::drop_in_place<os::fs::procfs::selfdir::fd::FdChildInode>
+1080	713	0.000002	9	0xffffffc08036925e	os::fs::vfs::file::File::set_flags
+1081	700	0.000002	14	0xffffffc08024fad6	os::syscall::uaccess::fd_downcast
+1082	650	0.000002	15	0xffffffc0802fbca8	<alloc::collections::btree::map::BTreeMap<K,V,A> as core::ops::drop::Drop>::drop
+1083	630	0.000002	2	0xffffffc08035fa5c	core::ptr::drop_in_place<<os::syscall::fd::EventFd as os::fs::vfs::file::File>::poll_with_waker::{{closure}}>
+1084	627	0.000002	45	0xffffffc080347556	os::syscall::process::rewrite_script_argv
+1085	624	0.000002	10	0xffffffc0803f01da	<os::fs::devfs::urandom::UrandomInodeObj as os::fs::vfs::inode::Inode>::read_at
+1086	624	0.000002	2	0xffffffc08040e75e	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::writable
+1087	592	0.000002	1	0xffffffc080452000	etext
+1088	588	0.000002	13	0xffffffc0802288b4	alloc::collections::btree::search::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,Type>>::find_lower_bound_index
+1089	588	0.000002	5	0xffffffc080349800	os::syscall::process::sys_getegid
+1090	588	0.000002	5	0xffffffc08034977c	os::syscall::process::sys_getgid
+1091	544	0.000002	78	0xffffffc08023e9aa	os::syscall::fs::sys_linkat
+1092	510	0.000002	9	0xffffffc0803607e6	os::syscall::fd::put_file
+1093	506	0.000002	7	0xffffffc0803d1798	os::mm::user::UserMutSlice<T>::ensure_write_with_lock
+1094	504	0.000002	1	0xffffffc08033fe16	<T as core::any::Any>::type_id
+1095	500	0.000002	23	0xffffffc080312ae2	os::syscall::net::sys_socket
+1096	492	0.000002	19	0xffffffc08034901a	os::syscall::process::sys_getppid
+1097	486	0.000002	3	0xffffffc08041887e	<os::fs::procfs::sysinfo::Uptime as os::fs::tmpfs::inode::InodeContent>::serialize
+1098	483	0.000002	5	0xffffffc0803a0aca	<os::fs::devfs::null::NullInodeObj as os::fs::vfs::inode::Inode>::getattr
+1099	474	0.000002	7	0xffffffc080450130	core::fmt::num::imp::<impl u32>::_fmt
+1100	462	0.000002	41	0xffffffc080235ece	os::syscall::fs::sys_fchmodat
+1101	442	0.000001	2	0xffffffc0803926fc	os::fs::vfs::inode::Inode::inode_type
+1102	432	0.000001	1	0xffffffc0803a0e1c	os::fs::vfs::file::File::ioctl
+1103	430	0.000001	8	0xffffffc080340f1e	os::syscall::io::install_epoll
+1104	396	0.000001	10	0xffffffc08034450c	os::task::task::TaskBlock::get_vm_space_arc
+1105	378	0.000001	3	0xffffffc080368ed4	os::fs::vfs::file::File::poll_with_waker
+1106	375	0.000001	8	0xffffffc080214834	alloc::collections::btree::node::BalancingContext<K,V>::bulk_steal_left
+1107	350	0.000001	10	0xffffffc0804312f2	<os::net::waker::WakerCell as core::ops::drop::Drop>::drop
+1108	344	0.000001	1	0xffffffc080363216	os::fs::vfs::file::File::on_close
+1109	329	0.000001	12	0xffffffc0803ffc02	<core::iter::adapters::map::Map<I,F> as core::iter::traits::iterator::Iterator>::try_fold
+1110	316	0.000001	63	0xffffffc080381468	os::syscall::time::sys_timer_create
+1111	308	0.000001	16	0xffffffc08039d576	os::fs::vfs::dentry::Dentry::parent
+1112	306	0.000001	1	0xffffffc08038a7a6	<os::fs::ext4_native::file::Ext4File as os::fs::vfs::file::File>::file_inner
+1113	305	0.000001	14	0xffffffc080247a50	os::syscall::fs::sys_fadvise
+1114	300	0.000001	7	0xffffffc0802ca346	alloc::collections::vec_deque::VecDeque<T,A>::grow
+1115	299	0.000001	2	0xffffffc080364dd8	core::ptr::drop_in_place<os::fs::devfs::tty::TtyFileObj>
+1116	285	0.000001	10	0xffffffc080289edc	os::task::task::TaskBlock::with_mut_sig_manager
+1117	280	0.000001	3	0xffffffc080364cda	core::ptr::drop_in_place<<os::fs::devfs::tty::TtyFileObj as os::fs::vfs::file::File>::base_poll::{{closure}}>
+1118	276	0.000001	1	0xffffffc0803670b6	os::fs::vfs::dentry::Dentry::is_negative
+1119	270	0.000001	11	0xffffffc0802e1d08	<alloc::vec::Vec<T,A> as alloc::vec::spec_extend::SpecExtend<T,I>>::spec_extend
+1120	264	0.000001	1	0xffffffc08039ce42	<T as core::any::Any>::type_id
+1121	259	0.000001	10	0xffffffc08039e71e	os::fs::vfs::dentry::Dentry::name
+1122	250	0.000001	5	0xffffffc08035fb5e	core::ptr::drop_in_place<os::syscall::fd::EventFd>
+1123	248	0.000001	3	0xffffffc0803a16c0	<os::fs::devfs::null::NullFileObj as os::fs::vfs::file::File>::write
+1124	247	0.000001	5	0xffffffc080266e64	core::ptr::drop_in_place<os::syscall::io::EPollInstance>
+1125	241	0.000001	51	0xffffffc0802d8e88	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::link
+1126	240	0.000001	4	0xffffffc08035fbde	core::ptr::drop_in_place<os::fs::tmpfs::inode::TmpSysInode>
+1127	235	0.000001	5	0xffffffc0802e073e	alloc::vec::Vec<T,A>::insert
+1128	231	0.000001	2	0xffffffc0804338d8	<alloc::vec::drain::Drain<T,A> as core::ops::drop::Drop>::drop
+1129	220	0.000001	20	0xffffffc080236c0e	os::syscall::fs::sys_fchown
+1130	220	0.000001	1	0xffffffc08039ce92	<T as downcast_rs::Downcast>::as_any
+1131	218	0.000001	8	0xffffffc0802ca3ca	alloc::collections::vec_deque::VecDeque<T,A>::grow
+1132	212	0.000001	31	0xffffffc08028d9c0	os::task::task::TaskBlock::with_mut_posix_timers
+1133	210	0.000001	2	0xffffffc080364d58	core::ptr::drop_in_place<<os::fs::devfs::tty::TtyFileObj as os::fs::vfs::file::File>::poll_with_waker::{{closure}}>
+1134	210	0.000001	1	0xffffffc080266d1a	<T as downcast_rs::Downcast>::as_any
+1135	210	0.000001	1	0xffffffc080266cd2	<T as downcast_rs::Downcast>::into_any_rc
+1136	207	0.000001	1	0xffffffc0803e062c	<os::fs::devfs::tty::TtyInodeObj as os::fs::vfs::inode::Inode>::inode_inner
+1137	203	0.000001	38	0xffffffc080381e1a	os::syscall::time::sys_timer_settime
+1138	200	0.000001	3	0xffffffc08024a8ca	core::ptr::drop_in_place<os::syscall::io::sys_epoll_pwait::{{closure}}>
+1139	194	0.000001	10	0xffffffc080229188	alloc::collections::btree::navigate::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,alloc::collections::btree::node::marker::LeafOrInternal>>::find_leaf_edges_spanning_range
+1140	192	0.000001	1	0xffffffc080305a8e	core::ptr::drop_in_place<<os::net::socket::Socket as os::fs::vfs::file::File>::base_poll::{{closure}}>
+1141	184	0.000001	3	0xffffffc0803553c2	os::fs::pipefs::wake_all
+1142	174	0.000001	17	0xffffffc080243128	os::syscall::fs::sys_ftruncate
+1143	160	0.000001	5	0xffffffc0803d15a0	os::mm::user::UserMutSlice<T>::ensure_read
+1144	160	0.000001	2	0xffffffc080392146	os::fs::vfs::dentry::Dentry::state
+1145	156	0.000001	5	0xffffffc080228a00	alloc::collections::btree::search::<impl alloc::collections::btree::node::NodeRef<BorrowType,K,V,Type>>::find_upper_bound_index
+1146	154	0.000001	12	0xffffffc0802e42d8	<alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+1147	144	0.000000	1	0xffffffc0804500e2	core::fmt::num::imp::<impl core::fmt::Display for u32>::fmt
+1148	144	0.000000	1	0xffffffc08035f7ea	<T as core::any::Any>::type_id
+1149	140	0.000000	5	0xffffffc080340fe8	os::syscall::io::sys_epoll_create1
+1150	139	0.000000	21	0xffffffc080232836	os::syscall::fs::sys_fstatfs
+1151	136	0.000000	5	0xffffffc080416c9e	core::str::<impl str>::strip_prefix
+1152	128	0.000000	12	0xffffffc0802d5e44	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::prepare_writeback
+1153	123	0.000000	7	0xffffffc0803456ca	<T as alloc::slice::hack::ConvertVec>::to_vec
+1154	120	0.000000	3	0xffffffc080422c94	os::signal::manager::SignalState::dequeue_expected_one
+1155	120	0.000000	1	0xffffffc0803a6a4a	<os::fs::tmpfs::inode::EmptyFile as os::fs::tmpfs::inode::InodeContent>::serialize
+1156	120	0.000000	1	0xffffffc08035f8e2	<T as downcast_rs::Downcast>::as_any
+1157	117	0.000000	1	0xffffffc0803e05e4	os::fs::vfs::inode::Inode::cache
+1158	114	0.000000	18	0xffffffc08028c1d0	os::task::task::TaskBlock::with_mut_posix_timers
+1159	97	0.000000	18	0xffffffc0802317b2	os::syscall::fs::sys_fchdir
+1160	96	0.000000	10	0xffffffc0803a0fe6	os::fs::vfs::file::File::flags
+1161	96	0.000000	3	0xffffffc08024b552	alloc::boxed::Box<T>::try_new
+1162	91	0.000000	13	0xffffffc080364112	<os::syscall::fd::EventFd as os::fs::vfs::file::File>::write::{{closure}}
+1163	90	0.000000	18	0xffffffc08041bf30	os::task::manager::PgrpTable::add_group
+1164	90	0.000000	15	0xffffffc0802366f4	os::syscall::fs::sys_fchmod
+1165	90	0.000000	1	0xffffffc0803f2390	os::fs::vfs::inode::Inode::magic_link_target
+1166	81	0.000000	5	0xffffffc0802219b0	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::KV>>::remove_leaf_kv
+1167	80	0.000000	7	0xffffffc08034701a	os::syscall::process::try_owned_bytes
+1168	78	0.000000	5	0xffffffc0802cc39c	<u32 as core::slice::cmp::SliceContains>::slice_contains
+1169	74	0.000000	7	0xffffffc080349338	os::syscall::process::sys_getpgid
+1170	72	0.000000	2	0xffffffc08024a344	core::ptr::drop_in_place<os::syscall::net::sys_connect::{{closure}}>
+1171	70	0.000000	9	0xffffffc080346fb8	os::syscall::process::ExecArgBudget::charge
+1172	70	0.000000	5	0xffffffc080362662	os::fs::vfs::file::File::inode
+1173	69	0.000000	3	0xffffffc0803a1648	<os::fs::devfs::null::NullFileObj as os::fs::vfs::file::File>::read
+1174	68	0.000000	3	0xffffffc0802479f8	os::syscall::fs::sys_umask
+1175	68	0.000000	2	0xffffffc080248612	core::ptr::drop_in_place<core::pin::Pin<alloc::boxed::Box<os::syscall::net::sys_connect::{{closure}}>>>
+1176	66	0.000000	2	0xffffffc0803ee36a	alloc::raw_vec::RawVecInner<A>::try_reserve
+1177	64	0.000000	5	0xffffffc080200684	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+1178	64	0.000000	2	0xffffffc0803a1722	<os::fs::devfs::null::NullFileObj as os::fs::vfs::file::File>::write::{{closure}}
+1179	63	0.000000	8	0xffffffc0802f6574	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+1180	62	0.000000	5	0xffffffc08020e5b6	alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::Leaf>,alloc::collections::btree::node::marker::Edge>::insert_recursing
+1181	60	0.000000	2	0xffffffc0803d6024	os::fs::vfs::dentry::Dentry::state
+1182	57	0.000000	9	0xffffffc0802885dc	os::task::task::TaskBlock::with_mut_sig_manager
+1183	56	0.000000	9	0xffffffc080289662	os::task::task::TaskBlock::with_mut_sig_manager
+1184	51	0.000000	9	0xffffffc080349424	os::syscall::process::sys_setpgid
+1185	47	0.000000	5	0xffffffc0802f88a4	alloc::collections::btree::map::BTreeMap<K,V,A>::insert
+1186	46	0.000000	9	0xffffffc0803ee12c	alloc::raw_vec::RawVec<T,A>::grow_one
+1187	45	0.000000	2	0xffffffc0803bb8be	os::fs::vfs::dentry::Dentry::state
+1188	42	0.000000	3	0xffffffc0802f61a4	alloc::collections::btree::map::BTreeMap<K,V,A>::range
+1189	41	0.000000	3	0xffffffc08039b958	alloc::collections::btree::map::entry::OccupiedEntry<K,V,A>::remove_kv
+1190	40	0.000000	10	0xffffffc08043107e	os::net::waker::WakerCell::wake
+1191	40	0.000000	3	0xffffffc080359df8	<alloc::vec::into_iter::IntoIter<T,A> as core::ops::drop::Drop>::drop
+1192	37	0.000000	6	0xffffffc0803d1050	os::mm::user::UserMutPtr<T>::ensure_read_with_lock
+1193	36	0.000000	1	0xffffffc0803f3be2	<os::fs::tmpfs::inode::TmpInode as os::fs::vfs::inode::Inode>::inode_inner
+1194	33	0.000000	4	0xffffffc0803695ce	os::fs::vfs::file::File::seek
+1195	33	0.000000	2	0xffffffc08024ac98	core::ptr::drop_in_place<os::syscall::process::sys_waitid::{{closure}}>
+1196	31	0.000000	3	0xffffffc0803640b0	<os::syscall::fd::EventFd as os::fs::vfs::file::File>::write
+1197	24	0.000000	3	0xffffffc0802277da	alloc::collections::btree::remove::<impl alloc::collections::btree::node::Handle<alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Mut,K,V,alloc::collections::btree::node::marker::LeafOrInternal>,alloc::collections::btree::node::marker::KV>>::remove_kv_tracking
+1198	24	0.000000	1	0xffffffc08038a7b8	os::fs::vfs::file::File::ioctl
+1199	22	0.000000	4	0xffffffc08040dbb2	os::fs::vfs::file::File::seek
+1200	22	0.000000	4	0xffffffc0803a15ac	os::fs::vfs::file::File::seek
+1201	21	0.000000	2	0xffffffc0803a1692	<os::fs::devfs::null::NullFileObj as os::fs::vfs::file::File>::read::{{closure}}
+1202	17	0.000000	2	0xffffffc08024b12e	core::ptr::drop_in_place<os::syscall::signal::sys_rt_sigsuspend::{{closure}}>
+1203	11	0.000000	1	0xffffffc08030e14a	os::fs::vfs::file::File::inode
+1204	10	0.000000	1	0xffffffc080419c90	<T as downcast_rs::Downcast>::as_any
+1205	9	0.000000	1	0xffffffc08041a50e	<os::fs::ext4_native::native::inode::Ext4NativeInode as os::fs::vfs::inode::Inode>::inode_inner

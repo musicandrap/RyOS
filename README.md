@@ -27,12 +27,15 @@
 
 截至 **2026 年 8 月 10 日**，**RyOS** 已经成功在星光二代(Riscv64)和龙芯(LoongArch64)两块真实硬件开发板中成功从零编译和运行 **ArceOS**。
 
-视频链接：
-https://pan.baidu.com/s/1QG4l3IWCrKHhVqM1I8e-xw?pwd=1145 提取码: 1145
+龙芯开发板运行视频：
+https://pan.baidu.com/s/1D6m-quIfgARgIK1T0PQLzA?pwd=1145 提取码: 1145
 
+星光二代开发板运行视频：
+https://pan.baidu.com/s/1OlNQ7B76z8JibmrrnHRq_g?pwd=1145 提取码: 1145
 
-完整开发日志（2026 年 7 月 21 日至 2026 年 8 月 13 日。共 29,621,772 行）:
-https://pan.baidu.com/s/1s8oAY7kiWOh19QWKksq4sg?pwd=1145 提取码: 1145
+测试日志与插件数据：
+https://pan.baidu.com/s/1UfbhJk1a3_d65uwPFIIltQ?pwd=1145 提取码: 1145
+
 ### 双架构核心伸缩
 
 测试采用 `8 GiB` 内存、全新官方镜像副本、静默生产内核，不加载插件和诊断探针。
